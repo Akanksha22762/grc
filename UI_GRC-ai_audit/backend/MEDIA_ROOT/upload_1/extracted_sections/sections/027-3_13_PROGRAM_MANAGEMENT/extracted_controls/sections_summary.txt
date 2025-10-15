@@ -1,0 +1,117 @@
+PDF Sections Extracted:
+==================================================
+
+Control: PM-1 - INFORMATION SECURITY PROGRAM PLAN
+Folder: PM-1_INFORMATION_SECURITY_PROGRAM_PLAN/
+PDF File: PM-1_INFORMATION_SECURITY_PROGRAM_PLAN.pdf
+JSON File: PM-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: PM-2 - INFORMATION SECURITY PROGRAM LEADERSHIP ROLE
+Folder: PM-2_INFORMATION_SECURITY_PROGRAM_LEADERSHIP_ROLE/
+PDF File: PM-2_INFORMATION_SECURITY_PROGRAM_LEADERSHIP_ROLE.pdf
+JSON File: PM-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: PM-4 - PLAN OF ACTION AND MILESTONES PROCESS
+Folder: PM-4_PLAN_OF_ACTION_AND_MILESTONES_PROCESS/
+PDF File: PM-4_PLAN_OF_ACTION_AND_MILESTONES_PROCESS.pdf
+JSON File: PM-4_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: PM-5 - SYSTEM INVENTORY
+Folder: PM-5_SYSTEM_INVENTORY/
+PDF File: PM-5_SYSTEM_INVENTORY.pdf
+JSON File: PM-5_content.json
+Pages: 4-4 (1 pages)
+------------------------------
+Control: PM-8 - CRITICAL INFRASTRUCTURE PLAN
+Folder: PM-8_CRITICAL_INFRASTRUCTURE_PLAN/
+PDF File: PM-8_CRITICAL_INFRASTRUCTURE_PLAN.pdf
+JSON File: PM-8_content.json
+Pages: 5-5 (1 pages)
+------------------------------
+Control: PM-10 - AUTHORIZATION PROCESS
+Folder: PM-10_AUTHORIZATION_PROCESS/
+PDF File: PM-10_AUTHORIZATION_PROCESS.pdf
+JSON File: PM-10_content.json
+Pages: 6-6 (1 pages)
+------------------------------
+Control: PM-12 - INSIDER THREAT PROGRAM
+Folder: PM-12_INSIDER_THREAT_PROGRAM/
+PDF File: PM-12_INSIDER_THREAT_PROGRAM.pdf
+JSON File: PM-12_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: PM-13 - SECURITY AND PRIVACY WORKFORCE
+Folder: PM-13_SECURITY_AND_PRIVACY_WORKFORCE/
+PDF File: PM-13_SECURITY_AND_PRIVACY_WORKFORCE.pdf
+JSON File: PM-13_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: PM-15 - SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS
+Folder: PM-15_SECURITY_AND_PRIVACY_GROUPS_AND_ASSOCIATIONS/
+PDF File: PM-15_SECURITY_AND_PRIVACY_GROUPS_AND_ASSOCIATIONS.pdf
+JSON File: PM-15_content.json
+Pages: 9-9 (1 pages)
+------------------------------
+Control: PM-17 - PROTECTING CONTROLLED UNCLASSIFIED INFORMATION ON EXTERNAL SYSTEMS
+Folder: PM-17_PROTECTING_CONTROLLED_UNCLASSIFIED_INFORMATION_ON_EXTERNAL_SYSTEMS/
+PDF File: PM-17_PROTECTING_CONTROLLED_UNCLASSIFIED_INFORMATION_ON_EXTERNAL_SYSTEMS.pdf
+JSON File: PM-17_content.json
+Pages: 10-10 (1 pages)
+------------------------------
+Control: PM-19 - PRIVACY PROGRAM LEADERSHIP ROLE
+Folder: PM-19_PRIVACY_PROGRAM_LEADERSHIP_ROLE/
+PDF File: PM-19_PRIVACY_PROGRAM_LEADERSHIP_ROLE.pdf
+JSON File: PM-19_content.json
+Pages: 11-11 (1 pages)
+------------------------------
+Control: PM-21 - ACCOUNTING OF DISCLOSURES
+Folder: PM-21_ACCOUNTING_OF_DISCLOSURES/
+PDF File: PM-21_ACCOUNTING_OF_DISCLOSURES.pdf
+JSON File: PM-21_content.json
+Pages: 12-12 (1 pages)
+------------------------------
+Control: PM-22 - PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT
+Folder: PM-22_PERSONALLY_IDENTIFIABLE_INFORMATION_QUALITY_MANAGEMENT/
+PDF File: PM-22_PERSONALLY_IDENTIFIABLE_INFORMATION_QUALITY_MANAGEMENT.pdf
+JSON File: PM-22_content.json
+Pages: 13-13 (1 pages)
+------------------------------
+Control: PM-23 - DATA GOVERNANCE BODY
+Folder: PM-23_DATA_GOVERNANCE_BODY/
+PDF File: PM-23_DATA_GOVERNANCE_BODY.pdf
+JSON File: PM-23_content.json
+Pages: 14-14 (1 pages)
+------------------------------
+Control: PM-26 - COMPLAINT MANAGEMENT
+Folder: PM-26_COMPLAINT_MANAGEMENT/
+PDF File: PM-26_COMPLAINT_MANAGEMENT.pdf
+JSON File: PM-26_content.json
+Pages: 15-15 (1 pages)
+------------------------------
+Control: PM-27 - PRIVACY REPORTING
+Folder: PM-27_PRIVACY_REPORTING/
+PDF File: PM-27_PRIVACY_REPORTING.pdf
+JSON File: PM-27_content.json
+Pages: 16-16 (1 pages)
+------------------------------
+Control: PM-29 - RISK MANAGEMENT PROGRAM LEADERSHIP ROLES
+Folder: PM-29_RISK_MANAGEMENT_PROGRAM_LEADERSHIP_ROLES/
+PDF File: PM-29_RISK_MANAGEMENT_PROGRAM_LEADERSHIP_ROLES.pdf
+JSON File: PM-29_content.json
+Pages: 17-17 (1 pages)
+------------------------------
+Control: PM-31 - CONTINUOUS MONITORING STRATEGY
+Folder: PM-31_CONTINUOUS_MONITORING_STRATEGY/
+PDF File: PM-31_CONTINUOUS_MONITORING_STRATEGY.pdf
+JSON File: PM-31_content.json
+Pages: 18-18 (1 pages)
+------------------------------
+Control: PM-32 - PURPOSING
+Folder: PM-32_PURPOSING/
+PDF File: PM-32_PURPOSING.pdf
+JSON File: PM-32_content.json
+Pages: 19-19 (1 pages)
+------------------------------

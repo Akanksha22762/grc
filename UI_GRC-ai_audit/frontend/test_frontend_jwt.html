@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend JWT Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .success { background-color: #d4edda; border-color: #c3e6cb; }
+        .error { background-color: #f8d7da; border-color: #f5c6cb; }
+        .info { background-color: #d1ecf1; border-color: #bee5eb; }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover { background-color: #0056b3; }
+        .log {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            white-space: pre-wrap;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Frontend JWT Authentication Test</h1>
+        
+        <div class="test-section info">
+            <h3>Test Configuration</h3>
+            <p><strong>Backend URL:</strong> <span id="backend-url">http://localhost:8000</span></p>
+            <p><strong>Frontend URL:</strong> <span id="frontend-url">http://localhost:8080</span></p>
+        </div>
+
+        <div class="test-section">
+            <h3>Step 1: JWT Login Test</h3>
+            <button onclick="testJWTLogin()">Test JWT Login</button>
+            <div id="login-result" class="log"></div>
+        </div>
+
+        <div class="test-section">
+            <h3>Step 2: JWT Authentication Test</h3>
+            <button onclick="testJWTAuth()">Test JWT Auth</button>
+            <div id="auth-result" class="log"></div>
+        </div>
+
+        <div class="test-section">
+            <h3>Step 3: Token Storage Test</h3>
+            <button onclick="testTokenStorage()">Check Token Storage</button>
+            <div id="storage-result" class="log"></div>
+        </div>
+
+        <div class="test-section">
+            <h3>Step 4: Clear All Data</h3>
+            <button onclick="clearAllData()">Clear All Data</button>
+            <div id="clear-result" class="log"></div>
+        </div>
+    </div>
+
+    <script>
+        const BACKEND_URL = 'http://localhost:8000';
+        const FRONTEND_URL = 'http://localhost:8080';
+
+        function log(elementId, message, type = 'info') {
+            const element = document.getElementById(elementId);
+            const timestamp = new Date().toLocaleTimeString();
+            const logMessage = `[${timestamp}] ${message}\n`;
+            element.textContent += logMessage;
+            element.scrollTop = element.scrollHeight;
+        }
+
+        async function testJWTLogin() {
+            const resultDiv = document.getElementById('login-result');
+            resultDiv.textContent = '';
+            
+            log('login-result', '🔐 Testing JWT Login...');
+            
+            try {
+                const loginData = {
+                    username: 'audit.mgr.suman.pillai',
+                    password: 'Pass123!'
+                };
+
+                log('login-result', `📤 Sending login request to: ${BACKEND_URL}/api/jwt/login/`);
+                log('login-result', `📤 Login data: ${JSON.stringify(loginData, null, 2)}`);
+
+                const response = await axios.post(`${BACKEND_URL}/api/jwt/login/`, loginData);
+                
+                log('login-result', `✅ Login successful! Status: ${response.status}`);
+                log('login-result', `📥 Response data: ${JSON.stringify(response.data, null, 2)}`);
+
+                // Check if tokens are present
+                if (response.data.access_token) {
+                    log('login-result', '✅ Access token received');
+                } else {
+                    log('login-result', '❌ No access token in response');
+                }
+
+                if (response.data.refresh_token) {
+                    log('login-result', '✅ Refresh token received');
+                } else {
+                    log('login-result', '❌ No refresh token in response');
+                }
+
+                if (response.data.user) {
+                    log('login-result', '✅ User data received');
+                } else {
+                    log('login-result', '❌ No user data in response');
+                }
+
+                return response.data;
+
+            } catch (error) {
+                log('login-result', `❌ Login failed: ${error.message}`);
+                if (error.response) {
+                    log('login-result', `❌ Response status: ${error.response.status}`);
+                    log('login-result', `❌ Response data: ${JSON.stringify(error.response.data, null, 2)}`);
+                }
+                return null;
+            }
+        }
+
+        async function testJWTAuth() {
+            const resultDiv = document.getElementById('auth-result');
+            resultDiv.textContent = '';
+            
+            log('auth-result', '🔐 Testing JWT Authentication...');
+            
+            try {
+                const token = localStorage.getItem('access_token');
+                if (!token) {
+                    log('auth-result', '❌ No access token found in localStorage');
+                    return;
+                }
+
+                log('auth-result', `🔑 Using token: ${token.substring(0, 50)}...`);
+                
+                const headers = {
+                    'Authorization': `Bearer ${token}`,
+                    'Content-Type': 'application/json'
+                };
+
+                log('auth-result', `📤 Sending authenticated request to: ${BACKEND_URL}/api/test-jwt-auth/`);
+
+                const response = await axios.get(`${BACKEND_URL}/api/test-jwt-auth/`, { headers });
+                
+                log('auth-result', `✅ Authentication successful! Status: ${response.status}`);
+                log('auth-result', `📥 Response data: ${JSON.stringify(response.data, null, 2)}`);
+
+            } catch (error) {
+                log('auth-result', `❌ Authentication failed: ${error.message}`);
+                if (error.response) {
+                    log('auth-result', `❌ Response status: ${error.response.status}`);
+                    log('auth-result', `❌ Response data: ${JSON.stringify(error.response.data, null, 2)}`);
+                }
+            }
+        }
+
+        function testTokenStorage() {
+            const resultDiv = document.getElementById('storage-result');
+            resultDiv.textContent = '';
+            
+            log('storage-result', '🔍 Checking localStorage...');
+            
+            const accessToken = localStorage.getItem('access_token');
+            const refreshToken = localStorage.getItem('refresh_token');
+            const user = localStorage.getItem('user');
+            const userId = localStorage.getItem('user_id');
+            const isLoggedIn = localStorage.getItem('is_logged_in');
+
+            log('storage-result', `🔑 Access Token: ${accessToken ? accessToken.substring(0, 50) + '...' : 'Not found'}`);
+            log('storage-result', `🔄 Refresh Token: ${refreshToken ? refreshToken.substring(0, 50) + '...' : 'Not found'}`);
+            log('storage-result', `👤 User ID: ${userId || 'Not found'}`);
+            log('storage-result', `👤 User Data: ${user || 'Not found'}`);
+            log('storage-result', `🔐 Is Logged In: ${isLoggedIn || 'Not found'}`);
+
+            if (accessToken && refreshToken && user && userId && isLoggedIn === 'true') {
+                log('storage-result', '✅ All authentication data is properly stored!');
+            } else {
+                log('storage-result', '❌ Some authentication data is missing!');
+            }
+        }
+
+        function clearAllData() {
+            const resultDiv = document.getElementById('clear-result');
+            resultDiv.textContent = '';
+            
+            log('clear-result', '🧹 Clearing all authentication data...');
+            
+            localStorage.removeItem('access_token');
+            localStorage.removeItem('refresh_token');
+            localStorage.removeItem('access_token_expires');
+            localStorage.removeItem('refresh_token_expires');
+            localStorage.removeItem('user');
+            localStorage.removeItem('user_id');
+            localStorage.removeItem('user_email');
+            localStorage.removeItem('user_name');
+            localStorage.removeItem('user_full_name');
+            localStorage.removeItem('isAuthenticated');
+            localStorage.removeItem('is_logged_in');
+
+            log('clear-result', '✅ All authentication data cleared!');
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('backend-url').textContent = BACKEND_URL;
+            document.getElementById('frontend-url').textContent = FRONTEND_URL;
+        });
+    </script>
+</body>
+</html>

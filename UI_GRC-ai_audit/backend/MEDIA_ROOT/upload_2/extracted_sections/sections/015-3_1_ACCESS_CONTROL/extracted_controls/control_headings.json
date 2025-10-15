@@ -1,0 +1,345 @@
+{
+    "control_headings": [
+        {
+            "control_code": "AC-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "AC-2",
+            "control_title": "ACCOUNT MANAGEMENT",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "AC-4",
+            "control_title": "INFORMATION FLOW ENFORCEMENT",
+            "font_size": 11.0,
+            "start_page": 11
+        },
+        {
+            "control_code": "AC-5",
+            "control_title": "SEPARATION OF DUTIES",
+            "font_size": 11.0,
+            "start_page": 19
+        },
+        {
+            "control_code": "AC-6",
+            "control_title": "LEAST PRIVILEGE",
+            "font_size": "text_extraction",
+            "start_page": 19
+        },
+        {
+            "control_code": "AC-7",
+            "control_title": "UNSUCCESSFUL LOGON ATTEMPTS",
+            "font_size": "text_extraction",
+            "start_page": 22
+        },
+        {
+            "control_code": "AC-8",
+            "control_title": "SYSTEM USE NOTIFICATION",
+            "font_size": 11.0,
+            "start_page": 23
+        },
+        {
+            "control_code": "AC-9",
+            "control_title": "PREVIOUS LOGON NOTIFICATION",
+            "font_size": "text_extraction",
+            "start_page": 24
+        },
+        {
+            "control_code": "AC-10",
+            "control_title": "CONCURRENT SESSION CONTROL",
+            "font_size": 11.0,
+            "start_page": 25
+        },
+        {
+            "control_code": "AC-12",
+            "control_title": "SESSION TERMINATION",
+            "font_size": "text_extraction",
+            "start_page": 26
+        },
+        {
+            "control_code": "AC-13",
+            "control_title": "SUPERVISION AND REVIEW — ACCESS CONTROL",
+            "font_size": 11.0,
+            "start_page": 27
+        },
+        {
+            "control_code": "AC-14",
+            "control_title": "PERMITTED ACTIONS WITHOUT IDENTIFICATION OR AUTHENTICATION",
+            "font_size": "text_extraction",
+            "start_page": 27
+        },
+        {
+            "control_code": "AC-15",
+            "control_title": "AUTOMATED MARKING",
+            "font_size": "text_extraction",
+            "start_page": 27
+        },
+        {
+            "control_code": "AC-16",
+            "control_title": "SECURITY AND PRIVACY ATTRIBUTES",
+            "font_size": "text_extraction",
+            "start_page": 27
+        },
+        {
+            "control_code": "AC-17",
+            "control_title": "REMOTE ACCESS",
+            "font_size": "text_extraction",
+            "start_page": 31
+        },
+        {
+            "control_code": "AC-19",
+            "control_title": "ACCESS CONTROL FOR MOBILE DEVICES",
+            "font_size": 11.0,
+            "start_page": 34
+        },
+        {
+            "control_code": "AC-20",
+            "control_title": "USE OF EXTERNAL SYSTEMS",
+            "font_size": 11.0,
+            "start_page": 36
+        },
+        {
+            "control_code": "AC-21",
+            "control_title": "INFORMATION SHARING",
+            "font_size": "text_extraction",
+            "start_page": 38
+        },
+        {
+            "control_code": "AC-22",
+            "control_title": "PUBLICLY ACCESSIBLE CONTENT",
+            "font_size": 11.0,
+            "start_page": 39
+        },
+        {
+            "control_code": "AC-23",
+            "control_title": "DATA MINING PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 39
+        },
+        {
+            "control_code": "AC-25",
+            "control_title": "REFERENCE MONITOR",
+            "font_size": 11.0,
+            "start_page": 41
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "AC-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "AC-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "AC-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "AC-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-1"
+            ]
+        },
+        {
+            "control_code": "AC-2",
+            "control_title": "ACCOUNT MANAGEMENT",
+            "start_page": 2,
+            "end_page": 10,
+            "folder_name": "AC-2_ACCOUNT_MANAGEMENT",
+            "pdf_file": "AC-2_ACCOUNT_MANAGEMENT.pdf",
+            "json_file": "AC-2_content.json",
+            "total_pages_in_section": 9,
+            "controls_in_section": [
+                "AC-2"
+            ]
+        },
+        {
+            "control_code": "AC-4",
+            "control_title": "INFORMATION FLOW ENFORCEMENT",
+            "start_page": 11,
+            "end_page": 18,
+            "folder_name": "AC-4_INFORMATION_FLOW_ENFORCEMENT",
+            "pdf_file": "AC-4_INFORMATION_FLOW_ENFORCEMENT.pdf",
+            "json_file": "AC-4_content.json",
+            "total_pages_in_section": 8,
+            "controls_in_section": [
+                "AC-4"
+            ]
+        },
+        {
+            "control_code": "AC-5",
+            "control_title": "SEPARATION OF DUTIES",
+            "start_page": 19,
+            "end_page": 21,
+            "folder_name": "AC-5_SEPARATION_OF_DUTIES",
+            "pdf_file": "AC-5_SEPARATION_OF_DUTIES.pdf",
+            "json_file": "AC-5_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "AC-5",
+                "AC-6"
+            ]
+        },
+        {
+            "control_code": "AC-7",
+            "control_title": "UNSUCCESSFUL LOGON ATTEMPTS",
+            "start_page": 22,
+            "end_page": 22,
+            "folder_name": "AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS",
+            "pdf_file": "AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS.pdf",
+            "json_file": "AC-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-7"
+            ]
+        },
+        {
+            "control_code": "AC-8",
+            "control_title": "SYSTEM USE NOTIFICATION",
+            "start_page": 23,
+            "end_page": 23,
+            "folder_name": "AC-8_SYSTEM_USE_NOTIFICATION",
+            "pdf_file": "AC-8_SYSTEM_USE_NOTIFICATION.pdf",
+            "json_file": "AC-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-8"
+            ]
+        },
+        {
+            "control_code": "AC-9",
+            "control_title": "PREVIOUS LOGON NOTIFICATION",
+            "start_page": 24,
+            "end_page": 24,
+            "folder_name": "AC-9_PREVIOUS_LOGON_NOTIFICATION",
+            "pdf_file": "AC-9_PREVIOUS_LOGON_NOTIFICATION.pdf",
+            "json_file": "AC-9_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-9"
+            ]
+        },
+        {
+            "control_code": "AC-10",
+            "control_title": "CONCURRENT SESSION CONTROL",
+            "start_page": 25,
+            "end_page": 25,
+            "folder_name": "AC-10_CONCURRENT_SESSION_CONTROL",
+            "pdf_file": "AC-10_CONCURRENT_SESSION_CONTROL.pdf",
+            "json_file": "AC-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-10"
+            ]
+        },
+        {
+            "control_code": "AC-12",
+            "control_title": "SESSION TERMINATION",
+            "start_page": 26,
+            "end_page": 26,
+            "folder_name": "AC-12_SESSION_TERMINATION",
+            "pdf_file": "AC-12_SESSION_TERMINATION.pdf",
+            "json_file": "AC-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-12"
+            ]
+        },
+        {
+            "control_code": "AC-13",
+            "control_title": "SUPERVISION AND REVIEW — ACCESS CONTROL",
+            "start_page": 27,
+            "end_page": 30,
+            "folder_name": "AC-13_SUPERVISION_AND_REVIEW_ACCESS_CONTROL",
+            "pdf_file": "AC-13_SUPERVISION_AND_REVIEW_ACCESS_CONTROL.pdf",
+            "json_file": "AC-13_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "AC-13",
+                "AC-14",
+                "AC-15",
+                "AC-16"
+            ]
+        },
+        {
+            "control_code": "AC-17",
+            "control_title": "REMOTE ACCESS",
+            "start_page": 31,
+            "end_page": 33,
+            "folder_name": "AC-17_REMOTE_ACCESS",
+            "pdf_file": "AC-17_REMOTE_ACCESS.pdf",
+            "json_file": "AC-17_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "AC-17"
+            ]
+        },
+        {
+            "control_code": "AC-19",
+            "control_title": "ACCESS CONTROL FOR MOBILE DEVICES",
+            "start_page": 34,
+            "end_page": 35,
+            "folder_name": "AC-19_ACCESS_CONTROL_FOR_MOBILE_DEVICES",
+            "pdf_file": "AC-19_ACCESS_CONTROL_FOR_MOBILE_DEVICES.pdf",
+            "json_file": "AC-19_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AC-19"
+            ]
+        },
+        {
+            "control_code": "AC-20",
+            "control_title": "USE OF EXTERNAL SYSTEMS",
+            "start_page": 36,
+            "end_page": 37,
+            "folder_name": "AC-20_USE_OF_EXTERNAL_SYSTEMS",
+            "pdf_file": "AC-20_USE_OF_EXTERNAL_SYSTEMS.pdf",
+            "json_file": "AC-20_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AC-20"
+            ]
+        },
+        {
+            "control_code": "AC-21",
+            "control_title": "INFORMATION SHARING",
+            "start_page": 38,
+            "end_page": 38,
+            "folder_name": "AC-21_INFORMATION_SHARING",
+            "pdf_file": "AC-21_INFORMATION_SHARING.pdf",
+            "json_file": "AC-21_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-21"
+            ]
+        },
+        {
+            "control_code": "AC-22",
+            "control_title": "PUBLICLY ACCESSIBLE CONTENT",
+            "start_page": 39,
+            "end_page": 40,
+            "folder_name": "AC-22_PUBLICLY_ACCESSIBLE_CONTENT",
+            "pdf_file": "AC-22_PUBLICLY_ACCESSIBLE_CONTENT.pdf",
+            "json_file": "AC-22_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AC-22",
+                "AC-23"
+            ]
+        },
+        {
+            "control_code": "AC-25",
+            "control_title": "REFERENCE MONITOR",
+            "start_page": 41,
+            "end_page": 41,
+            "folder_name": "AC-25_REFERENCE_MONITOR",
+            "pdf_file": "AC-25_REFERENCE_MONITOR.pdf",
+            "json_file": "AC-25_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AC-25"
+            ]
+        }
+    ]
+}

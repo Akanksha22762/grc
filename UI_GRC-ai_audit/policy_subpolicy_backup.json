@@ -1,0 +1,1539 @@
+{
+  "timestamp": "2025-09-15T11:24:28.615716",
+  "policies": [
+    {
+      "PolicyId": 2000,
+      "PolicyName": "Access Control Authorization Controls Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2001,
+      "PolicyName": "Physical Security - Facilities protection Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2002,
+      "PolicyName": "Physical Security Visitor management Controls Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2003,
+      "PolicyName": "Compliance - Records retention Standard",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2004,
+      "PolicyName": "Risk Management - Business continuity Procedure",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2005,
+      "PolicyName": "Operations - Backup & recovery Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2006,
+      "PolicyName": "Information Security - Data protection Procedure",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2007,
+      "PolicyName": "Information Security - Management direction Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2008,
+      "PolicyName": "Information Security - Security governance Standard",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2009,
+      "PolicyName": "Human Resources - Awareness & conduct Procedure",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2010,
+      "PolicyName": "Asset Management - Handling & disposal Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2011,
+      "PolicyName": "Information Security - Management direction Standard",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2012,
+      "PolicyName": "Policy framework Information Security Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2013,
+      "PolicyName": "Clear desk/screen Physical Security Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2014,
+      "PolicyName": "Physical Security - Environmental controls Procedure",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2015,
+      "PolicyName": "Human Resources - Disciplinary process Standard",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2016,
+      "PolicyName": "Management direction Information Security Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2017,
+      "PolicyName": "Compliance - Legal holds Procedure",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2018,
+      "PolicyName": "Human Resources - Training Standard",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2019,
+      "PolicyName": "Network Security - Firewalling Standard",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2020,
+      "PolicyName": "Risk Management Risk assessment Controls Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2021,
+      "PolicyName": "Secure remote access Network Security Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2022,
+      "PolicyName": "Operations - Job scheduling Procedure",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2023,
+      "PolicyName": "Data protection Information Security Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2024,
+      "PolicyName": "Human Resources - Background checks Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2025,
+      "PolicyName": "Compliance - Records retention Standard v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2026,
+      "PolicyName": "Operations - Job scheduling Procedure v2",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2027,
+      "PolicyName": "Human Resources - Disciplinary process Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2028,
+      "PolicyName": "Management direction Information Security Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2029,
+      "PolicyName": "Compliance Regulatory Controls Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2030,
+      "PolicyName": "Human Resources Onboarding & exits Controls Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2031,
+      "PolicyName": "Access Control - Privileged access Standard",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2032,
+      "PolicyName": "Secure remote access Network Security Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2033,
+      "PolicyName": "Risk Management Incident response Controls Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2034,
+      "PolicyName": "Classification Asset Management Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2035,
+      "PolicyName": "Network Security - Secure remote access Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2036,
+      "PolicyName": "Physical Security - Visitor management Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2037,
+      "PolicyName": "Risk Management - Risk assessment Standard",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2038,
+      "PolicyName": "Network Security Secure remote access Controls Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2039,
+      "PolicyName": "Information Security Management direction Controls Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2040,
+      "PolicyName": "Change management Operations Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2041,
+      "PolicyName": "Access Control Authorization Controls Policy v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2042,
+      "PolicyName": "Network Security Encryption Controls Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2043,
+      "PolicyName": "BYOD controls Asset Management Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2044,
+      "PolicyName": "Information Security - Management direction Procedure",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2045,
+      "PolicyName": "Access Control - Privileged access Standard v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2046,
+      "PolicyName": "Risk Management Vulnerability risk Controls Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2047,
+      "PolicyName": "Access Control MFA enforcement Controls Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2048,
+      "PolicyName": "Clear desk/screen Physical Security Policy v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2049,
+      "PolicyName": "Information Security - Awareness & training Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2050,
+      "PolicyName": "Asset Management - Handling & disposal Policy v2",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2051,
+      "PolicyName": "Access Control - Privileged access Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2052,
+      "PolicyName": "Compliance Records retention Controls Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2053,
+      "PolicyName": "Network Security Vulnerability management Controls Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2054,
+      "PolicyName": "Risk Management - Incident response Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2055,
+      "PolicyName": "Physical Security - Facilities protection Procedure",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2056,
+      "PolicyName": "Contractual Compliance Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2057,
+      "PolicyName": "Compliance Records retention Controls Policy v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2058,
+      "PolicyName": "Physical Security - Media storage Standard",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2059,
+      "PolicyName": "Session management Access Control Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2060,
+      "PolicyName": "Compliance Regulatory Controls Policy v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2061,
+      "PolicyName": "Physical Security - Facilities protection Standard",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2062,
+      "PolicyName": "Session management Access Control Policy v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2063,
+      "PolicyName": "Operations - Capacity & availability Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2064,
+      "PolicyName": "Network Security - Vulnerability management Standard",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2065,
+      "PolicyName": "Compliance - Audit readiness Procedure",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2066,
+      "PolicyName": "Asset Management - Classification Procedure",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2067,
+      "PolicyName": "Operations - Capacity & availability Policy v2",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2068,
+      "PolicyName": "Human Resources - Disciplinary process Procedure",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2069,
+      "PolicyName": "Operations - Backup & recovery Standard",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2070,
+      "PolicyName": "Human Resources - Onboarding & exits Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2071,
+      "PolicyName": "Information Security - Security governance Standard v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2072,
+      "PolicyName": "Information Security Policy framework Controls Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2073,
+      "PolicyName": "Logging & monitoring Operations Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2074,
+      "PolicyName": "Access Control - Session management Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2075,
+      "PolicyName": "Information Security Awareness & training Controls Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2076,
+      "PolicyName": "Access Control - Provisioning & reviews Procedure",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2077,
+      "PolicyName": "Information Security - Awareness & training Procedure",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2078,
+      "PolicyName": "Asset Management - BYOD controls Procedure",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2079,
+      "PolicyName": "Access Control MFA enforcement Controls Policy v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2080,
+      "PolicyName": "Human Resources Awareness & conduct Controls Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2081,
+      "PolicyName": "Vulnerability management Network Security Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2082,
+      "PolicyName": "Human Resources - Awareness & conduct Standard",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2083,
+      "PolicyName": "Operations - Capacity & availability Policy v3",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2084,
+      "PolicyName": "Risk assessment Risk Management Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2085,
+      "PolicyName": "Access Control Session management Controls Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2086,
+      "PolicyName": "Asset Management BYOD controls Controls Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2087,
+      "PolicyName": "Network Security Segmentation Controls Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2088,
+      "PolicyName": "Compliance - Legal holds Procedure v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2089,
+      "PolicyName": "Operations - Capacity & availability Procedure",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2090,
+      "PolicyName": "Network Security - Secure remote access Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2091,
+      "PolicyName": "Risk Management - Vulnerability risk Procedure",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2092,
+      "PolicyName": "Compliance - Audit readiness Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2093,
+      "PolicyName": "Human Resources Onboarding & exits Controls Policy v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2094,
+      "PolicyName": "Access Control Provisioning & reviews Controls Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2095,
+      "PolicyName": "Risk Management - Vulnerability risk Standard",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2096,
+      "PolicyName": "Legal holds Compliance Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2097,
+      "PolicyName": "Physical Security Clear desk/screen Controls Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2098,
+      "PolicyName": "Access Control - MFA enforcement Procedure",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2099,
+      "PolicyName": "Compliance - Audit readiness Policy v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2100,
+      "PolicyName": "Authorization Access Control Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2101,
+      "PolicyName": "Asset Management - Classification Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2102,
+      "PolicyName": "Risk Management - Vulnerability risk Procedure v2",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2103,
+      "PolicyName": "Asset Management - BYOD controls Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2104,
+      "PolicyName": "Access Control - Privileged access Standard v3",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2105,
+      "PolicyName": "Risk Management Risk assessment Controls Policy v2",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2106,
+      "PolicyName": "Asset Management - Inventory & ownership Procedure",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2107,
+      "PolicyName": "Job scheduling Operations Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2108,
+      "PolicyName": "Operations - Change management Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2109,
+      "PolicyName": "Access Control - Provisioning & reviews Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2110,
+      "PolicyName": "Logging & monitoring Operations Policy v2",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2111,
+      "PolicyName": "Physical Security - Facilities protection Policy v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2112,
+      "PolicyName": "Network Security - Firewalling Procedure",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2113,
+      "PolicyName": "Provisioning & reviews Access Control Policy",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2114,
+      "PolicyName": "Awareness & conduct Human Resources Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2115,
+      "PolicyName": "Network Security Secure remote access Controls Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2116,
+      "PolicyName": "Human Resources Background checks Controls Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2117,
+      "PolicyName": "Human Resources - Onboarding & exits Standard",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2118,
+      "PolicyName": "Network Security - Vulnerability management Procedure",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2119,
+      "PolicyName": "Network Security - Secure remote access Standard",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2120,
+      "PolicyName": "Risk Management - Incident response Procedure",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2121,
+      "PolicyName": "Access Control - Authorization Standard",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2122,
+      "PolicyName": "Network Security - Segmentation Standard",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2123,
+      "PolicyName": "Human Resources - Disciplinary process Standard v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2124,
+      "PolicyName": "Network Security - Segmentation Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2125,
+      "PolicyName": "Asset Management - Software asset management Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2126,
+      "PolicyName": "Logging & monitoring Operations Policy v3",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2127,
+      "PolicyName": "Asset Management - Handling & disposal Policy v3",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2128,
+      "PolicyName": "Risk Management - Business continuity Standard",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2129,
+      "PolicyName": "Asset Management - Software asset management Standard",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2130,
+      "PolicyName": "Operations - Capacity & availability Procedure v2",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2131,
+      "PolicyName": "Information Security - Management direction Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2132,
+      "PolicyName": "Job scheduling Operations Policy v2",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2133,
+      "PolicyName": "Operations - Capacity & availability Policy v4",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2134,
+      "PolicyName": "Network Security - Secure remote access Standard v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2135,
+      "PolicyName": "Information Security - Data protection Procedure v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2136,
+      "PolicyName": "Physical Security - Clear desk/screen Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2137,
+      "PolicyName": "Operations - Job scheduling Procedure v3",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2138,
+      "PolicyName": "Asset Management - BYOD controls Policy v2",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2139,
+      "PolicyName": "Legal holds Compliance Policy v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2140,
+      "PolicyName": "Visitor management Physical Security Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2141,
+      "PolicyName": "Operations - Backup & recovery Procedure",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2142,
+      "PolicyName": "Human Resources - Background checks Standard",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2143,
+      "PolicyName": "Access Control - Privileged access Procedure",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2144,
+      "PolicyName": "Access Control MFA enforcement Controls Policy v3",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2145,
+      "PolicyName": "Segmentation Network Security Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2146,
+      "PolicyName": "Information Security Management direction Controls Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2147,
+      "PolicyName": "Network Security - Vulnerability management Procedure v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2148,
+      "PolicyName": "Clear desk/screen Physical Security Policy v3",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2149,
+      "PolicyName": "Compliance - Records retention Standard v3",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2150,
+      "PolicyName": "Asset Management - Handling & disposal Standard",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2151,
+      "PolicyName": "Training Human Resources Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2152,
+      "PolicyName": "Network Security Encryption Controls Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2153,
+      "PolicyName": "Segmentation Network Security Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2154,
+      "PolicyName": "Asset Management - Software asset management Procedure",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2155,
+      "PolicyName": "Risk Management - Risk assessment Standard v2",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2156,
+      "PolicyName": "Network Security Firewalling Controls Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2157,
+      "PolicyName": "Inventory & ownership Asset Management Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2158,
+      "PolicyName": "Network Security - Secure remote access Procedure",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2159,
+      "PolicyName": "Physical Security - Environmental controls Standard",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2160,
+      "PolicyName": "Risk Management Business continuity Controls Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2161,
+      "PolicyName": "Physical Security - Facilities protection Procedure v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2162,
+      "PolicyName": "Compliance - Legal holds Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2163,
+      "PolicyName": "Compliance - Audit readiness Policy v3",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2164,
+      "PolicyName": "Human Resources Training Controls Policy",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2165,
+      "PolicyName": "Compliance - Regulatory Standard",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2166,
+      "PolicyName": "Network Security - Vulnerability management Procedure v3",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2167,
+      "PolicyName": "Provisioning & reviews Access Control Policy v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2168,
+      "PolicyName": "Information Security Policy framework Controls Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2169,
+      "PolicyName": "Risk Management Third-party risk Controls Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2170,
+      "PolicyName": "Risk Management Vulnerability risk Controls Policy v2",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2171,
+      "PolicyName": "Asset Management - Inventory & ownership Standard",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2172,
+      "PolicyName": "Human Resources - Disciplinary process Policy v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2173,
+      "PolicyName": "Network Security - Firewalling Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2174,
+      "PolicyName": "Encryption Network Security Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2175,
+      "PolicyName": "Network Security - Firewalling Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2176,
+      "PolicyName": "Compliance - Contractual Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2177,
+      "PolicyName": "Access Control - Privileged access Policy v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2178,
+      "PolicyName": "Compliance Audit readiness Controls Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2179,
+      "PolicyName": "Operations - Job scheduling Procedure v4",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2180,
+      "PolicyName": "Network Security - Segmentation Policy v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2181,
+      "PolicyName": "Asset Management Classification Controls Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2182,
+      "PolicyName": "Network Security Encryption Controls Policy v3",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2183,
+      "PolicyName": "Access Control - Privileged access Standard v4",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2184,
+      "PolicyName": "Physical Security - Facilities protection Policy v3",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2185,
+      "PolicyName": "Physical Security Clear desk/screen Controls Policy v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2186,
+      "PolicyName": "Human Resources - Onboarding & exits Procedure",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2187,
+      "PolicyName": "Asset Management - Classification Policy v2",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2188,
+      "PolicyName": "Information Security - Policy framework Standard",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2189,
+      "PolicyName": "Risk Management - Incident response Policy v2",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2190,
+      "PolicyName": "Asset Management - BYOD controls Procedure v2",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2191,
+      "PolicyName": "Information Security Awareness & training Controls Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2192,
+      "PolicyName": "Human Resources Awareness & conduct Controls Policy v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2193,
+      "PolicyName": "Access Control - MFA enforcement Procedure v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2194,
+      "PolicyName": "Records retention Compliance Policy",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2195,
+      "PolicyName": "Information Security Management direction Controls Policy v3",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2196,
+      "PolicyName": "Physical Security - Clear desk/screen Policy v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2197,
+      "PolicyName": "Information Security - Security governance Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2198,
+      "PolicyName": "Access Control - Privileged access Standard v5",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2199,
+      "PolicyName": "Operations Backup & recovery Controls Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2200,
+      "PolicyName": "Risk Management - Risk assessment Standard v3",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2201,
+      "PolicyName": "Physical Security - Environmental controls Standard v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2202,
+      "PolicyName": "Network Security - Secure remote access Procedure v2",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2203,
+      "PolicyName": "Security governance Information Security Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2204,
+      "PolicyName": "Physical Security Facilities protection Controls Policy",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2205,
+      "PolicyName": "Records retention Compliance Policy v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2206,
+      "PolicyName": "Physical Security - Facilities protection Procedure v3",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2207,
+      "PolicyName": "Logging & monitoring Operations Policy v4",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2208,
+      "PolicyName": "Asset Management BYOD controls Controls Policy v2",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2209,
+      "PolicyName": "Compliance - Audit readiness Standard",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2210,
+      "PolicyName": "Awareness & conduct Human Resources Policy v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2211,
+      "PolicyName": "Access Control - Authorization Procedure",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2212,
+      "PolicyName": "Operations - Backup & recovery Standard v2",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2213,
+      "PolicyName": "Network Security - Vulnerability management Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2214,
+      "PolicyName": "Awareness & training Information Security Policy",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2215,
+      "PolicyName": "Information Security - Awareness & training Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2216,
+      "PolicyName": "Access Control - Authorization Standard v2",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2217,
+      "PolicyName": "Compliance - Contractual Procedure",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2218,
+      "PolicyName": "Data protection Information Security Policy v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2219,
+      "PolicyName": "Information Security Management direction Controls Policy v4",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2220,
+      "PolicyName": "Training Human Resources Policy v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2221,
+      "PolicyName": "Compliance - Records retention Standard v4",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2222,
+      "PolicyName": "Asset Management - Software asset management Policy v2",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2223,
+      "PolicyName": "Compliance - Legal holds Procedure v3",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2224,
+      "PolicyName": "Physical Security - Facilities protection Policy v4",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2225,
+      "PolicyName": "Compliance - Records retention Procedure",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2226,
+      "PolicyName": "Information Security - Policy framework Standard v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2227,
+      "PolicyName": "Compliance Audit readiness Controls Policy v2",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2228,
+      "PolicyName": "Legal holds Compliance Policy v3",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2229,
+      "PolicyName": "Information Security - Awareness & training Procedure v2",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2230,
+      "PolicyName": "Network Security - Encryption Standard",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2231,
+      "PolicyName": "Network Security - Segmentation Policy v3",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2232,
+      "PolicyName": "Compliance Regulatory Controls Policy v3",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2233,
+      "PolicyName": "Handling & disposal Asset Management Policy",
+      "PolicyCategory": "Asset Management",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2234,
+      "PolicyName": "Physical Security - Environmental controls Standard v3",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2235,
+      "PolicyName": "Compliance - Legal holds Procedure v4",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2236,
+      "PolicyName": "Information Security - Awareness & training Policy v3",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2237,
+      "PolicyName": "Third-party risk Risk Management Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2238,
+      "PolicyName": "Operations - Job scheduling Policy",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2239,
+      "PolicyName": "Access Control - Provisioning & reviews Standard",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2240,
+      "PolicyName": "Operations - Capacity & availability Standard",
+      "PolicyCategory": "Operations",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2241,
+      "PolicyName": "Risk Management - Risk assessment Policy",
+      "PolicyCategory": "Risk Management",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2242,
+      "PolicyName": "Information Security Awareness & training Controls Policy v3",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2243,
+      "PolicyName": "Access Control - Privileged access Policy v3",
+      "PolicyCategory": "Access Control",
+      "PolicyType": "Regulatory"
+    },
+    {
+      "PolicyId": 2244,
+      "PolicyName": "Physical Security - Environmental controls Procedure v2",
+      "PolicyCategory": "Physical Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2245,
+      "PolicyName": "Records retention Compliance Policy v3",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "Compliance"
+    },
+    {
+      "PolicyId": 2246,
+      "PolicyName": "Human Resources - Background checks Standard v2",
+      "PolicyCategory": "Human Resources",
+      "PolicyType": "Internal"
+    },
+    {
+      "PolicyId": 2247,
+      "PolicyName": "Compliance - Legal holds Standard",
+      "PolicyCategory": "Compliance",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2248,
+      "PolicyName": "Firewalling Network Security Policy",
+      "PolicyCategory": "Network Security",
+      "PolicyType": "External"
+    },
+    {
+      "PolicyId": 2249,
+      "PolicyName": "Information Security - Awareness & training Procedure v3",
+      "PolicyCategory": "Information Security",
+      "PolicyType": "Security Policy"
+    },
+    {
+      "PolicyId": 2250,
+      "PolicyName": "Information Security Policy",
+      "PolicyCategory": "None",
+      "PolicyType": "None"
+    },
+    {
+      "PolicyId": 2251,
+      "PolicyName": "Access Control Policy",
+      "PolicyCategory": "None",
+      "PolicyType": "None"
+    },
+    {
+      "PolicyId": 2252,
+      "PolicyName": "Data Classification Policy",
+      "PolicyCategory": "None",
+      "PolicyType": "None"
+    },
+    {
+      "PolicyId": 2253,
+      "PolicyName": "Incident Response Policy",
+      "PolicyCategory": "None",
+      "PolicyType": "None"
+    },
+    {
+      "PolicyId": 2254,
+      "PolicyName": "Risk Management Policy",
+      "PolicyCategory": "None",
+      "PolicyType": "None"
+    }
+  ],
+  "subpolicies": [
+    {
+      "SubPolicyId": 1000,
+      "SubPolicyName": "Classification & Labelling Subpolicy",
+      "CurrentPolicyId": 

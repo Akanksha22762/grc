@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CM-10",
+        "control_title": "SOFTWARE USAGE RESTRICTIONS",
+        "start_page": 16,
+        "end_page": 16,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-10",
+                "control_title": "SOFTWARE USAGE RESTRICTIONS",
+                "font_size": 11.0,
+                "start_page": 16
+            }
+        ]
+    },
+    "pdf_file": "CM-10_SOFTWARE_USAGE_RESTRICTIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nindividual systems. Configuration management plans define processes and procedures for how\nconfiguration management is used to support system development life cycle activities.\nConfiguration management plans are generated during the development and acquisition stage of\nthe system development life cycle. The plans describe how to advance changes through change\nmanagement processes; update configuration settings and baselines; maintain component\ninventories; control development, test, and operational environments; and develop, release, and\nupdate key documents.\nOrganizations can employ templates to help ensure the consistent and timely development and\nimplementation of configuration management plans. Templates can represent a configuration\nmanagement plan for the organization with subsets of the plan implemented on a system by\nsystem basis. Configuration management approval processes include the designation of key\nstakeholders responsible for reviewing and approving proposed changes to systems, and\nThis\npersonnel who conduct security and privacy impact analyses prior to the implementation of\nchanges to the systems. Configuration items are the system components, such as the hardware, publication\nsoftware, firmware, and documentation to be configuration-managed. As systems continue\nthrough the system development life cycle, new configuration items may be identified, and some\nexisting configuration items may no longer need to be under configuration control.\nis\nRelated Controls: CM-2, CM-3, CM-4, CM-5, CM-8, PL-2, RA-8, SA-10, SI-12. available\nControl Enhancements:\n(1) CONFIGURATION MANAGEMENT PLAN | ASSIGNMENT OF RESPONSIBILITY free\nAssign responsibility for developing the configuration management process to\nof\norganizational personnel that are not directly involved in system development. charge\nDiscussion: In the absence of dedicated configuration management teams assigned within\norganizations, system developers may be tasked with developing configuration management\nfrom:\nprocesses using personnel who are not directly involved in system development or system\nintegration. This separation of duties ensures that organizations establish and maintain a\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nsufficient degree of independence between the system development and integration\nprocesses and configuration management processes to facilitate quality control and more\neffective oversight.\nRelated Controls: None.\nReferences: [SP 800-128].\nCM-10 SOFTWARE USAGE RESTRICTIONS\nControl:\na. Use software and associated documentation in accordance with contract agreements and\ncopyright laws;\nb. Track the use of software and associated documentation protected by quantity licenses to\ncontrol copying and distribution; and\nc. Control and document the use of peer-to-peer file sharing technology to ensure that this\ncapability is not used for the unauthorized distribution, display, performance, or\nreproduction of copyrighted work.\nDiscussion: Software license tracking can be accomplished by manual or automated methods,\ndepending on organizational needs. Examples of contract agreements include software license\nagreements and non-disclosure agreements.\nRelated Controls: AC-17, AU-6, CM-7, CM-8, PM-30, SC-7.\nCHAPTER THREE PAGE 111"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

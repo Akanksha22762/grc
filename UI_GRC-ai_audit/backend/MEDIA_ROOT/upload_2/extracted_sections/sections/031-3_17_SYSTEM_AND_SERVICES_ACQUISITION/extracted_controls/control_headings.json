@@ -1,0 +1,340 @@
+{
+    "control_headings": [
+        {
+            "control_code": "SA-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "SA-2",
+            "control_title": "ALLOCATION OF RESOURCES",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "SA-3",
+            "control_title": "SYSTEM DEVELOPMENT LIFE CYCLE",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "SA-4",
+            "control_title": "ACQUISITION PROCESS",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "SA-5",
+            "control_title": "SYSTEM DOCUMENTATION",
+            "font_size": "text_extraction",
+            "start_page": 8
+        },
+        {
+            "control_code": "SA-6",
+            "control_title": "SOFTWARE USAGE RESTRICTIONS",
+            "font_size": 11.0,
+            "start_page": 9
+        },
+        {
+            "control_code": "SA-7",
+            "control_title": "USER-INSTALLED SOFTWARE",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "SA-8",
+            "control_title": "SECURITY AND PRIVACY ENGINEERING PRINCIPLES",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "SA-9",
+            "control_title": "EXTERNAL SYSTEM SERVICES",
+            "font_size": "text_extraction",
+            "start_page": 23
+        },
+        {
+            "control_code": "SA-10",
+            "control_title": "DEVELOPER CONFIGURATION MANAGEMENT",
+            "font_size": 11.0,
+            "start_page": 25
+        },
+        {
+            "control_code": "SA-11",
+            "control_title": "DEVELOPER TESTING AND EVALUATION",
+            "font_size": 11.0,
+            "start_page": 28
+        },
+        {
+            "control_code": "SA-12",
+            "control_title": "SUPPLY CHAIN PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 32
+        },
+        {
+            "control_code": "SA-13",
+            "control_title": "TRUSTWORTHINESS",
+            "font_size": 11.0,
+            "start_page": 32
+        },
+        {
+            "control_code": "SA-14",
+            "control_title": "CRITICALITY ANALYSIS",
+            "font_size": "text_extraction",
+            "start_page": 33
+        },
+        {
+            "control_code": "SA-16",
+            "control_title": "DEVELOPER-PROVIDED TRAINING",
+            "font_size": 11.0,
+            "start_page": 36
+        },
+        {
+            "control_code": "SA-17",
+            "control_title": "DEVELOPER SECURITY AND PRIVACY ARCHITECTURE AND DESIGN",
+            "font_size": "text_extraction",
+            "start_page": 36
+        },
+        {
+            "control_code": "SA-18",
+            "control_title": "TAMPER RESISTANCE AND DETECTION",
+            "font_size": "text_extraction",
+            "start_page": 40
+        },
+        {
+            "control_code": "SA-19",
+            "control_title": "COMPONENT AUTHENTICITY",
+            "font_size": "text_extraction",
+            "start_page": 41
+        },
+        {
+            "control_code": "SA-20",
+            "control_title": "CUSTOMIZED DEVELOPMENT OF CRITICAL COMPONENTS",
+            "font_size": 11.0,
+            "start_page": 41
+        },
+        {
+            "control_code": "SA-21",
+            "control_title": "DEVELOPER SCREENING",
+            "font_size": "text_extraction",
+            "start_page": 41
+        },
+        {
+            "control_code": "SA-22",
+            "control_title": "UNSUPPORTED SYSTEM COMPONENTS",
+            "font_size": "text_extraction",
+            "start_page": 42
+        },
+        {
+            "control_code": "SA-23",
+            "control_title": "SPECIALIZATION",
+            "font_size": 11.0,
+            "start_page": 43
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "SA-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "SA-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "SA-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "SA-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-1"
+            ]
+        },
+        {
+            "control_code": "SA-2",
+            "control_title": "ALLOCATION OF RESOURCES",
+            "start_page": 2,
+            "end_page": 3,
+            "folder_name": "SA-2_ALLOCATION_OF_RESOURCES",
+            "pdf_file": "SA-2_ALLOCATION_OF_RESOURCES.pdf",
+            "json_file": "SA-2_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SA-2",
+                "SA-3"
+            ]
+        },
+        {
+            "control_code": "SA-4",
+            "control_title": "ACQUISITION PROCESS",
+            "start_page": 4,
+            "end_page": 7,
+            "folder_name": "SA-4_ACQUISITION_PROCESS",
+            "pdf_file": "SA-4_ACQUISITION_PROCESS.pdf",
+            "json_file": "SA-4_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "SA-4"
+            ]
+        },
+        {
+            "control_code": "SA-5",
+            "control_title": "SYSTEM DOCUMENTATION",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "SA-5_SYSTEM_DOCUMENTATION",
+            "pdf_file": "SA-5_SYSTEM_DOCUMENTATION.pdf",
+            "json_file": "SA-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-5"
+            ]
+        },
+        {
+            "control_code": "SA-6",
+            "control_title": "SOFTWARE USAGE RESTRICTIONS",
+            "start_page": 9,
+            "end_page": 22,
+            "folder_name": "SA-6_SOFTWARE_USAGE_RESTRICTIONS",
+            "pdf_file": "SA-6_SOFTWARE_USAGE_RESTRICTIONS.pdf",
+            "json_file": "SA-6_content.json",
+            "total_pages_in_section": 14,
+            "controls_in_section": [
+                "SA-6",
+                "SA-7",
+                "SA-8"
+            ]
+        },
+        {
+            "control_code": "SA-9",
+            "control_title": "EXTERNAL SYSTEM SERVICES",
+            "start_page": 23,
+            "end_page": 24,
+            "folder_name": "SA-9_EXTERNAL_SYSTEM_SERVICES",
+            "pdf_file": "SA-9_EXTERNAL_SYSTEM_SERVICES.pdf",
+            "json_file": "SA-9_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SA-9"
+            ]
+        },
+        {
+            "control_code": "SA-10",
+            "control_title": "DEVELOPER CONFIGURATION MANAGEMENT",
+            "start_page": 25,
+            "end_page": 27,
+            "folder_name": "SA-10_DEVELOPER_CONFIGURATION_MANAGEMENT",
+            "pdf_file": "SA-10_DEVELOPER_CONFIGURATION_MANAGEMENT.pdf",
+            "json_file": "SA-10_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "SA-10"
+            ]
+        },
+        {
+            "control_code": "SA-11",
+            "control_title": "DEVELOPER TESTING AND EVALUATION",
+            "start_page": 28,
+            "end_page": 31,
+            "folder_name": "SA-11_DEVELOPER_TESTING_AND_EVALUATION",
+            "pdf_file": "SA-11_DEVELOPER_TESTING_AND_EVALUATION.pdf",
+            "json_file": "SA-11_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "SA-11"
+            ]
+        },
+        {
+            "control_code": "SA-12",
+            "control_title": "SUPPLY CHAIN PROTECTION",
+            "start_page": 32,
+            "end_page": 32,
+            "folder_name": "SA-12_SUPPLY_CHAIN_PROTECTION",
+            "pdf_file": "SA-12_SUPPLY_CHAIN_PROTECTION.pdf",
+            "json_file": "SA-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-12",
+                "SA-13"
+            ]
+        },
+        {
+            "control_code": "SA-14",
+            "control_title": "CRITICALITY ANALYSIS",
+            "start_page": 33,
+            "end_page": 35,
+            "folder_name": "SA-14_CRITICALITY_ANALYSIS",
+            "pdf_file": "SA-14_CRITICALITY_ANALYSIS.pdf",
+            "json_file": "SA-14_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "SA-14"
+            ]
+        },
+        {
+            "control_code": "SA-16",
+            "control_title": "DEVELOPER-PROVIDED TRAINING",
+            "start_page": 36,
+            "end_page": 39,
+            "folder_name": "SA-16_DEVELOPER_PROVIDED_TRAINING",
+            "pdf_file": "SA-16_DEVELOPER_PROVIDED_TRAINING.pdf",
+            "json_file": "SA-16_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "SA-16",
+                "SA-17"
+            ]
+        },
+        {
+            "control_code": "SA-18",
+            "control_title": "TAMPER RESISTANCE AND DETECTION",
+            "start_page": 40,
+            "end_page": 40,
+            "folder_name": "SA-18_TAMPER_RESISTANCE_AND_DETECTION",
+            "pdf_file": "SA-18_TAMPER_RESISTANCE_AND_DETECTION.pdf",
+            "json_file": "SA-18_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-18"
+            ]
+        },
+        {
+            "control_code": "SA-19",
+            "control_title": "COMPONENT AUTHENTICITY",
+            "start_page": 41,
+            "end_page": 41,
+            "folder_name": "SA-19_COMPONENT_AUTHENTICITY",
+            "pdf_file": "SA-19_COMPONENT_AUTHENTICITY.pdf",
+            "json_file": "SA-19_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-19",
+                "SA-20",
+                "SA-21"
+            ]
+        },
+        {
+            "control_code": "SA-22",
+            "control_title": "UNSUPPORTED SYSTEM COMPONENTS",
+            "start_page": 42,
+            "end_page": 42,
+            "folder_name": "SA-22_UNSUPPORTED_SYSTEM_COMPONENTS",
+            "pdf_file": "SA-22_UNSUPPORTED_SYSTEM_COMPONENTS.pdf",
+            "json_file": "SA-22_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-22"
+            ]
+        },
+        {
+            "control_code": "SA-23",
+            "control_title": "SPECIALIZATION",
+            "start_page": 43,
+            "end_page": 43,
+            "folder_name": "SA-23_SPECIALIZATION",
+            "pdf_file": "SA-23_SPECIALIZATION.pdf",
+            "json_file": "SA-23_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SA-23"
+            ]
+        }
+    ]
+}

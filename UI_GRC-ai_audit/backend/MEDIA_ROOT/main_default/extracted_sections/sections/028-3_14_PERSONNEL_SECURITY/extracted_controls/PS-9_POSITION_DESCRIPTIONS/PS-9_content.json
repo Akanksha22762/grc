@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PS-9",
+        "control_title": "POSITION DESCRIPTIONS",
+        "start_page": 7,
+        "end_page": 7,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-9",
+                "control_title": "POSITION DESCRIPTIONS",
+                "font_size": 11.0,
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "PS-9_POSITION_DESCRIPTIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: All XX-1 Controls, PL-4, PM-12, PS-6, PT-1.\nControl Enhancements: None.\nReferences: None.\nPS-9 POSITION DESCRIPTIONS\nControl: Incorporate security and privacy roles and responsibilities into organizational position\ndescriptions.\nDiscussion: Specification of security and privacy roles in individual organizational position\ndescriptions facilitates clarity in understanding the security or privacy responsibilities associated\nwith the roles and the role-based security and privacy training requirements for the roles.\nRelated Controls: None. This\nControl Enhancements: None. publication\nReferences: [SP 800-181].\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 228"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

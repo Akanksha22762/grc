@@ -1,0 +1,236 @@
+{
+    "control_headings": [
+        {
+            "control_code": "AU-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "AU-2",
+            "control_title": "EVENT LOGGING",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "AU-3",
+            "control_title": "CONTENT OF AUDIT RECORDS",
+            "font_size": "text_extraction",
+            "start_page": 3
+        },
+        {
+            "control_code": "AU-4",
+            "control_title": "AUDIT LOG STORAGE CAPACITY",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "AU-5",
+            "control_title": "RESPONSE TO AUDIT LOGGING PROCESS FAILURES",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "AU-7",
+            "control_title": "AUDIT RECORD REDUCTION AND REPORT GENERATION",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "AU-8",
+            "control_title": "TIME STAMPS",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "AU-9",
+            "control_title": "PROTECTION OF AUDIT INFORMATION",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "AU-10",
+            "control_title": "NON-REPUDIATION",
+            "font_size": "text_extraction",
+            "start_page": 12
+        },
+        {
+            "control_code": "AU-11",
+            "control_title": "AUDIT RECORD RETENTION",
+            "font_size": "text_extraction",
+            "start_page": 13
+        },
+        {
+            "control_code": "AU-12",
+            "control_title": "AUDIT RECORD GENERATION",
+            "font_size": 11.0,
+            "start_page": 13
+        },
+        {
+            "control_code": "AU-13",
+            "control_title": "MONITORING FOR INFORMATION DISCLOSURE",
+            "font_size": "text_extraction",
+            "start_page": 15
+        },
+        {
+            "control_code": "AU-15",
+            "control_title": "ALTERNATE AUDIT LOGGING CAPABILITY",
+            "font_size": 11.0,
+            "start_page": 17
+        },
+        {
+            "control_code": "AU-16",
+            "control_title": "CROSS-ORGANIZATIONAL AUDIT LOGGING",
+            "font_size": "text_extraction",
+            "start_page": 17
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "AU-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "AU-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "AU-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "AU-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AU-1"
+            ]
+        },
+        {
+            "control_code": "AU-2",
+            "control_title": "EVENT LOGGING",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "AU-2_EVENT_LOGGING",
+            "pdf_file": "AU-2_EVENT_LOGGING.pdf",
+            "json_file": "AU-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AU-2"
+            ]
+        },
+        {
+            "control_code": "AU-3",
+            "control_title": "CONTENT OF AUDIT RECORDS",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "AU-3_CONTENT_OF_AUDIT_RECORDS",
+            "pdf_file": "AU-3_CONTENT_OF_AUDIT_RECORDS.pdf",
+            "json_file": "AU-3_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AU-3"
+            ]
+        },
+        {
+            "control_code": "AU-4",
+            "control_title": "AUDIT LOG STORAGE CAPACITY",
+            "start_page": 4,
+            "end_page": 7,
+            "folder_name": "AU-4_AUDIT_LOG_STORAGE_CAPACITY",
+            "pdf_file": "AU-4_AUDIT_LOG_STORAGE_CAPACITY.pdf",
+            "json_file": "AU-4_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "AU-4",
+                "AU-5"
+            ]
+        },
+        {
+            "control_code": "AU-7",
+            "control_title": "AUDIT RECORD REDUCTION AND REPORT GENERATION",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "AU-7_AUDIT_RECORD_REDUCTION_AND_REPORT_GENERATION",
+            "pdf_file": "AU-7_AUDIT_RECORD_REDUCTION_AND_REPORT_GENERATION.pdf",
+            "json_file": "AU-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AU-7"
+            ]
+        },
+        {
+            "control_code": "AU-8",
+            "control_title": "TIME STAMPS",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "AU-8_TIME_STAMPS",
+            "pdf_file": "AU-8_TIME_STAMPS.pdf",
+            "json_file": "AU-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AU-8"
+            ]
+        },
+        {
+            "control_code": "AU-9",
+            "control_title": "PROTECTION OF AUDIT INFORMATION",
+            "start_page": 10,
+            "end_page": 11,
+            "folder_name": "AU-9_PROTECTION_OF_AUDIT_INFORMATION",
+            "pdf_file": "AU-9_PROTECTION_OF_AUDIT_INFORMATION.pdf",
+            "json_file": "AU-9_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AU-9"
+            ]
+        },
+        {
+            "control_code": "AU-10",
+            "control_title": "NON-REPUDIATION",
+            "start_page": 12,
+            "end_page": 12,
+            "folder_name": "AU-10_NON_REPUDIATION",
+            "pdf_file": "AU-10_NON_REPUDIATION.pdf",
+            "json_file": "AU-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AU-10"
+            ]
+        },
+        {
+            "control_code": "AU-11",
+            "control_title": "AUDIT RECORD RETENTION",
+            "start_page": 13,
+            "end_page": 14,
+            "folder_name": "AU-11_AUDIT_RECORD_RETENTION",
+            "pdf_file": "AU-11_AUDIT_RECORD_RETENTION.pdf",
+            "json_file": "AU-11_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AU-11",
+                "AU-12"
+            ]
+        },
+        {
+            "control_code": "AU-13",
+            "control_title": "MONITORING FOR INFORMATION DISCLOSURE",
+            "start_page": 15,
+            "end_page": 16,
+            "folder_name": "AU-13_MONITORING_FOR_INFORMATION_DISCLOSURE",
+            "pdf_file": "AU-13_MONITORING_FOR_INFORMATION_DISCLOSURE.pdf",
+            "json_file": "AU-13_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AU-13"
+            ]
+        },
+        {
+            "control_code": "AU-15",
+            "control_title": "ALTERNATE AUDIT LOGGING CAPABILITY",
+            "start_page": 17,
+            "end_page": 18,
+            "folder_name": "AU-15_ALTERNATE_AUDIT_LOGGING_CAPABILITY",
+            "pdf_file": "AU-15_ALTERNATE_AUDIT_LOGGING_CAPABILITY.pdf",
+            "json_file": "AU-15_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AU-15",
+                "AU-16"
+            ]
+        }
+    ]
+}

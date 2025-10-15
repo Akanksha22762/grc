@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CA-1",
+        "control_title": "POLICY AND PROCEDURES",
+        "start_page": 1,
+        "end_page": 1,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CA-1"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CA-1",
+                "control_title": "POLICY AND PROCEDURES",
+                "font_size": 11.0,
+                "start_page": 1
+            }
+        ]
+    },
+    "pdf_file": "CA-1_POLICY_AND_PROCEDURES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n3.4 ASSESSMENT, AUTHORIZATION, AND MONITORING\nQuick link to Assessment, Authorization, and Monitoring Summary Table\nCA-1 POLICY AND PROCEDURES\nControl:\na. Develop, document, and disseminate to [Assignment: organization-defined personnel or\nroles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-\nlevel] assessment, authorization, and monitoring policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, This\ncoordination among organizational entities, and compliance; and\npublication\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies,\nstandards, and guidelines; and\n2. Procedures to facilitate the implementation of the assessment, authorization, and\nis\nmonitoring policy and the associated assessment, authorization, and monitoring available\ncontrols;\nb. Designate an [Assignment: organization-defined official] to manage the development,\nfree\ndocumentation, and dissemination of the assessment, authorization, and monitoring policy\nand procedures; and of\ncharge\nc. Review and update the current assessment, authorization, and monitoring:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment:\nfrom:\norganization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: https://doi.org/10.6028/NIST.SP.800-53r5\norganization-defined events].\nDiscussion: Assessment, authorization, and monitoring policy and procedures address the\ncontrols in the CA family that are implemented within systems and organizations. The risk\nmanagement strategy is an important factor in establishing such policies and procedures. Policies\nand procedures contribute to security and privacy assurance. Therefore, it is important that\nsecurity and privacy programs collaborate on the development of assessment, authorization, and\nmonitoring policy and procedures. Security and privacy program policies and procedures at the\norganization level are preferable, in general, and may obviate the need for mission- or system-\nspecific policies and procedures. The policy can be included as part of the general security and\nprivacy policy or be represented by multiple policies that reflect the complex nature of\norganizations. Procedures can be established for security and privacy programs, for mission or\nbusiness processes, and for systems, if needed. Procedures describe how the policies or controls\nare implemented and can be directed at the individual or role that is the object of the procedure.\nProcedures can be documented in system security and privacy plans or in one or more separate\ndocuments. Events that may precipitate an update to assessment, authorization, and monitoring\npolicy and procedures include assessment or audit findings, security incidents or breaches, or\nchanges in applicable laws, executive orders, directives, regulations, policies, standards, and\nguidelines. Simply restating controls does not constitute an organizational policy or procedure.\nRelated Controls: PM-9, PS-8, SI-12.\nControl Enhancements: None.\nCHAPTER THREE PAGE 83"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\018-3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR\\3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SA-18",
+        "control_title": "TAMPER RESISTANCE AND DETECTION",
+        "start_page": 40,
+        "end_page": 40,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SA-18"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SA-18",
+                "control_title": "TAMPER RESISTANCE AND DETECTION",
+                "font_size": "text_extraction",
+                "start_page": 40
+            }
+        ]
+    },
+    "pdf_file": "SA-18_TAMPER_RESISTANCE_AND_DETECTION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nIn addition to its manifestations at the system interface, least privilege can be used as a\nguiding principle for the internal structure of the system itself. One aspect of internal least\nprivilege is to construct modules so that only the elements encapsulated by the module are\ndirectly operated upon by the functions within the module. Elements external to a module\nthat may be affected by the module’s operation are indirectly accessed through interaction\n(e.g., via a function call) with the module that contains those elements. Another aspect of\ninternal least privilege is that the scope of a given module or component includes only those\nsystem elements that are necessary for its functionality, and the access modes to the\nelements (e.g., read, write) are minimal.\nRelated Controls: AC-5, AC-6, SA-8.\n(8) DEVELOPER SECURITY AND PRIVACY ARCHITECTURE AND DESIGN | ORCHESTRATION\nDesign [Assignment: organization-defined critical systems or system components] with\nThis\ncoordinated behavior to implement the following capabilities: [Assignment: organization-\ndefined capabilities, by system or component]. publication\nDiscussion: Security resources that are distributed, located at different layers or in different\nsystem elements, or are implemented to support different aspects of trustworthiness can\ninteract in unforeseen or incorrect ways. Adverse consequences can include cascading\nis\nfailures, interference, or coverage gaps. Coordination of the behavior of security resources\navailable\n(e.g., by ensuring that one patch is installed across all resources before making a\nconfiguration change that assumes that the patch is propagated) can avert such negative\ninteractions.\nfree\nRelated Controls: None.\nof\n(9) DEVELOPER SECURITY AND PRIVACY ARCHITECTURE AND DESIGN | DESIGN DIVERSITY charge\nUse different designs for [Assignment: organization-defined critical systems or system\ncomponents] to satisfy a common set of requirements or to provide equivalent from:\nfunctionality.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Design diversity is achieved by supplying the same requirements specification to\nmultiple developers, each of whom is responsible for developing a variant of the system or\nsystem component that meets the requirements. Variants can be in software design, in\nhardware design, or in both hardware and a software design. Differences in the designs of\nthe variants can result from developer experience (e.g., prior use of a design pattern), design\nstyle (e.g., when decomposing a required function into smaller tasks, determining what\nconstitutes a separate task and how far to decompose tasks into sub-tasks), selection of\nlibraries to incorporate into the variant, and the development environment (e.g., different\ndesign tools make some design patterns easier to visualize). Hardware design diversity\nincludes making different decisions about what information to keep in analog form and what\ninformation to convert to digital form, transmitting the same information at different times,\nand introducing delays in sampling (temporal diversity). Design diversity is commonly used\nto support fault tolerance.\nRelated Controls: None.\nReferences: [ISO 15408-2], [ISO 15408-3], [SP 800-160-1].\nSA-18 TAMPER RESISTANCE AND DETECTION\n[Withdrawn: Moved to SR-9.]\nControl Enhancements:\n(1) TAMPER RESISTANCE AND DETECTION | MULTIPLE PHASES OF SYSTEM DEVELOPMENT LIFE CYCLE\n[Withdrawn: Moved to SR-9(1).]\nCHAPTER THREE PAGE 288"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\031-3_17_SYSTEM_AND_SERVICES_ACQUISITION\\3_17_SYSTEM_AND_SERVICES_ACQUISITION.pdf",
+        "total_pages_extracted": 1
+    }
+}

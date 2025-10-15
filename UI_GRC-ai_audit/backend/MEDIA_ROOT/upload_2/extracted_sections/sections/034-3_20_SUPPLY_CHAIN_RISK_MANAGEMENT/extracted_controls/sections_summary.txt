@@ -1,0 +1,57 @@
+PDF Sections Extracted:
+==================================================
+
+Control: SR-1 - POLICY AND PROCEDURES
+Folder: SR-1_POLICY_AND_PROCEDURES/
+PDF File: SR-1_POLICY_AND_PROCEDURES.pdf
+JSON File: SR-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: SR-2 - SUPPLY CHAIN RISK MANAGEMENT PLAN
+Folder: SR-2_SUPPLY_CHAIN_RISK_MANAGEMENT_PLAN/
+PDF File: SR-2_SUPPLY_CHAIN_RISK_MANAGEMENT_PLAN.pdf
+JSON File: SR-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: SR-3 - SUPPLY CHAIN CONTROLS AND PROCESSES
+Folder: SR-3_SUPPLY_CHAIN_CONTROLS_AND_PROCESSES/
+PDF File: SR-3_SUPPLY_CHAIN_CONTROLS_AND_PROCESSES.pdf
+JSON File: SR-3_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: SR-4 - PROVENANCE
+Folder: SR-4_PROVENANCE/
+PDF File: SR-4_PROVENANCE.pdf
+JSON File: SR-4_content.json
+Pages: 4-6 (3 pages)
+------------------------------
+Control: SR-6 - SUPPLIER ASSESSMENTS AND REVIEWS
+Folder: SR-6_SUPPLIER_ASSESSMENTS_AND_REVIEWS/
+PDF File: SR-6_SUPPLIER_ASSESSMENTS_AND_REVIEWS.pdf
+JSON File: SR-6_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: SR-7 - SUPPLY CHAIN OPERATIONS SECURITY
+Folder: SR-7_SUPPLY_CHAIN_OPERATIONS_SECURITY/
+PDF File: SR-7_SUPPLY_CHAIN_OPERATIONS_SECURITY.pdf
+JSON File: SR-7_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: SR-8 - NOTIFICATION AGREEMENTS
+Folder: SR-8_NOTIFICATION_AGREEMENTS/
+PDF File: SR-8_NOTIFICATION_AGREEMENTS.pdf
+JSON File: SR-8_content.json
+Pages: 9-9 (1 pages)
+------------------------------
+Control: SR-10 - INSPECTION OF SYSTEMS OR COMPONENTS
+Folder: SR-10_INSPECTION_OF_SYSTEMS_OR_COMPONENTS/
+PDF File: SR-10_INSPECTION_OF_SYSTEMS_OR_COMPONENTS.pdf
+JSON File: SR-10_content.json
+Pages: 10-10 (1 pages)
+------------------------------
+Control: SR-12 - COMPONENT DISPOSAL
+Folder: SR-12_COMPONENT_DISPOSAL/
+PDF File: SR-12_COMPONENT_DISPOSAL.pdf
+JSON File: SR-12_content.json
+Pages: 11-11 (1 pages)
+------------------------------

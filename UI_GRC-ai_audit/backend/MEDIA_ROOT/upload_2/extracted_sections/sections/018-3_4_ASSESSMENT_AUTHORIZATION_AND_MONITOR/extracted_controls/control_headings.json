@@ -1,0 +1,165 @@
+{
+    "control_headings": [
+        {
+            "control_code": "CA-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "CA-2",
+            "control_title": "CONTROL ASSESSMENTS",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "CA-3",
+            "control_title": "INFORMATION EXCHANGE",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "CA-4",
+            "control_title": "SECURITY CERTIFICATION",
+            "font_size": 11.0,
+            "start_page": 6
+        },
+        {
+            "control_code": "CA-5",
+            "control_title": "PLAN OF ACTION AND MILESTONES",
+            "font_size": "text_extraction",
+            "start_page": 6
+        },
+        {
+            "control_code": "CA-6",
+            "control_title": "AUTHORIZATION",
+            "font_size": 11.0,
+            "start_page": 7
+        },
+        {
+            "control_code": "CA-7",
+            "control_title": "CONTINUOUS MONITORING",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "CA-8",
+            "control_title": "PENETRATION TESTING",
+            "font_size": "text_extraction",
+            "start_page": 11
+        },
+        {
+            "control_code": "CA-9",
+            "control_title": "INTERNAL SYSTEM CONNECTIONS",
+            "font_size": 11.0,
+            "start_page": 12
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "CA-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "CA-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "CA-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "CA-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CA-1"
+            ]
+        },
+        {
+            "control_code": "CA-2",
+            "control_title": "CONTROL ASSESSMENTS",
+            "start_page": 2,
+            "end_page": 3,
+            "folder_name": "CA-2_CONTROL_ASSESSMENTS",
+            "pdf_file": "CA-2_CONTROL_ASSESSMENTS.pdf",
+            "json_file": "CA-2_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CA-2"
+            ]
+        },
+        {
+            "control_code": "CA-3",
+            "control_title": "INFORMATION EXCHANGE",
+            "start_page": 4,
+            "end_page": 5,
+            "folder_name": "CA-3_INFORMATION_EXCHANGE",
+            "pdf_file": "CA-3_INFORMATION_EXCHANGE.pdf",
+            "json_file": "CA-3_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CA-3"
+            ]
+        },
+        {
+            "control_code": "CA-4",
+            "control_title": "SECURITY CERTIFICATION",
+            "start_page": 6,
+            "end_page": 6,
+            "folder_name": "CA-4_SECURITY_CERTIFICATION",
+            "pdf_file": "CA-4_SECURITY_CERTIFICATION.pdf",
+            "json_file": "CA-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CA-4",
+                "CA-5"
+            ]
+        },
+        {
+            "control_code": "CA-6",
+            "control_title": "AUTHORIZATION",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "CA-6_AUTHORIZATION",
+            "pdf_file": "CA-6_AUTHORIZATION.pdf",
+            "json_file": "CA-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CA-6"
+            ]
+        },
+        {
+            "control_code": "CA-7",
+            "control_title": "CONTINUOUS MONITORING",
+            "start_page": 8,
+            "end_page": 10,
+            "folder_name": "CA-7_CONTINUOUS_MONITORING",
+            "pdf_file": "CA-7_CONTINUOUS_MONITORING.pdf",
+            "json_file": "CA-7_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "CA-7"
+            ]
+        },
+        {
+            "control_code": "CA-8",
+            "control_title": "PENETRATION TESTING",
+            "start_page": 11,
+            "end_page": 11,
+            "folder_name": "CA-8_PENETRATION_TESTING",
+            "pdf_file": "CA-8_PENETRATION_TESTING.pdf",
+            "json_file": "CA-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CA-8"
+            ]
+        },
+        {
+            "control_code": "CA-9",
+            "control_title": "INTERNAL SYSTEM CONNECTIONS",
+            "start_page": 12,
+            "end_page": 13,
+            "folder_name": "CA-9_INTERNAL_SYSTEM_CONNECTIONS",
+            "pdf_file": "CA-9_INTERNAL_SYSTEM_CONNECTIONS.pdf",
+            "json_file": "CA-9_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CA-9"
+            ]
+        }
+    ]
+}

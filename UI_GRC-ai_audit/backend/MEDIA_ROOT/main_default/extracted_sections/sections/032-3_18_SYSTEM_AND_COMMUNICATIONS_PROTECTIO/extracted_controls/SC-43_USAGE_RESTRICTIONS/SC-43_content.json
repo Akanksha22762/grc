@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-43",
+        "control_title": "USAGE RESTRICTIONS",
+        "start_page": 36,
+        "end_page": 36,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-43"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-43",
+                "control_title": "USAGE RESTRICTIONS",
+                "font_size": 11.0,
+                "start_page": 36
+            }
+        ]
+    },
+    "pdf_file": "SC-43_USAGE_RESTRICTIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nVerify that the system is configured so that data or information collected by the\n[Assignment: organization-defined sensors] is only reported to authorized individuals or\nroles.\nDiscussion: In situations where sensors are activated by authorized individuals, it is still\npossible that the data or information collected by the sensors will be sent to unauthorized\nentities.\nRelated Controls: None.\n(2) SENSOR CAPABILITY AND DATA | AUTHORIZED USE\nEmploy the following measures so that data or information collected by [Assignment:\norganization-defined sensors] is only used for authorized purposes: [Assignment:\norganization-defined measures].\nDiscussion: Information collected by sensors for a specific authorized purpose could be This\nmisused for some unauthorized purpose. For example, GPS sensors that are used to support\npublication\ntraffic navigation could be misused to track the movements of individuals. Measures to\nmitigate such activities include additional training to help ensure that authorized individuals\ndo not abuse their authority and, in the case where sensor data is maintained by external\nparties, contractual restrictions on the use of such data.\nis\nRelated Controls: PT-2. available\n(3) SENSOR CAPABILITY AND DATA | PROHIBIT USE OF DEVICES\n[Withdrawn: Incorporated into SC-42.] free\n(4) SENSOR CAPABILITY AND DATA | NOTICE OF COLLECTION of\ncharge\nEmploy the following measures to facilitate an individual’s awareness that personally\nidentifiable information is being collected by [Assignment: organization-defined sensors]:\n[Assignment: organization-defined measures]. from:\nDiscussion: Awareness that organizational sensors are collecting data enables individuals to\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nmore effectively engage in managing their privacy. Measures can include conventional\nwritten notices and sensor configurations that make individuals directly or indirectly aware\nthrough other devices that the sensor is collecting information. The usability and efficacy of\nthe notice are important considerations.\nRelated Controls: PT-1, PT-4, PT-5.\n(5) SENSOR CAPABILITY AND DATA | COLLECTION MINIMIZATION\nEmploy [Assignment: organization-defined sensors] that are configured to minimize the\ncollection of information about individuals that is not needed.\nDiscussion: Although policies to control for authorized use can be applied to information\nonce it is collected, minimizing the collection of information that is not needed mitigates\nprivacy risk at the system entry point and mitigates the risk of policy control failures. Sensor\nconfigurations include the obscuring of human features, such as blurring or pixelating flesh\ntones.\nRelated Controls: SA-8, SI-12.\nReferences: [OMB A-130], [SP 800-124].\nSC-43 USAGE RESTRICTIONS\nControl:\na. Establish usage restrictions and implementation guidelines for the following system\ncomponents: [Assignment: organization-defined system components]; and\nCHAPTER THREE PAGE 327"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PM-19",
+        "control_title": "PRIVACY PROGRAM LEADERSHIP ROLE",
+        "start_page": 11,
+        "end_page": 11,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-19",
+            "PM-20"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-19",
+                "control_title": "PRIVACY PROGRAM LEADERSHIP ROLE",
+                "font_size": 11.0,
+                "start_page": 11
+            },
+            {
+                "control_code": "PM-20",
+                "control_title": "DISSEMINATION OF PRIVACY PROGRAM INFORMATION",
+                "font_size": "text_extraction",
+                "start_page": 11
+            }
+        ]
+    },
+    "pdf_file": "PM-19_PRIVACY_PROGRAM_LEADERSHIP_ROLE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: A privacy program plan is a formal document that provides an overview of an\norganization’s privacy program, including a description of the structure of the privacy program,\nthe resources dedicated to the privacy program, the role of the senior agency official for privacy\nand other privacy officials and staff, the strategic goals and objectives of the privacy program,\nand the program management controls and common controls in place or planned for meeting\napplicable privacy requirements and managing privacy risks. Privacy program plans can be\nrepresented in single documents or compilations of documents.\nThe senior agency official for privacy is responsible for designating which privacy controls the\norganization will treat as program management, common, system-specific, and hybrid controls.\nPrivacy program plans provide sufficient information about the privacy program management\nand common controls (including the specification of parameters and assignment and selection\noperations explicitly or by reference) to enable control implementations that are unambiguously\ncompliant with the intent of the plans and a determination of the risk incurred if the plans are This\nimplemented as intended.\npublication\nProgram management controls are generally implemented at the organization level and are\nessential for managing the organization’s privacy program. Program management controls are\ndistinct from common, system-specific, and hybrid controls because program management\ncontrols are independent of any particular information system. Together, the privacy plans for is\navailable\nindividual systems and the organization-wide privacy program plan provide complete coverage\nfor the privacy controls employed within the organization.\nCommon controls are documented in an appendix to the organization’s privacy program plan\nfree\nunless the controls are included in a separate privacy plan for a system. The organization-wide\nof\nprivacy program plan indicates which separate privacy plans contain descriptions of privacy\ncharge\ncontrols.\nRelated Controls: PM-8, PM-9, PM-19.\nfrom:\nControl Enhancements: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReferences: [PRIVACT], [OMB A-130].\nPM-19 PRIVACY PROGRAM LEADERSHIP ROLE\nControl: Appoint a senior agency official for privacy with the authority, mission, accountability,\nand resources to coordinate, develop, and implement, applicable privacy requirements and\nmanage privacy risks through the organization-wide privacy program.\nDiscussion: The privacy officer is an organizational official. For federal agencies—as defined by\napplicable laws, executive orders, directives, regulations, policies, standards, and guidelines—this\nofficial is designated as the senior agency official for privacy. Organizations may also refer to this\nofficial as the chief privacy officer. The senior agency official for privacy also has roles on the data\nmanagement board (see PM-23) and the data integrity board (see PM-24).\nRelated Controls: PM-18, PM-20, PM-23, PM-24, PM-27.\nControl Enhancements: None.\nReferences: [OMB A-130].\nPM-20 DISSEMINATION OF PRIVACY PROGRAM INFORMATION\nControl: Maintain a central resource webpage on the organization’s principal public website that\nserves as a central source of information about the organization’s privacy program and that:\na. Ensures that the public has access to information about organizational privacy activities and\ncan communicate with its senior agency official for privacy;\nCHAPTER THREE PAGE 213"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

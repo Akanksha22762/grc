@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AU-7",
+        "control_title": "AUDIT RECORD REDUCTION AND REPORT GENERATION",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AU-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AU-7",
+                "control_title": "AUDIT RECORD REDUCTION AND REPORT GENERATION",
+                "font_size": 11.0,
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "AU-7_AUDIT_RECORD_REDUCTION_AND_REPORT_GENERATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(7) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | PERMITTED ACTIONS\nSpecify the permitted actions for each [Selection (one or more): system process; role; user]\nassociated with the review, analysis, and reporting of audit record information.\nDiscussion: Organizations specify permitted actions for system processes, roles, and users\nassociated with the review, analysis, and reporting of audit records through system account\nmanagement activities. Specifying permitted actions on audit record information is a way to\nenforce the principle of least privilege. Permitted actions are enforced by the system and\ninclude read, write, execute, append, and delete.\nRelated Controls: None.\n(8) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | FULL TEXT ANALYSIS OF PRIVILEGED\nCOMMANDS\nPerform a full text analysis of logged privileged commands in a physically distinct This\ncomponent or subsystem of the system, or other system that is dedicated to that analysis.\npublication\nDiscussion: Full text analysis of privileged commands requires a distinct environment for the\nanalysis of audit record information related to privileged users without compromising such\ninformation on the system where the users have elevated privileges, including the capability\nto execute privileged commands. Full text analysis refers to analysis that considers the full is\navailable\ntext of privileged commands (i.e., commands and parameters) as opposed to analysis that\nconsiders only the name of the command. Full text analysis includes the use of pattern\nmatching and heuristics.\nfree\nRelated Controls: AU-3, AU-9, AU-11, AU-12.\nof\n(9) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | CORRELATION WITH INFORMATION FROM charge\nNONTECHNICAL SOURCES\nCorrelate information from nontechnical sources with audit record information to enhance\nfrom:\norganization-wide situational awareness.\nDiscussion: Nontechnical sources include records that document organizational policy https://doi.org/10.6028/NIST.SP.800-53r5\nviolations related to harassment incidents and the improper use of information assets. Such\ninformation can lead to a directed analytical effort to detect potential malicious insider\nactivity. Organizations limit access to information that is available from nontechnical sources\ndue to its sensitive nature. Limited access minimizes the potential for inadvertent release of\nprivacy-related information to individuals who do not have a need to know. The correlation\nof information from nontechnical sources with audit record information generally occurs\nonly when individuals are suspected of being involved in an incident. Organizations obtain\nlegal advice prior to initiating such actions.\nRelated Controls: PM-12.\n(10) AUDIT RECORD REVIEW, ANALYSIS, AND REPORTING | AUDIT LEVEL ADJUSTMENT\n[Withdrawn: Incorporated into AU-6.]\nReferences: [SP 800-86], [SP 800-101].\nAU-7 AUDIT RECORD REDUCTION AND REPORT GENERATION\nControl: Provide and implement an audit record reduction and report generation capability that:\na. Supports on-demand audit record review, analysis, and reporting requirements and after-\nthe-fact investigations of incidents; and\nb. Does not alter the original content or time ordering of audit records.\nDiscussion: Audit record reduction is a process that manipulates collected audit log information\nand organizes it into a summary format that is more meaningful to analysts. Audit record\nCHAPTER THREE PAGE 72"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\017-3_3_AUDIT_AND_ACCOUNTABILITY\\3_3_AUDIT_AND_ACCOUNTABILITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

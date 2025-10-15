@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PM-27",
+        "control_title": "PRIVACY REPORTING",
+        "start_page": 16,
+        "end_page": 16,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-27",
+            "PM-28"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-27",
+                "control_title": "PRIVACY REPORTING",
+                "font_size": 11.0,
+                "start_page": 16
+            },
+            {
+                "control_code": "PM-28",
+                "control_title": "RISK FRAMING",
+                "font_size": "text_extraction",
+                "start_page": 16
+            }
+        ]
+    },
+    "pdf_file": "PM-27_PRIVACY_REPORTING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements: None.\nReferences: [OMB A-130].\nPM-27 PRIVACY REPORTING\nControl:\na. Develop [Assignment: organization-defined privacy reports] and disseminate to:\n1. [Assignment: organization-defined oversight bodies] to demonstrate accountability with\nstatutory, regulatory, and policy privacy mandates; and\n2. [Assignment: organization-defined officials] and other personnel with responsibility for\nmonitoring privacy program compliance; and\nThis\nb. Review and update privacy reports [Assignment: organization-defined frequency].\npublication\nDiscussion: Through internal and external reporting, organizations promote accountability and\ntransparency in organizational privacy operations. Reporting can also help organizations to\ndetermine progress in meeting privacy compliance requirements and privacy controls, compare\nperformance across the federal government, discover vulnerabilities, identify gaps in policy and\nis\nimplementation, and identify models for success. For federal agencies, privacy reports include available\nannual senior agency official for privacy reports to OMB, reports to Congress required by\nImplementing Regulations of the 9/11 Commission Act, and other public reports required by law,\nregulation, or policy, including internal policies of organizations. The senior agency official for free\nprivacy consults with legal counsel, where appropriate, to ensure that organizations meet all\nof\napplicable privacy reporting requirements.\ncharge\nRelated Controls: IR-9, PM-19.\nControl Enhancements: None. from:\nReferences: [FISMA], [OMB A-130], [OMB A-108].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nPM-28 RISK FRAMING\nControl:\na. Identify and document:\n1. Assumptions affecting risk assessments, risk responses, and risk monitoring;\n2. Constraints affecting risk assessments, risk responses, and risk monitoring;\n3. Priorities and trade-offs considered by the organization for managing risk; and\n4. Organizational risk tolerance;\nb. Distribute the results of risk framing activities to [Assignment: organization-defined\npersonnel]; and\nc. Review and update risk framing considerations [Assignment: organization-defined\nfrequency].\nDiscussion: Risk framing is most effective when conducted at the organization level and in\nconsultation with stakeholders throughout the organization including mission, business, and\nsystem owners. The assumptions, constraints, risk tolerance, priorities, and trade-offs identified\nas part of the risk framing process inform the risk management strategy, which in turn informs\nthe conduct of risk assessment, risk response, and risk monitoring activities. Risk framing results\nare shared with organizational personnel, including mission and business owners, information\nCHAPTER THREE PAGE 218"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SR-10",
+        "control_title": "INSPECTION OF SYSTEMS OR COMPONENTS",
+        "start_page": 10,
+        "end_page": 10,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SR-10",
+            "SR-11"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SR-10",
+                "control_title": "INSPECTION OF SYSTEMS OR COMPONENTS",
+                "font_size": 11.0,
+                "start_page": 10
+            },
+            {
+                "control_code": "SR-11",
+                "control_title": "COMPONENT AUTHENTICITY",
+                "font_size": "text_extraction",
+                "start_page": 10
+            }
+        ]
+    },
+    "pdf_file": "SR-10_INSPECTION_OF_SYSTEMS_OR_COMPONENTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nReferences: [ISO 20243].\nSR-10 INSPECTION OF SYSTEMS OR COMPONENTS\nControl: Inspect the following systems or system components [Selection (one or more): at\nrandom; at [Assignment: organization-defined frequency], upon [Assignment: organization-\ndefined indications of need for inspection]] to detect tampering: [Assignment: organization-\ndefined systems or system components].\nDiscussion: The inspection of systems or systems components for tamper resistance and\ndetection addresses physical and logical tampering and is applied to systems and system\ncomponents removed from organization-controlled areas. Indications of a need for inspection\ninclude changes in packaging, specifications, factory location, or entity in which the part is\npurchased, and when individuals return from travel to high-risk locations.\nThis\nRelated Controls: AT-3, PM-30, SI-4, SI-7, SR-3, SR-4, SR-5, SR-9, SR-11.\npublication\nReferences: [ISO 20243].\nSR-11 COMPONENT AUTHENTICITY\nis\nControl: available\na. Develop and implement anti-counterfeit policy and procedures that include the means to\ndetect and prevent counterfeit components from entering the system; and\nfree\nb. Report counterfeit system components to [Selection (one or more): source of counterfeit\nof\ncomponent; [Assignment: organization-defined external reporting organizations];\ncharge\n[Assignment: organization-defined personnel or roles]].\nDiscussion: Sources of counterfeit components include manufacturers, developers, vendors, and\nfrom:\ncontractors. Anti-counterfeiting policies and procedures support tamper resistance and provide a\nlevel of protection against the introduction of malicious code. External reporting organizations\nhttps://doi.org/10.6028/NIST.SP.800-53r5\ninclude CISA.\nRelated Controls: PE-3, SA-4, SI-7, SR-9, SR-10.\nControl Enhancements:\n(1) COMPONENT AUTHENTICITY | ANTI-COUNTERFEIT TRAINING\nTrain [Assignment: organization-defined personnel or roles] to detect counterfeit system\ncomponents (including hardware, software, and firmware).\nDiscussion: None.\nRelated Controls: AT-3.\n(2) COMPONENT AUTHENTICITY | CONFIGURATION CONTROL FOR COMPONENT SERVICE AND REPAIR\nMaintain configuration control over the following system components awaiting service or\nrepair and serviced or repaired components awaiting return to service: [Assignment:\norganization-defined system components].\nDiscussion: None.\nRelated Controls: CM-3, MA-2, MA-4, SA-10.\n(3) COMPONENT AUTHENTICITY | ANTI-COUNTERFEIT SCANNING\nScan for counterfeit system components [Assignment: organization-defined frequency].\nDiscussion: The type of component determines the type of scanning to be conducted (e.g.,\nweb application scanning if the component is a web application).\nRelated Controls: RA-5.\nCHAPTER THREE PAGE 372"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\034-3_20_SUPPLY_CHAIN_RISK_MANAGEMENT\\3_20_SUPPLY_CHAIN_RISK_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

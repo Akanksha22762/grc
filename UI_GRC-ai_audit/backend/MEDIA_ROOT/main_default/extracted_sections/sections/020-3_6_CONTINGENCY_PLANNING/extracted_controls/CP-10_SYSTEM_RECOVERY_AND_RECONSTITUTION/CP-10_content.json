@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CP-10",
+        "control_title": "SYSTEM RECOVERY AND RECONSTITUTION",
+        "start_page": 14,
+        "end_page": 14,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CP-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CP-10",
+                "control_title": "SYSTEM RECOVERY AND RECONSTITUTION",
+                "font_size": "text_extraction",
+                "start_page": 14
+            }
+        ]
+    },
+    "pdf_file": "CP-10_SYSTEM_RECOVERY_AND_RECONSTITUTION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nCP-10 SYSTEM RECOVERY AND RECONSTITUTION\nControl: Provide for the recovery and reconstitution of the system to a known state within\n[Assignment: organization-defined time period consistent with recovery time and recovery point\nobjectives] after a disruption, compromise, or failure.\nDiscussion: Recovery is executing contingency plan activities to restore organizational mission\nand business functions. Reconstitution takes place following recovery and includes activities for\nreturning systems to fully operational states. Recovery and reconstitution operations reflect\nmission and business priorities; recovery point, recovery time, and reconstitution objectives; and\norganizational metrics consistent with contingency plan requirements. Reconstitution includes\nthe deactivation of interim system capabilities that may have been needed during recovery\noperations. Reconstitution also includes assessments of fully restored system capabilities,\nreestablishment of continuous monitoring activities, system reauthorization (if required), and\nThis\nactivities to prepare the system and organization for future disruptions, breaches, compromises,\nor failures. Recovery and reconstitution capabilities can include automated mechanisms and publication\nmanual procedures. Organizations establish recovery time and recovery point objectives as part\nof contingency planning.\nRelated Controls: CP-2, CP-4, CP-6, CP-7, CP-9, IR-4, SA-8, SC-24, SI-13.\nis\nControl Enhancements: available\n(1) SYSTEM RECOVERY AND RECONSTITUTION | CONTINGENCY PLAN TESTING\n[Withdrawn: Incorporated into CP-4.] free\n(2) SYSTEM RECOVERY AND RECONSTITUTION | TRANSACTION RECOVERY of\ncharge\nImplement transaction recovery for systems that are transaction-based.\nDiscussion: Transaction-based systems include database management systems and\nfrom:\ntransaction processing systems. Mechanisms supporting transaction recovery include\ntransaction rollback and transaction journaling.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: None.\n(3) SYSTEM RECOVERY AND RECONSTITUTION | COMPENSATING SECURITY CONTROLS\n[Withdrawn: Addressed through tailoring.]\n(4) SYSTEM RECOVERY AND RECONSTITUTION | RESTORE WITHIN TIME PERIOD\nProvide the capability to restore system components within [Assignment: organization-\ndefined restoration time periods] from configuration-controlled and integrity-protected\ninformation representing a known, operational state for the components.\nDiscussion: Restoration of system components includes reimaging, which restores the\ncomponents to known, operational states.\nRelated Controls: CM-2, CM-6.\n(5) SYSTEM RECOVERY AND RECONSTITUTION | FAILOVER CAPABILITY\n[Withdrawn: Incorporated into SI-13.]\n(6) SYSTEM RECOVERY AND RECONSTITUTION | COMPONENT PROTECTION\nProtect system components used for recovery and reconstitution.\nDiscussion: Protection of system recovery and reconstitution components (i.e., hardware,\nfirmware, and software) includes physical and technical controls. Backup and restoration\ncomponents used for recovery and reconstitution include router tables, compilers, and other\nsystem software.\nRelated Controls: AC-3, AC-6, MP-2, MP-4, PE-3, PE-6.\nCHAPTER THREE PAGE 128"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\020-3_6_CONTINGENCY_PLANNING\\3_6_CONTINGENCY_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

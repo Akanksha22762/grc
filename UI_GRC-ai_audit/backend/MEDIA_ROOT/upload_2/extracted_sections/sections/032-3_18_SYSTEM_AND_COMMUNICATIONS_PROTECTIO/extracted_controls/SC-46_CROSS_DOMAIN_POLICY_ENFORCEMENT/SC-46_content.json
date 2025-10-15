@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-46",
+        "control_title": "CROSS DOMAIN POLICY ENFORCEMENT",
+        "start_page": 38,
+        "end_page": 38,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-46",
+            "SC-47"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-46",
+                "control_title": "CROSS DOMAIN POLICY ENFORCEMENT",
+                "font_size": 11.0,
+                "start_page": 38
+            },
+            {
+                "control_code": "SC-47",
+                "control_title": "ALTERNATE COMMUNICATIONS PATHS",
+                "font_size": "text_extraction",
+                "start_page": 38
+            }
+        ]
+    },
+    "pdf_file": "SC-46_CROSS_DOMAIN_POLICY_ENFORCEMENT.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(b) Synchronize the internal system clocks to the authoritative time source when the time\ndifference is greater than [Assignment: organization-defined time period].\nDiscussion: Synchronization of internal system clocks with an authoritative source provides\nuniformity of time stamps for systems with multiple system clocks and systems connected\nover a network.\nRelated Controls: None.\n(2) SYSTEM TIME SYNCHRONIZATION | SECONDARY AUTHORITATIVE TIME SOURCE\n(a) Identify a secondary authoritative time source that is in a different geographic region\nthan the primary authoritative time source; and\n(b) Synchronize the internal system clocks to the secondary authoritative time source if\nthe primary authoritative time source is unavailable.\nThis\nDiscussion: It may be necessary to employ geolocation information to determine that the\nsecondary authoritative time source is in a different geographic region.\npublication\nRelated Controls: None.\nReferences: [IETF 5905].\nis\nSC-46 CROSS DOMAIN POLICY ENFORCEMENT available\nControl: Implement a policy enforcement mechanism [Selection: physically; logically] between\nthe physical and/or network interfaces for the connecting security domains.\nfree\nDiscussion: For logical policy enforcement mechanisms, organizations avoid creating a logical\nof\npath between interfaces to prevent the ability to bypass the policy enforcement mechanism. For\ncharge\nphysical policy enforcement mechanisms, the robustness of physical isolation afforded by the\nphysical implementation of policy enforcement to preclude the presence of logical covert\nchannels penetrating the security domain may be needed. Contact ncdsmo@nsa.gov for more from:\ninformation.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: AC-4, SC-7.\nControl Enhancements: None.\nReferences: [SP 800-160-1].\nSC-47 ALTERNATE COMMUNICATIONS PATHS\nControl: Establish [Assignment: organization-defined alternate communications paths] for\nsystem operations organizational command and control.\nDiscussion: An incident, whether adversarial- or nonadversarial-based, can disrupt established\ncommunications paths used for system operations and organizational command and control.\nAlternate communications paths reduce the risk of all communications paths being affected by\nthe same incident. To compound the problem, the inability of organizational officials to obtain\ntimely information about disruptions or to provide timely direction to operational elements after\na communications path incident, can impact the ability of the organization to respond to such\nincidents in a timely manner. Establishing alternate communications paths for command and\ncontrol purposes, including designating alternative decision makers if primary decision makers\nare unavailable and establishing the extent and limitations of their actions, can greatly facilitate\nthe organization’s ability to continue to operate and take appropriate actions during an incident.\nRelated Controls: CP-2, CP-8.\nControl Enhancements: None.\nReferences: [SP 800-34], [SP 800-61], [SP 800-160-2].\nCHAPTER THREE PAGE 329"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

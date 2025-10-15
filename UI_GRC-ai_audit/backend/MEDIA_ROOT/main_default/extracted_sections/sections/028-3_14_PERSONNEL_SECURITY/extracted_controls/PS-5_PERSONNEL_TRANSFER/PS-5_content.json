@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PS-5",
+        "control_title": "PERSONNEL TRANSFER",
+        "start_page": 4,
+        "end_page": 4,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-5"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-5",
+                "control_title": "PERSONNEL TRANSFER",
+                "font_size": 11.0,
+                "start_page": 4
+            }
+        ]
+    },
+    "pdf_file": "PS-5_PERSONNEL_TRANSFER.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nin cases related to the unavailability of supervisors, illnesses, or job abandonment. Exit\ninterviews are important for individuals with security clearances. The timely execution of\ntermination actions is essential for individuals who have been terminated for cause. In certain\nsituations, organizations consider disabling the system accounts of individuals who are being\nterminated prior to the individuals being notified.\nRelated Controls: AC-2, IA-4, PE-2, PM-12, PS-6, PS-7.\nControl Enhancements:\n(1) PERSONNEL TERMINATION | POST-EMPLOYMENT REQUIREMENTS\n(a) Notify terminated individuals of applicable, legally binding post-employment\nrequirements for the protection of organizational information; and\n(b) Require terminated individuals to sign an acknowledgment of post-employment\nThis\nrequirements as part of the organizational termination process.\nDiscussion: Organizations consult with the Office of the General Counsel regarding matters publication\nof post-employment requirements on terminated individuals.\nRelated Controls: None.\n(2) PERSONNEL TERMINATION | AUTOMATED ACTIONS is\navailable\nUse [Assignment: organization-defined automated mechanisms] to [Selection (one or\nmore): notify [Assignment: organization-defined personnel or roles] of individual\ntermination actions; disable access to system resources].\nfree\nDiscussion: In organizations with many employees, not all personnel who need to know\nof\nabout termination actions receive the appropriate notifications, or if such notifications are\ncharge\nreceived, they may not occur in a timely manner. Automated mechanisms can be used to\nsend automatic alerts or notifications to organizational personnel or roles when individuals\nare terminated. Such automatic alerts or notifications can be conveyed in a variety of ways, from:\nincluding via telephone, electronic mail, text message, or websites. Automated mechanisms\nhttps://doi.org/10.6028/NIST.SP.800-53r5\ncan also be employed to quickly and thoroughly disable access to system resources after an\nemployee is terminated.\nRelated Controls: None.\nReferences: None.\nPS-5 PERSONNEL TRANSFER\nControl:\na. Review and confirm ongoing operational need for current logical and physical access\nauthorizations to systems and facilities when individuals are reassigned or transferred to\nother positions within the organization;\nb. Initiate [Assignment: organization-defined transfer or reassignment actions] within\n[Assignment: organization-defined time period following the formal transfer action];\nc. Modify access authorization as needed to correspond with any changes in operational need\ndue to reassignment or transfer; and\nd. Notify [Assignment: organization-defined personnel or roles] within [Assignment:\norganization-defined time period].\nDiscussion: Personnel transfer applies when reassignments or transfers of individuals are\npermanent or of such extended duration as to make the actions warranted. Organizations define\nactions appropriate for the types of reassignments or transfers, whether permanent or extended.\nActions that may be required for personnel transfers or reassignments to other positions within\nCHAPTER THREE PAGE 225"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,45 @@
+PDF Sections Extracted:
+==================================================
+
+Control: PL-1 - POLICY AND PROCEDURES
+Folder: PL-1_POLICY_AND_PROCEDURES/
+PDF File: PL-1_POLICY_AND_PROCEDURES.pdf
+JSON File: PL-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: PL-2 - SYSTEM SECURITY AND PRIVACY PLANS
+Folder: PL-2_SYSTEM_SECURITY_AND_PRIVACY_PLANS/
+PDF File: PL-2_SYSTEM_SECURITY_AND_PRIVACY_PLANS.pdf
+JSON File: PL-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: PL-3 - SYSTEM SECURITY PLAN UPDATE
+Folder: PL-3_SYSTEM_SECURITY_PLAN_UPDATE/
+PDF File: PL-3_SYSTEM_SECURITY_PLAN_UPDATE.pdf
+JSON File: PL-3_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: PL-4 - RULES OF BEHAVIOR
+Folder: PL-4_RULES_OF_BEHAVIOR/
+PDF File: PL-4_RULES_OF_BEHAVIOR.pdf
+JSON File: PL-4_content.json
+Pages: 4-4 (1 pages)
+------------------------------
+Control: PL-5 - PRIVACY IMPACT ASSESSMENT
+Folder: PL-5_PRIVACY_IMPACT_ASSESSMENT/
+PDF File: PL-5_PRIVACY_IMPACT_ASSESSMENT.pdf
+JSON File: PL-5_content.json
+Pages: 5-6 (2 pages)
+------------------------------
+Control: PL-9 - CENTRAL MANAGEMENT
+Folder: PL-9_CENTRAL_MANAGEMENT/
+PDF File: PL-9_CENTRAL_MANAGEMENT.pdf
+JSON File: PL-9_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: PL-10 - BASELINE SELECTION
+Folder: PL-10_BASELINE_SELECTION/
+PDF File: PL-10_BASELINE_SELECTION.pdf
+JSON File: PL-10_content.json
+Pages: 8-9 (2 pages)
+------------------------------

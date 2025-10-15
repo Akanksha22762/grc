@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "RA-7",
+        "control_title": "RISK RESPONSE",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "RA-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "RA-7",
+                "control_title": "RISK RESPONSE",
+                "font_size": 11.0,
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "RA-7_RISK_RESPONSE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRA-7 RISK RESPONSE\nControl: Respond to findings from security and privacy assessments, monitoring, and audits in\naccordance with organizational risk tolerance.\nDiscussion: Organizations have many options for responding to risk including mitigating risk by\nimplementing new controls or strengthening existing controls, accepting risk with appropriate\njustification or rationale, sharing or transferring risk, or avoiding risk. The risk tolerance of the\norganization influences risk response decisions and actions. Risk response addresses the need to\ndetermine an appropriate response to risk before generating a plan of action and milestones\nentry. For example, the response may be to accept risk or reject risk, or it may be possible to\nmitigate the risk immediately so that a plan of action and milestones entry is not needed.\nHowever, if the risk response is to mitigate the risk, and the mitigation cannot be completed\nimmediately, a plan of action and milestones entry is generated.\nThis\nRelated Controls: CA-5, IR-9, PM-4, PM-28, RA-2, RA-3, SR-2.\npublication\nControl Enhancements: None.\nReferences: [FIPS 199], [FIPS 200], [SP 800-30], [SP 800-37], [SP 800-39], [SP 800-160-1].\nis\nRA-8 PRIVACY IMPACT ASSESSMENTS available\nControl: Conduct privacy impact assessments for systems, programs, or other activities before:\na. Developing or procuring information technology that processes personally identifiable free\ninformation; and\nof\nb. Initiating a new collection of personally identifiable information that: charge\n1. Will be processed using information technology; and\nfrom:\n2. Includes personally identifiable information permitting the physical or virtual (online)\ncontacting of a specific individual, if identical questions have been posed to, or identical\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nreporting requirements imposed on, ten or more individuals, other than agencies,\ninstrumentalities, or employees of the federal government.\nDiscussion: A privacy impact assessment is an analysis of how personally identifiable information\nis handled to ensure that handling conforms to applicable privacy requirements, determine the\nprivacy risks associated with an information system or activity, and evaluate ways to mitigate\nprivacy risks. A privacy impact assessment is both an analysis and a formal document that details\nthe process and the outcome of the analysis.\nOrganizations conduct and develop a privacy impact assessment with sufficient clarity and\nspecificity to demonstrate that the organization fully considered privacy and incorporated\nappropriate privacy protections from the earliest stages of the organization’s activity and\nthroughout the information life cycle. In order to conduct a meaningful privacy impact\nassessment, the organization’s senior agency official for privacy works closely with program\nmanagers, system owners, information technology experts, security officials, counsel, and other\nrelevant organization personnel. Moreover, a privacy impact assessment is not a time-restricted\nactivity that is limited to a particular milestone or stage of the information system or personally\nidentifiable information life cycles. Rather, the privacy analysis continues throughout the system\nand personally identifiable information life cycles. Accordingly, a privacy impact assessment is a\nliving document that organizations update whenever changes to the information technology,\nchanges to the organization’s practices, or other factors alter the privacy risks associated with\nthe use of such information technology.\nTo conduct the privacy impact assessment, organizations can use security and privacy risk\nassessments. Organizations may also use other related processes that may have different names,\nCHAPTER THREE PAGE 246"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\030-3_16_RISK_ASSESSMENT\\3_16_RISK_ASSESSMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

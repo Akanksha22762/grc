@@ -1,0 +1,103 @@
+{
+  "metadata": {
+    "task_id": "test_task_123",
+    "creation_timestamp": 1756580858,
+    "creation_date": "2025-08-31 00:37:38",
+    "total_policies": 1,
+    "total_sub_policies": 1,
+    "total_compliance_items": 2,
+    "unique_sections": [
+      "Test Section"
+    ],
+    "hierarchy_levels": 4
+  },
+  "hierarchy": {
+    "level_1_framework": {
+      "level": 1,
+      "type": "framework",
+      "data": {
+        "title": "Test Framework",
+        "description": "Test framework description",
+        "category": "Test Category",
+        "effectiveDate": "2024-01-01",
+        "startDate": "2024-01-01",
+        "endDate": "2024-12-31"
+      },
+      "children": [
+        {
+          "level": 2,
+          "type": "policy",
+          "section_name": "Test Section",
+          "section_index": 1,
+          "data": {
+            "documentUrl": "https://test.com",
+            "identifier": "TEST-001",
+            "createdBy": "Test User",
+            "reviewer": "Test Reviewer",
+            "policyName": "Test Policy",
+            "department": "Test Department",
+            "scope": "Test Scope",
+            "applicability": "Test Applicability",
+            "objective": "Test Objective",
+            "coverageRate": 85
+          },
+          "children": [
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "Test Section",
+              "sub_policy_index": 1,
+              "parent_policy_section": "Test Section",
+              "data": {
+                "section_name": "Test Section",
+                "Sub_policy_id": "TEST-SP-001",
+                "sub_policy_name": "Test Sub Policy",
+                "control": "Test control text with a) first item and b) second item",
+                "related_controls": [
+                  "RC-001",
+                  "RC-002"
+                ]
+              },
+              "children": [
+                {
+                  "level": 4,
+                  "type": "compliance",
+                  "section_name": "Test Section",
+                  "parent_section": "TEST-SP-001",
+                  "sub_policy_id": "TEST-SP-001",
+                  "compliance_index": 1,
+                  "compliance_id": "",
+                  "data": {
+                    "letter": "a",
+                    "name": "First Compliance Item",
+                    "description": "First compliance description",
+                    "status": "pending",
+                    "assignee": "Test Assignee",
+                    "dueDate": "2024-06-30"
+                  }
+                },
+                {
+                  "level": 4,
+                  "type": "compliance",
+                  "section_name": "Test Section",
+                  "parent_section": "TEST-SP-001",
+                  "sub_policy_id": "TEST-SP-001",
+                  "compliance_index": 2,
+                  "compliance_id": "",
+                  "data": {
+                    "letter": "b",
+                    "name": "Second Compliance Item",
+                    "description": "Second compliance description",
+                    "status": "in-progress",
+                    "assignee": "Test Assignee 2",
+                    "dueDate": "2024-07-30"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

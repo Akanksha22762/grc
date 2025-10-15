@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "IR-5",
+        "control_title": "INCIDENT MONITORING",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "IR-5"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IR-5",
+                "control_title": "INCIDENT MONITORING",
+                "font_size": "text_extraction",
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "IR-5_INCIDENT_MONITORING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\noperational personnel (e.g., security analysts, incident response personnel, systems security\nengineers) and implements a combination of technical, management, and operational\ncontrols (including monitoring, scanning, and forensics tools) to monitor, fuse, correlate,\nanalyze, and respond to threat and security-relevant event data from multiple sources.\nThese sources include perimeter defenses, network devices (e.g., routers, switches), and\nendpoint agent data feeds. The SOC provides a holistic situational awareness capability to\nhelp organizations determine the security posture of the system and organization. A SOC\ncapability can be obtained in a variety of ways. Larger organizations may implement a\ndedicated SOC while smaller organizations may employ third-party organizations to provide\nsuch a capability.\nRelated Controls: None.\n(15) INCIDENT HANDLING | PUBLIC RELATIONS AND REPUTATION REPAIR\nThis\n(a) Manage public relations associated with an incident; and\n(b) Employ measures to repair the reputation of the organization. publication\nDiscussion: It is important for an organization to have a strategy in place for addressing\nincidents that have been brought to the attention of the general public, have cast the\norganization in a negative light, or have affected the organization’s constituents (e.g.,\nis\npartners, customers). Such publicity can be extremely harmful to the organization and affect available\nits ability to carry out its mission and business functions. Taking proactive steps to repair the\norganization’s reputation is an essential aspect of reestablishing the trust and confidence of\nits constituents. free\nRelated Controls: None.\nof\ncharge\nReferences: [FASC18], [41 CFR 201], [OMB M-17-12], [SP 800-61], [SP 800-86], [SP 800-101], [SP\n800-150], [SP 800-160-2], [SP 800-184], [IR 7559].\nfrom:\nIR-5 INCIDENT MONITORING\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl: Track and document incidents.\nDiscussion: Documenting incidents includes maintaining records about each incident, the status\nof the incident, and other pertinent information necessary for forensics as well as evaluating\nincident details, trends, and handling. Incident information can be obtained from a variety of\nsources, including network monitoring, incident reports, incident response teams, user\ncomplaints, supply chain partners, audit monitoring, physical access monitoring, and user and\nadministrator reports. IR-4 provides information on the types of incidents that are appropriate\nfor monitoring.\nRelated Controls: AU-6, AU-7, IR-4, IR-6, IR-8, PE-6, PM-5, SC-5, SC-7, SI-3, SI-4, SI-7.\nControl Enhancements:\n(1) INCIDENT MONITORING | AUTOMATED TRACKING, DATA COLLECTION, AND ANALYSIS\nTrack incidents and collect and analyze incident information using [Assignment:\norganization-defined automated mechanisms].\nDiscussion: Automated mechanisms for tracking incidents and collecting and analyzing\nincident information include Computer Incident Response Centers or other electronic\ndatabases of incidents and network monitoring devices.\nRelated Controls: None.\nReferences: [SP 800-61].\nCHAPTER THREE PAGE 156"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\022-3_8_INCIDENT_RESPONSE\\3_8_INCIDENT_RESPONSE.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "IR-10",
+        "control_title": "INTEGRATEDINFORMATIONSECURITYANALYSISTEAM",
+        "start_page": 13,
+        "end_page": 13,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "IR-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IR-10",
+                "control_title": "INTEGRATEDINFORMATIONSECURITYANALYSISTEAM",
+                "font_size": 11.0,
+                "start_page": 13
+            }
+        ]
+    },
+    "pdf_file": "IR-10_INTEGRATEDINFORMATIONSECURITYANALYSISTEAM.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nand guidelines regarding the information and the restrictions imposed based on exposure to\nsuch information.\nRelated Controls: None.\nReferences: None.\nIR-10 INTEGRATED INFORMATION SECURITY ANALYSIS TEAM\n[Withdrawn: Moved to IR-4(11).]\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 161"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\022-3_8_INCIDENT_RESPONSE\\3_8_INCIDENT_RESPONSE.pdf",
+        "total_pages_extracted": 1
+    }
+}

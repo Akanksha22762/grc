@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PS-1",
+        "control_title": "POLICY AND PROCEDURES",
+        "start_page": 1,
+        "end_page": 1,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-1"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-1",
+                "control_title": "POLICY AND PROCEDURES",
+                "font_size": 11.0,
+                "start_page": 1
+            }
+        ]
+    },
+    "pdf_file": "PS-1_POLICY_AND_PROCEDURES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n3.14 PERSONNEL SECURITY\nQuick link to Personnel Security Summary Table\nPS-1 POLICY AND PROCEDURES\nControl:\na. Develop, document, and disseminate to [Assignment: organization-defined personnel or\nroles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-\nlevel] personnel security policy that:\nThis\n(a) Addresses purpose, scope, roles, responsibilities, management commitment,\ncoordination among organizational entities, and compliance; and publication\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies,\nstandards, and guidelines; and\n2. Procedures to facilitate the implementation of the personnel security policy and the is\navailable\nassociated personnel security controls;\nb. Designate an [Assignment: organization-defined official] to manage the development,\ndocumentation, and dissemination of the personnel security policy and procedures; and free\nc. Review and update the current personnel security: of\ncharge\n1. Policy [Assignment: organization-defined frequency] and following [Assignment:\norganization-defined events]; and\nfrom:\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment:\norganization-defined events].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Personnel security policy and procedures for the controls in the PS family that are\nimplemented within systems and organizations. The risk management strategy is an important\nfactor in establishing such policies and procedures. Policies and procedures contribute to security\nand privacy assurance. Therefore, it is important that security and privacy programs collaborate\non their development. Security and privacy program policies and procedures at the organization\nlevel are preferable, in general, and may obviate the need for mission level or system-specific\npolicies and procedures. The policy can be included as part of the general security and privacy\npolicy or be represented by multiple policies reflecting the complex nature of organizations.\nProcedures can be established for security and privacy programs, for mission/business processes,\nand for systems, if needed. Procedures describe how the policies or controls are implemented\nand can be directed at the individual or role that is the object of the procedure. Procedures can\nbe documented in system security and privacy plans or in one or more separate documents.\nEvents that may precipitate an update to personnel security policy and procedures include, but\nare not limited to, assessment or audit findings, security incidents or breaches, or changes in\napplicable laws, executive orders, directives, regulations, policies, standards, and guidelines.\nSimply restating controls does not constitute an organizational policy or procedure.\nRelated Controls: PM-9, PS-8, SI-12.\nControl Enhancements: None.\nReferences: [SP 800-12], [SP 800-30], [SP 800-39], [SP 800-100].\nCHAPTER THREE PAGE 222"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

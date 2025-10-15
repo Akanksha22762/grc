@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-15",
+        "control_title": "SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-15"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-15",
+                "control_title": "SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS",
+                "font_size": 11.0,
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "PM-15_SECURITY_AND_PRIVACY_GROUPS_AND_ASSOCIATIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements: None.\nReferences: [OMB A-130], [SP 800-37], [SP 800-39], [SP 800-53A], [SP 800-115], [SP 800-137].\nPM-15 SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS\nControl: Establish and institutionalize contact with selected groups and associations within the\nsecurity and privacy communities:\na. To facilitate ongoing security and privacy education and training for organizational\npersonnel;\nb. To maintain currency with recommended security and privacy practices, techniques, and\ntechnologies; and\nc. To share current security and privacy information, including threats, vulnerabilities, and This\nincidents.\npublication\nDiscussion: Ongoing contact with security and privacy groups and associations is important in an\nenvironment of rapidly changing technologies and threats. Groups and associations include\nspecial interest groups, professional associations, forums, news groups, users’ groups, and peer\ngroups of security and privacy professionals in similar organizations. Organizations select security is\navailable\nand privacy groups and associations based on mission and business functions. Organizations\nshare threat, vulnerability, and incident information as well as contextual insights, compliance\ntechniques, and privacy problems consistent with applicable laws, executive orders, directives,\nfree\npolicies, regulations, standards, and guidelines.\nof\nRelated Controls: SA-11, SI-5.\ncharge\nControl Enhancements: None.\nReferences: [OMB A-130]. from:\nPM-16 THREAT AWARENESS PROGRAM https://doi.org/10.6028/NIST.SP.800-53r5\nControl: Implement a threat awareness program that includes a cross-organization information-\nsharing capability for threat intelligence.\nDiscussion: Because of the constantly changing and increasing sophistication of adversaries,\nespecially the advanced persistent threat (APT), it may be more likely that adversaries can\nsuccessfully breach or compromise organizational systems. One of the best techniques to\naddress this concern is for organizations to share threat information, including threat events (i.e.,\ntactics, techniques, and procedures) that organizations have experienced, mitigations that\norganizations have found are effective against certain types of threats, and threat intelligence\n(i.e., indications and warnings about threats). Threat information sharing may be bilateral or\nmultilateral. Bilateral threat sharing includes government-to-commercial and government-to-\ngovernment cooperatives. Multilateral threat sharing includes organizations taking part in threat-\nsharing consortia. Threat information may require special agreements and protection, or it may\nbe freely shared.\nRelated Controls: IR-4, PM-12.\nControl Enhancements:\n(1) THREAT AWARENESS PROGRAM | AUTOMATED MEANS FOR SHARING THREAT INTELLIGENCE\nEmploy automated mechanisms to maximize the effectiveness of sharing threat\nintelligence information.\nDiscussion: To maximize the effectiveness of monitoring, it is important to know what\nthreat observables and indicators the sensors need to be searching for. By using well-\nCHAPTER THREE PAGE 211"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "control_info": {
+        "control_code": "CA-9",
+        "control_title": "INTERNAL SYSTEM CONNECTIONS",
+        "start_page": 12,
+        "end_page": 13,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "CA-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CA-9",
+                "control_title": "INTERNAL SYSTEM CONNECTIONS",
+                "font_size": 11.0,
+                "start_page": 12
+            }
+        ]
+    },
+    "pdf_file": "CA-9_INTERNAL_SYSTEM_CONNECTIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nprivacy posture of systems and organizations. Such attempts may include technology-based\nattacks and social engineering-based attacks. Technology-based attacks include interactions\nwith hardware, software, or firmware components and/or mission and business processes.\nSocial engineering-based attacks include interactions via email, telephone, shoulder surfing,\nor personal conversations. Red team exercises are most effective when conducted by\npenetration testing agents and teams with knowledge of and experience with current\nadversarial tactics, techniques, procedures, and tools. While penetration testing may be\nprimarily laboratory-based testing, organizations can use red team exercises to provide more\ncomprehensive assessments that reflect real-world conditions. The results from red team\nexercises can be used by organizations to improve security and privacy awareness and\ntraining and to assess control effectiveness.\nRelated Controls: None.\n(3) PENETRATION TESTING | FACILITY PENETRATION TESTING This\nEmploy a penetration testing process that includes [Assignment: organization-defined publication\nfrequency] [Selection: announced; unannounced] attempts to bypass or circumvent\ncontrols associated with physical access points to the facility.\nDiscussion: Penetration testing of physical access points can provide information on critical\nis\nvulnerabilities in the operating environments of organizational systems. Such information\navailable\ncan be used to correct weaknesses or deficiencies in physical controls that are necessary to\nprotect organizational systems.\nRelated Controls: CA-2, PE-3. free\nReferences: None. of\ncharge\nCA-9 INTERNAL SYSTEM CONNECTIONS\nControl: from:\na. Authorize internal connections of [Assignment: organization-defined system components or https://doi.org/10.6028/NIST.SP.800-53r5\nclasses of components] to the system;\nb. Document, for each internal connection, the interface characteristics, security and privacy\nrequirements, and the nature of the information communicated;\nc. Terminate internal system connections after [Assignment: organization-defined conditions];\nand\nd. Review [Assignment: organization-defined frequency] the continued need for each internal\nconnection.\nDiscussion: Internal system connections are connections between organizational systems and\nseparate constituent system components (i.e., connections between components that are part of\nthe same system) including components used for system development. Intra-system connections\ninclude connections with mobile devices, notebook and desktop computers, tablets, printers,\ncopiers, facsimile machines, scanners, sensors, and servers. Instead of authorizing each internal\nsystem connection individually, organizations can authorize internal connections for a class of\nsystem components with common characteristics and/or configurations, including printers,\nscanners, and copiers with a specified processing, transmission, and storage capability or smart\nphones and tablets with a specific baseline configuration. The continued need for an internal\nsystem connection is reviewed from the perspective of whether it provides support for\norganizational missions or business functions.\nRelated Controls: AC-3, AC-4, AC-18, AC-19, CM-2, IA-3, SC-7, SI-12.\nControl Enhancements:\nCHAPTER THREE PAGE 94"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(1) INTERNAL SYSTEM CONNECTIONS | COMPLIANCE CHECKS\nPerform security and privacy compliance checks on constituent system components prior\nto the establishment of the internal connection.\nDiscussion: Compliance checks include verification of the relevant baseline configuration.\nRelated Controls: CM-6.\nReferences: [SP 800-124], [IR 8023].\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 95"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\018-3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR\\3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR.pdf",
+        "total_pages_extracted": 2
+    }
+}

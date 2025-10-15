@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "MA-2",
+        "control_title": "CONTROLLED MAINTENANCE",
+        "start_page": 2,
+        "end_page": 3,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "MA-2",
+            "MA-3"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "MA-2",
+                "control_title": "CONTROLLED MAINTENANCE",
+                "font_size": "text_extraction",
+                "start_page": 2
+            },
+            {
+                "control_code": "MA-3",
+                "control_title": "MAINTENANCE TOOLS",
+                "font_size": 11.0,
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "MA-2_CONTROLLED_MAINTENANCE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nMA-2 CONTROLLED MAINTENANCE\nControl:\na. Schedule, document, and review records of maintenance, repair, and replacement on\nsystem components in accordance with manufacturer or vendor specifications and/or\norganizational requirements;\nb. Approve and monitor all maintenance activities, whether performed on site or remotely and\nwhether the system or system components are serviced on site or removed to another\nlocation;\nc. Require that [Assignment: organization-defined personnel or roles] explicitly approve the\nremoval of the system or system components from organizational facilities for off-site\nmaintenance, repair, or replacement;\nThis\nd. Sanitize equipment to remove the following information from associated media prior to\npublication\nremoval from organizational facilities for off-site maintenance, repair, or replacement:\n[Assignment: organization-defined information];\ne. Check all potentially impacted controls to verify that the controls are still functioning\nproperly following maintenance, repair, or replacement actions; and is\navailable\nf. Include the following information in organizational maintenance records: [Assignment:\norganization-defined information].\nfree\nDiscussion: Controlling system maintenance addresses the information security aspects of the\nsystem maintenance program and applies to all types of maintenance to system components of\nconducted by local or nonlocal entities. Maintenance includes peripherals such as scanners, charge\ncopiers, and printers. Information necessary for creating effective maintenance records includes\nthe date and time of maintenance, a description of the maintenance performed, names of the\nfrom:\nindividuals or group performing the maintenance, name of the escort, and system components\nor equipment that are removed or replaced. Organizations consider supply chain-related risks\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nassociated with replacement components for systems.\nRelated Controls: CM-2, CM-3, CM-4, CM-5, CM-8, MA-4, MP-6, PE-16, SI-2, SR-3, SR-4, SR-11.\nControl Enhancements:\n(1) CONTROLLED MAINTENANCE | RECORD CONTENT\n[Withdrawn: Incorporated into MA-2.]\n(2) CONTROLLED MAINTENANCE | AUTOMATED MAINTENANCE ACTIVITIES\n(a) Schedule, conduct, and document maintenance, repair, and replacement actions for\nthe system using [Assignment: organization-defined automated mechanisms]; and\n(b) Produce up-to date, accurate, and complete records of all maintenance, repair, and\nreplacement actions requested, scheduled, in process, and completed.\nDiscussion: The use of automated mechanisms to manage and control system maintenance\nprograms and activities helps to ensure the generation of timely, accurate, complete, and\nconsistent maintenance records.\nRelated Controls: MA-3.\nReferences: [OMB A-130], [IR 8023].\nMA-3 MAINTENANCE TOOLS\nControl:\na. Approve, control, and monitor the use of system maintenance tools; and\nCHAPTER THREE PAGE 163"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nb. Review previously approved system maintenance tools [Assignment: organization-defined\nfrequency].\nDiscussion: Approving, controlling, monitoring, and reviewing maintenance tools address\nsecurity-related issues associated with maintenance tools that are not within system\nauthorization boundaries and are used specifically for diagnostic and repair actions on\norganizational systems. Organizations have flexibility in determining roles for the approval of\nmaintenance tools and how that approval is documented. A periodic review of maintenance\ntools facilitates the withdrawal of approval for outdated, unsupported, irrelevant, or no-longer-\nused tools. Maintenance tools can include hardware, software, and firmware items and may be\npre-installed, brought in with maintenance personnel on media, cloud-based, or downloaded\nfrom a website. Such tools can be vehicles for transporting malicious code, either intentionally or\nunintentionally, into a facility and subsequently into systems. Maintenance tools can include\nhardware and software diagnostic test equipment and packet sniffers. The hardware and This\nsoftware components that support maintenance and are a part of the system (including the\npublication\nsoftware implementing utilities such as “ping,” “ls,” “ipconfig,” or the hardware and software\nimplementing the monitoring port of an Ethernet switch) are not addressed by maintenance\ntools.\nRelated Controls: MA-2, PE-16. is\navailable\nControl Enhancements:\n(1) MAINTENANCE TOOLS | INSPECT TOOLS\nfree\nInspect the maintenance tools used by maintenance personnel for improper or\nunauthorized modifications. of\ncharge\nDiscussion: Maintenance tools can be directly brought into a facility by maintenance\npersonnel or downloaded from a vendor’s website. If, upon inspection of the maintenance\ntools, organizations determine that the tools have been modified in an improper manner or from:\nthe tools contain malicious code, the incident is handled consistent with organizational\npolicies and procedures for incident handling. https://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: SI-7.\n(2) MAINTENANCE TOOLS | INSPECT MEDIA\nCheck media containing diagnostic and test programs for malicious code before the media\nare used in the system.\nDiscussion: If, upon inspection of media containing maintenance, diagnostic, and test\nprograms, organizations determine that the media contains malicious code, the incident is\nhandled consistent with organizational incident handling policies and procedures.\nRelated Controls: SI-3.\n(3) MAINTENANCE TOOLS | PREVENT UNAUTHORIZED REMOVAL\nPrevent the removal of maintenance equipment containing organizational information by:\n(a) Verifying that there is no organizational information contained on the equipment;\n(b) Sanitizing or destroying the equipment;\n(c) Retaining the equipment within the facility; or\n(d) Obtaining an exemption from [Assignment: organization-defined personnel or roles]\nexplicitly authorizing removal of the equipment from the facility.\nDiscussion: Organizational information includes all information owned by organizations and\nany information provided to organizations for which the organizations serve as information\nstewards.\nRelated Controls: MP-6.\nCHAPTER THREE PAGE 164"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\023-3_9_MAINTENANCE\\3_9_MAINTENANCE.pdf",
+        "total_pages_extracted": 2
+    }
+}

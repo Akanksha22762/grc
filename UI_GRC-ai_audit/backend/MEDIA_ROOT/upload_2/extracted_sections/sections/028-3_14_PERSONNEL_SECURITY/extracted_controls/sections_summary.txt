@@ -1,0 +1,45 @@
+PDF Sections Extracted:
+==================================================
+
+Control: PS-1 - POLICY AND PROCEDURES
+Folder: PS-1_POLICY_AND_PROCEDURES/
+PDF File: PS-1_POLICY_AND_PROCEDURES.pdf
+JSON File: PS-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: PS-2 - POSITION RISK DESIGNATION
+Folder: PS-2_POSITION_RISK_DESIGNATION/
+PDF File: PS-2_POSITION_RISK_DESIGNATION.pdf
+JSON File: PS-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: PS-4 - PERSONNEL TERMINATION
+Folder: PS-4_PERSONNEL_TERMINATION/
+PDF File: PS-4_PERSONNEL_TERMINATION.pdf
+JSON File: PS-4_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: PS-5 - PERSONNEL TRANSFER
+Folder: PS-5_PERSONNEL_TRANSFER/
+PDF File: PS-5_PERSONNEL_TRANSFER.pdf
+JSON File: PS-5_content.json
+Pages: 4-4 (1 pages)
+------------------------------
+Control: PS-6 - ACCESS AGREEMENTS
+Folder: PS-6_ACCESS_AGREEMENTS/
+PDF File: PS-6_ACCESS_AGREEMENTS.pdf
+JSON File: PS-6_content.json
+Pages: 5-5 (1 pages)
+------------------------------
+Control: PS-7 - EXTERNAL PERSONNEL SECURITY
+Folder: PS-7_EXTERNAL_PERSONNEL_SECURITY/
+PDF File: PS-7_EXTERNAL_PERSONNEL_SECURITY.pdf
+JSON File: PS-7_content.json
+Pages: 6-6 (1 pages)
+------------------------------
+Control: PS-9 - POSITION DESCRIPTIONS
+Folder: PS-9_POSITION_DESCRIPTIONS/
+PDF File: PS-9_POSITION_DESCRIPTIONS.pdf
+JSON File: PS-9_content.json
+Pages: 7-7 (1 pages)
+------------------------------

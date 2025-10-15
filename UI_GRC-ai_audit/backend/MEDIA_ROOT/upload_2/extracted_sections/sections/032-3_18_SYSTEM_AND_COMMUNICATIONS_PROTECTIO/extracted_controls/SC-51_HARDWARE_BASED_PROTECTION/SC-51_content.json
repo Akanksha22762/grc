@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-51",
+        "control_title": "HARDWARE-BASED PROTECTION",
+        "start_page": 40,
+        "end_page": 40,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-51"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-51",
+                "control_title": "HARDWARE-BASED PROTECTION",
+                "font_size": 11.0,
+                "start_page": 40
+            }
+        ]
+    },
+    "pdf_file": "SC-51_HARDWARE_BASED_PROTECTION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nSC-51 HARDWARE-BASED PROTECTION\nControl:\na. Employ hardware-based, write-protect for [Assignment: organization-defined system\nfirmware components]; and\nb. Implement specific procedures for [Assignment: organization-defined authorized individuals]\nto manually disable hardware write-protect for firmware modifications and re-enable the\nwrite-protect prior to returning to operational mode.\nDiscussion: None.\nRelated Controls: None.\nControl Enhancements: None.\nThis\nReferences: None.\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 331"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

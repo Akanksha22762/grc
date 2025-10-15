@@ -1,0 +1,81 @@
+PDF Sections Extracted:
+==================================================
+
+Control: PE-1 - POLICY AND PROCEDURES
+Folder: PE-1_POLICY_AND_PROCEDURES/
+PDF File: PE-1_POLICY_AND_PROCEDURES.pdf
+JSON File: PE-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: PE-2 - PHYSICAL ACCESS AUTHORIZATIONS
+Folder: PE-2_PHYSICAL_ACCESS_AUTHORIZATIONS/
+PDF File: PE-2_PHYSICAL_ACCESS_AUTHORIZATIONS.pdf
+JSON File: PE-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: PE-3 - PHYSICAL ACCESS CONTROL
+Folder: PE-3_PHYSICAL_ACCESS_CONTROL/
+PDF File: PE-3_PHYSICAL_ACCESS_CONTROL.pdf
+JSON File: PE-3_content.json
+Pages: 3-4 (2 pages)
+------------------------------
+Control: PE-4 - ACCESS CONTROL FOR TRANSMISSION
+Folder: PE-4_ACCESS_CONTROL_FOR_TRANSMISSION/
+PDF File: PE-4_ACCESS_CONTROL_FOR_TRANSMISSION.pdf
+JSON File: PE-4_content.json
+Pages: 5-5 (1 pages)
+------------------------------
+Control: PE-6 - MONITORING PHYSICAL ACCESS
+Folder: PE-6_MONITORING_PHYSICAL_ACCESS/
+PDF File: PE-6_MONITORING_PHYSICAL_ACCESS.pdf
+JSON File: PE-6_content.json
+Pages: 6-6 (1 pages)
+------------------------------
+Control: PE-7 - VISITOR CONTROL
+Folder: PE-7_VISITOR_CONTROL/
+PDF File: PE-7_VISITOR_CONTROL.pdf
+JSON File: PE-7_content.json
+Pages: 7-8 (2 pages)
+------------------------------
+Control: PE-10 - EMERGENCY SHUTOFF
+Folder: PE-10_EMERGENCY_SHUTOFF/
+PDF File: PE-10_EMERGENCY_SHUTOFF.pdf
+JSON File: PE-10_content.json
+Pages: 9-9 (1 pages)
+------------------------------
+Control: PE-12 - EMERGENCY LIGHTING
+Folder: PE-12_EMERGENCY_LIGHTING/
+PDF File: PE-12_EMERGENCY_LIGHTING.pdf
+JSON File: PE-12_content.json
+Pages: 10-10 (1 pages)
+------------------------------
+Control: PE-14 - ENVIRONMENTAL CONTROLS
+Folder: PE-14_ENVIRONMENTAL_CONTROLS/
+PDF File: PE-14_ENVIRONMENTAL_CONTROLS.pdf
+JSON File: PE-14_content.json
+Pages: 11-11 (1 pages)
+------------------------------
+Control: PE-15 - WATER DAMAGE PROTECTION
+Folder: PE-15_WATER_DAMAGE_PROTECTION/
+PDF File: PE-15_WATER_DAMAGE_PROTECTION.pdf
+JSON File: PE-15_content.json
+Pages: 12-12 (1 pages)
+------------------------------
+Control: PE-17 - ALTERNATE WORK SITE
+Folder: PE-17_ALTERNATE_WORK_SITE/
+PDF File: PE-17_ALTERNATE_WORK_SITE.pdf
+JSON File: PE-17_content.json
+Pages: 13-13 (1 pages)
+------------------------------
+Control: PE-20 - ASSET MONITORING AND TRACKING
+Folder: PE-20_ASSET_MONITORING_AND_TRACKING/
+PDF File: PE-20_ASSET_MONITORING_AND_TRACKING.pdf
+JSON File: PE-20_content.json
+Pages: 14-14 (1 pages)
+------------------------------
+Control: PE-23 - FACILITY LOCATION
+Folder: PE-23_FACILITY_LOCATION/
+PDF File: PE-23_FACILITY_LOCATION.pdf
+JSON File: PE-23_content.json
+Pages: 15-15 (1 pages)
+------------------------------

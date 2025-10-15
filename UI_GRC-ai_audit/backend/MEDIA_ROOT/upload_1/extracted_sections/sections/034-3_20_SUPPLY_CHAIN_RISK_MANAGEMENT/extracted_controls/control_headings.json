@@ -1,0 +1,191 @@
+{
+    "control_headings": [
+        {
+            "control_code": "SR-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "SR-2",
+            "control_title": "SUPPLY CHAIN RISK MANAGEMENT PLAN",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "SR-3",
+            "control_title": "SUPPLY CHAIN CONTROLS AND PROCESSES",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "SR-4",
+            "control_title": "PROVENANCE",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "SR-6",
+            "control_title": "SUPPLIER ASSESSMENTS AND REVIEWS",
+            "font_size": 11.0,
+            "start_page": 7
+        },
+        {
+            "control_code": "SR-7",
+            "control_title": "SUPPLY CHAIN OPERATIONS SECURITY",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "SR-8",
+            "control_title": "NOTIFICATION AGREEMENTS",
+            "font_size": 11.0,
+            "start_page": 9
+        },
+        {
+            "control_code": "SR-9",
+            "control_title": "TAMPER RESISTANCE AND DETECTION",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "SR-10",
+            "control_title": "INSPECTION OF SYSTEMS OR COMPONENTS",
+            "font_size": 11.0,
+            "start_page": 10
+        },
+        {
+            "control_code": "SR-11",
+            "control_title": "COMPONENT AUTHENTICITY",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "SR-12",
+            "control_title": "COMPONENT DISPOSAL",
+            "font_size": 11.0,
+            "start_page": 11
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "SR-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "SR-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "SR-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "SR-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-1"
+            ]
+        },
+        {
+            "control_code": "SR-2",
+            "control_title": "SUPPLY CHAIN RISK MANAGEMENT PLAN",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "SR-2_SUPPLY_CHAIN_RISK_MANAGEMENT_PLAN",
+            "pdf_file": "SR-2_SUPPLY_CHAIN_RISK_MANAGEMENT_PLAN.pdf",
+            "json_file": "SR-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-2"
+            ]
+        },
+        {
+            "control_code": "SR-3",
+            "control_title": "SUPPLY CHAIN CONTROLS AND PROCESSES",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "SR-3_SUPPLY_CHAIN_CONTROLS_AND_PROCESSES",
+            "pdf_file": "SR-3_SUPPLY_CHAIN_CONTROLS_AND_PROCESSES.pdf",
+            "json_file": "SR-3_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-3"
+            ]
+        },
+        {
+            "control_code": "SR-4",
+            "control_title": "PROVENANCE",
+            "start_page": 4,
+            "end_page": 6,
+            "folder_name": "SR-4_PROVENANCE",
+            "pdf_file": "SR-4_PROVENANCE.pdf",
+            "json_file": "SR-4_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "SR-4"
+            ]
+        },
+        {
+            "control_code": "SR-6",
+            "control_title": "SUPPLIER ASSESSMENTS AND REVIEWS",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "SR-6_SUPPLIER_ASSESSMENTS_AND_REVIEWS",
+            "pdf_file": "SR-6_SUPPLIER_ASSESSMENTS_AND_REVIEWS.pdf",
+            "json_file": "SR-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-6"
+            ]
+        },
+        {
+            "control_code": "SR-7",
+            "control_title": "SUPPLY CHAIN OPERATIONS SECURITY",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "SR-7_SUPPLY_CHAIN_OPERATIONS_SECURITY",
+            "pdf_file": "SR-7_SUPPLY_CHAIN_OPERATIONS_SECURITY.pdf",
+            "json_file": "SR-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-7"
+            ]
+        },
+        {
+            "control_code": "SR-8",
+            "control_title": "NOTIFICATION AGREEMENTS",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "SR-8_NOTIFICATION_AGREEMENTS",
+            "pdf_file": "SR-8_NOTIFICATION_AGREEMENTS.pdf",
+            "json_file": "SR-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-8",
+                "SR-9"
+            ]
+        },
+        {
+            "control_code": "SR-10",
+            "control_title": "INSPECTION OF SYSTEMS OR COMPONENTS",
+            "start_page": 10,
+            "end_page": 10,
+            "folder_name": "SR-10_INSPECTION_OF_SYSTEMS_OR_COMPONENTS",
+            "pdf_file": "SR-10_INSPECTION_OF_SYSTEMS_OR_COMPONENTS.pdf",
+            "json_file": "SR-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-10",
+                "SR-11"
+            ]
+        },
+        {
+            "control_code": "SR-12",
+            "control_title": "COMPONENT DISPOSAL",
+            "start_page": 11,
+            "end_page": 11,
+            "folder_name": "SR-12_COMPONENT_DISPOSAL",
+            "pdf_file": "SR-12_COMPONENT_DISPOSAL.pdf",
+            "json_file": "SR-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SR-12"
+            ]
+        }
+    ]
+}

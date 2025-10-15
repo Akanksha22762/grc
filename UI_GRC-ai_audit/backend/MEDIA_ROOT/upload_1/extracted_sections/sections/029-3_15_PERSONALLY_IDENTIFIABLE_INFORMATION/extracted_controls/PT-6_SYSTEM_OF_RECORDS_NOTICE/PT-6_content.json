@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PT-6",
+        "control_title": "SYSTEM OF RECORDS NOTICE",
+        "start_page": 7,
+        "end_page": 7,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PT-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PT-6",
+                "control_title": "SYSTEM OF RECORDS NOTICE",
+                "font_size": "text_extraction",
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "PT-6_SYSTEM_OF_RECORDS_NOTICE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements: None.\nReferences: [PRIVACT], [OMB A-130], [OMB A-108].\nPT-6 SYSTEM OF RECORDS NOTICE\nControl: For systems that process information that will be maintained in a Privacy Act system of\nrecords:\na. Draft system of records notices in accordance with OMB guidance and submit new and\nsignificantly modified system of records notices to the OMB and appropriate congressional\ncommittees for advance review;\nb. Publish system of records notices in the Federal Register; and\nc. Keep system of records notices accurate, up-to-date, and scoped in accordance with policy. This\nDiscussion: The [PRIVACT] requires that federal agencies publish a system of records notice in publication\nthe Federal Register upon the establishment and/or modification of a [PRIVACT] system of\nrecords. As a general matter, a system of records notice is required when an agency maintains a\ngroup of any records under the control of the agency from which information is retrieved by the\nname of an individual or by some identifying number, symbol, or other identifier. The notice is\navailable\ndescribes the existence and character of the system and identifies the system of records, the\npurpose(s) of the system, the authority for maintenance of the records, the categories of records\nmaintained in the system, the categories of individuals about whom records are maintained, the\nfree\nroutine uses to which the records are subject, and additional details about the system as\ndescribed in [OMB A-108]. of\ncharge\nRelated Controls: AC-3, PM-20, PT-2, PT-3, PT-5.\nControl Enhancements:\nfrom:\n(1) SYSTEM OF RECORDS NOTICE | ROUTINE USES\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReview all routine uses published in the system of records notice at [Assignment:\norganization-defined frequency] to ensure continued accuracy, and to ensure that routine\nuses continue to be compatible with the purpose for which the information was collected.\nDiscussion: A [PRIVACT] routine use is a particular kind of disclosure of a record outside of\nthe federal agency maintaining the system of records. A routine use is an exception to the\n[PRIVACT] prohibition on the disclosure of a record in a system of records without the prior\nwritten consent of the individual to whom the record pertains. To qualify as a routine use,\nthe disclosure must be for a purpose that is compatible with the purpose for which the\ninformation was originally collected. The [PRIVACT] requires agencies to describe each\nroutine use of the records maintained in the system of records, including the categories of\nusers of the records and the purpose of the use. Agencies may only establish routine uses by\nexplicitly publishing them in the relevant system of records notice.\nRelated Controls: None.\n(2) SYSTEM OF RECORDS NOTICE | EXEMPTION RULES\nReview all Privacy Act exemptions claimed for the system of records at [Assignment:\norganization-defined frequency] to ensure they remain appropriate and necessary in\naccordance with law, that they have been promulgated as regulations, and that they are\naccurately described in the system of records notice.\nDiscussion: The [PRIVACT] includes two sets of provisions that allow federal agencies to\nclaim exemptions from certain requirements in the statute. In certain circumstances, these\nprovisions allow agencies to promulgate regulations to exempt a system of records from\nselect provisions of the [PRIVACT]. At a minimum, organizations’ [PRIVACT] exemption\nCHAPTER THREE PAGE 235"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\029-3_15_PERSONALLY_IDENTIFIABLE_INFORMATION\\3_15_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PE-12",
+        "control_title": "EMERGENCY LIGHTING",
+        "start_page": 10,
+        "end_page": 10,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-12",
+            "PE-13"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-12",
+                "control_title": "EMERGENCY LIGHTING",
+                "font_size": "text_extraction",
+                "start_page": 10
+            },
+            {
+                "control_code": "PE-13",
+                "control_title": "FIRE PROTECTION",
+                "font_size": "text_extraction",
+                "start_page": 10
+            }
+        ]
+    },
+    "pdf_file": "PE-12_EMERGENCY_LIGHTING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(b) Not reliant on external power generation; and\n(c) Capable of maintaining [Selection: minimally required operational capability; full\noperational capability] in the event of an extended loss of the primary power source.\nDiscussion: The provision of a long-term, self-contained power supply can be satisfied by\nusing one or more generators with sufficient capacity to meet the needs of the organization.\nRelated Controls: None.\nReferences: None.\nPE-12 EMERGENCY LIGHTING\nControl: Employ and maintain automatic emergency lighting for the system that activates in the\nevent of a power outage or disruption and that covers emergency exits and evacuation routes\nThis\nwithin the facility.\nDiscussion: The provision of emergency lighting applies primarily to organizational facilities that publication\ncontain concentrations of system resources, including data centers, server rooms, and\nmainframe computer rooms. Emergency lighting provisions for the system are described in the\ncontingency plan for the organization. If emergency lighting for the system fails or cannot be\nis\nprovided, organizations consider alternate processing sites for power-related contingencies.\navailable\nRelated Controls: CP-2, CP-7.\nControl Enhancements:\nfree\n(1) EMERGENCY LIGHTING | ESSENTIAL MISSION AND BUSINESS FUNCTIONS\nof\nProvide emergency lighting for all areas within the facility supporting essential mission and charge\nbusiness functions.\nDiscussion: Organizations define their essential missions and functions. from:\nRelated Controls: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReferences: None.\nPE-13 FIRE PROTECTION\nControl: Employ and maintain fire detection and suppression systems that are supported by an\nindependent energy source.\nDiscussion: The provision of fire detection and suppression systems applies primarily to\norganizational facilities that contain concentrations of system resources, including data centers,\nserver rooms, and mainframe computer rooms. Fire detection and suppression systems that may\nrequire an independent energy source include sprinkler systems and smoke detectors. An\nindependent energy source is an energy source, such as a microgrid, that is separate, or can be\nseparated, from the energy sources providing power for the other parts of the facility.\nRelated Controls: AT-3.\nControl Enhancements:\n(1) FIRE PROTECTION | DETECTION SYSTEMS — AUTOMATIC ACTIVATION AND NOTIFICATION\nEmploy fire detection systems that activate automatically and notify [Assignment:\norganization-defined personnel or roles] and [Assignment: organization-defined\nemergency responders] in the event of a fire.\nDiscussion: Organizations can identify personnel, roles, and emergency responders if\nindividuals on the notification list need to have access authorizations or clearances (e.g., to\nenter to facilities where access is restricted due to the classification or impact level of\nCHAPTER THREE PAGE 188"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

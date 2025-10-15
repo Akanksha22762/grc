@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-12",
+        "control_title": "INSIDER THREAT PROGRAM",
+        "start_page": 7,
+        "end_page": 7,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-12"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-12",
+                "control_title": "INSIDER THREAT PROGRAM",
+                "font_size": 11.0,
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "PM-12_INSIDER_THREAT_PROGRAM.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nc. Review and revise the mission and business processes [Assignment: organization-defined\nfrequency].\nDiscussion: Protection needs are technology-independent capabilities that are required to\ncounter threats to organizations, individuals, systems, and the Nation through the compromise\nof information (i.e., loss of confidentiality, integrity, availability, or privacy). Information\nprotection and personally identifiable information processing needs are derived from the mission\nand business needs defined by organizational stakeholders, the mission and business processes\ndesigned to meet those needs, and the organizational risk management strategy. Information\nprotection and personally identifiable information processing needs determine the required\ncontrols for the organization and the systems. Inherent to defining protection and personally\nidentifiable information processing needs is an understanding of the adverse impact that could\nresult if a compromise or breach of information occurs. The categorization process is used to\nmake such potential impact determinations. Privacy risks to individuals can arise from the This\ncompromise of personally identifiable information, but they can also arise as unintended\npublication\nconsequences or a byproduct of the processing of personally identifiable information at any\nstage of the information life cycle. Privacy risk assessments are used to prioritize the risks that\nare created for individuals from system processing of personally identifiable information. These\nrisk assessments enable the selection of the required privacy controls for the organization and\nis\nsystems. Mission and business process definitions and the associated protection requirements available\nare documented in accordance with organizational policies and procedures.\nRelated Controls: CP-2, PL-2, PM-7, PM-8, RA-2, RA-3, RA-9, SA-2.\nfree\nControl Enhancements: None.\nof\nReferences: [OMB A-130], [FIPS 199],[SP 800-39], [SP 800-60-1], [SP 800-60-2], [SP 800-160-1]. charge\nPM-12 INSIDER THREAT PROGRAM\nfrom:\nControl: Implement an insider threat program that includes a cross-discipline insider threat\nincident handling team. https://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Organizations that handle classified information are required, under Executive Order\n13587 [EO 13587] and the National Insider Threat Policy [ODNI NITP], to establish insider threat\nprograms. The same standards and guidelines that apply to insider threat programs in classified\nenvironments can also be employed effectively to improve the security of controlled unclassified\nand other information in non-national security systems. Insider threat programs include controls\nto detect and prevent malicious insider activity through the centralized integration and analysis\nof both technical and nontechnical information to identify potential insider threat concerns. A\nsenior official is designated by the department or agency head as the responsible individual to\nimplement and provide oversight for the program. In addition to the centralized integration and\nanalysis capability, insider threat programs require organizations to prepare department or\nagency insider threat policies and implementation plans, conduct host-based user monitoring of\nindividual employee activities on government-owned classified computers, provide insider threat\nawareness training to employees, receive access to information from offices in the department\nor agency for insider threat analysis, and conduct self-assessments of department or agency\ninsider threat posture.\nInsider threat programs can leverage the existence of incident handling teams that organizations\nmay already have in place, such as computer security incident response teams. Human resources\nrecords are especially important in this effort, as there is compelling evidence to show that some\ntypes of insider crimes are often preceded by nontechnical behaviors in the workplace, including\nongoing patterns of disgruntled behavior and conflicts with coworkers and other colleagues.\nThese precursors can guide organizational officials in more focused, targeted monitoring efforts.\nHowever, the use of human resource records could raise significant concerns for privacy. The\nCHAPTER THREE PAGE 209"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

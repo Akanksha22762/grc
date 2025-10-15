@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PT-8",
+        "control_title": "COMPUTER MATCHING REQUIREMENTS",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PT-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PT-8",
+                "control_title": "COMPUTER MATCHING REQUIREMENTS",
+                "font_size": 11.0,
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "PT-8_COMPUTER_MATCHING_REQUIREMENTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPT-8 COMPUTER MATCHING REQUIREMENTS\nControl: When a system or organization processes information for the purpose of conducting a\nmatching program:\na. Obtain approval from the Data Integrity Board to conduct the matching program;\nb. Develop and enter into a computer matching agreement;\nc. Publish a matching notice in the Federal Register;\nd. Independently verify the information produced by the matching program before taking\nadverse action against an individual, if required; and\ne. Provide individuals with notice and an opportunity to contest the findings before taking\nadverse action against an individual.\nThis\nDiscussion: The [PRIVACT] establishes requirements for federal and non-federal agencies if they\npublication\nengage in a matching program. In general, a matching program is a computerized comparison of\nrecords from two or more automated [PRIVACT] systems of records or an automated system of\nrecords and automated records maintained by a non-federal agency (or agent thereof). A\nmatching program either pertains to federal benefit programs or federal personnel or payroll\nis\nrecords. A federal benefit match is performed to determine or verify eligibility for payments available\nunder federal benefit programs or to recoup payments or delinquent debts under federal benefit\nprograms. A matching program involves not just the matching activity itself but also the\ninvestigative follow-up and ultimate action, if any. free\nRelated Controls: PM-24. of\ncharge\nControl Enhancements: None.\nReferences: [PRIVACT], [CMPPA], [OMB A-130], [OMB A-108].\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 237"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\029-3_15_PERSONALLY_IDENTIFIABLE_INFORMATION\\3_15_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+        "total_pages_extracted": 1
+    }
+}

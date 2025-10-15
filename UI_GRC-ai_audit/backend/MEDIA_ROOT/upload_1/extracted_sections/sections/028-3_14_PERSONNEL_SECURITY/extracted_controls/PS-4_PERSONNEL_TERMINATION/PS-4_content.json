@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PS-4",
+        "control_title": "PERSONNEL TERMINATION",
+        "start_page": 3,
+        "end_page": 3,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-4"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-4",
+                "control_title": "PERSONNEL TERMINATION",
+                "font_size": 11.0,
+                "start_page": 3
+            }
+        ]
+    },
+    "pdf_file": "PS-4_PERSONNEL_TERMINATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ninformation. Access authorizations are enforced by system access controls (see AC-3) and\nflow controls (see AC-4).\nRelated Controls: AC-3, AC-4.\n(2) PERSONNEL SCREENING | FORMAL INDOCTRINATION\nVerify that individuals accessing a system processing, storing, or transmitting types of\nclassified information that require formal indoctrination, are formally indoctrinated for all\nthe relevant types of information to which they have access on the system.\nDiscussion: Types of classified information that require formal indoctrination include Special\nAccess Program (SAP), Restricted Data (RD), and Sensitive Compartmented Information (SCI).\nRelated Controls: AC-3, AC-4.\n(3) PERSONNEL SCREENING | INFORMATION REQUIRING SPECIAL PROTECTIVE MEASURES\nThis\nVerify that individuals accessing a system processing, storing, or transmitting information\npublication\nrequiring special protection:\n(a) Have valid access authorizations that are demonstrated by assigned official\ngovernment duties; and\n(b) Satisfy [Assignment: organization-defined additional personnel screening criteria]. is\navailable\nDiscussion: Organizational information that requires special protection includes controlled\nunclassified information. Personnel security criteria include position sensitivity background\nscreening requirements.\nfree\nRelated Controls: None.\nof\n(4) PERSONNEL SCREENING | CITIZENSHIP REQUIREMENTS charge\nVerify that individuals accessing a system processing, storing, or transmitting [Assignment:\norganization-defined information types] meet [Assignment: organization-defined from:\ncitizenship requirements].\nDiscussion: None. https://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: None.\nReferences: [EO 13526], [EO 13587], [FIPS 199], [FIPS 201-2], [SP 800-60-1], [SP 800-60-2], [SP\n800-73-4], [SP 800-76-2], [SP 800-78-4].\nPS-4 PERSONNEL TERMINATION\nControl: Upon termination of individual employment:\na. Disable system access within [Assignment: organization-defined time period];\nb. Terminate or revoke any authenticators and credentials associated with the individual;\nc. Conduct exit interviews that include a discussion of [Assignment: organization-defined\ninformation security topics];\nd. Retrieve all security-related organizational system-related property; and\ne. Retain access to organizational information and systems formerly controlled by terminated\nindividual.\nDiscussion: System property includes hardware authentication tokens, system administration\ntechnical manuals, keys, identification cards, and building passes. Exit interviews ensure that\nterminated individuals understand the security constraints imposed by being former employees\nand that proper accountability is achieved for system-related property. Security topics at exit\ninterviews include reminding individuals of nondisclosure agreements and potential limitations\non future employment. Exit interviews may not always be possible for some individuals, including\nCHAPTER THREE PAGE 224"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

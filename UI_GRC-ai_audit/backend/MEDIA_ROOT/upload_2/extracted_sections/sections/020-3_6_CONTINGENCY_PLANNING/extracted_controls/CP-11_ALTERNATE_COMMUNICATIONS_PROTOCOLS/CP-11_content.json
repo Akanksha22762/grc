@@ -1,0 +1,50 @@
+{
+    "control_info": {
+        "control_code": "CP-11",
+        "control_title": "ALTERNATE COMMUNICATIONS PROTOCOLS",
+        "start_page": 15,
+        "end_page": 16,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "CP-11",
+            "CP-12",
+            "CP-13"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CP-11",
+                "control_title": "ALTERNATE COMMUNICATIONS PROTOCOLS",
+                "font_size": 11.0,
+                "start_page": 15
+            },
+            {
+                "control_code": "CP-12",
+                "control_title": "SAFE MODE",
+                "font_size": "text_extraction",
+                "start_page": 15
+            },
+            {
+                "control_code": "CP-13",
+                "control_title": "ALTERNATIVE SECURITY MECHANISMS",
+                "font_size": "text_extraction",
+                "start_page": 15
+            }
+        ]
+    },
+    "pdf_file": "CP-11_ALTERNATE_COMMUNICATIONS_PROTOCOLS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nReferences: [SP 800-34].\nCP-11 ALTERNATE COMMUNICATIONS PROTOCOLS\nControl: Provide the capability to employ [Assignment: organization-defined alternative\ncommunications protocols] in support of maintaining continuity of operations.\nDiscussion: Contingency plans and the contingency training or testing associated with those\nplans incorporate an alternate communications protocol capability as part of establishing\nresilience in organizational systems. Switching communications protocols may affect software\napplications and operational aspects of systems. Organizations assess the potential side effects\nof introducing alternate communications protocols prior to implementation.\nRelated Controls: CP-2, CP-8, CP-13.\nThis\nControl Enhancements: None.\npublication\nReferences: None.\nCP-12 SAFE MODE\nControl: When [Assignment: organization-defined conditions] are detected, enter a safe mode of is\navailable\noperation with [Assignment: organization-defined restrictions of safe mode of operation].\nDiscussion: For systems that support critical mission and business functions—including military\noperations, civilian space operations, nuclear power plant operations, and air traffic control free\noperations (especially real-time operational environments)—organizations can identify certain\nof\nconditions under which those systems revert to a predefined safe mode of operation. The safe\ncharge\nmode of operation, which can be activated either automatically or manually, restricts the\noperations that systems can execute when those conditions are encountered. Restriction\nincludes allowing only selected functions to execute that can be carried out under limited power from:\nor with reduced communications bandwidth.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: CM-2, SA-8, SC-24, SI-13, SI-17.\nControl Enhancements: None.\nReferences: None.\nCP-13 ALTERNATIVE SECURITY MECHANISMS\nControl: Employ [Assignment: organization-defined alternative or supplemental security\nmechanisms] for satisfying [Assignment: organization-defined security functions] when the\nprimary means of implementing the security function is unavailable or compromised.\nDiscussion: Use of alternative security mechanisms supports system resiliency, contingency\nplanning, and continuity of operations. To ensure mission and business continuity, organizations\ncan implement alternative or supplemental security mechanisms. The mechanisms may be less\neffective than the primary mechanisms. However, having the capability to readily employ\nalternative or supplemental mechanisms enhances mission and business continuity that might\notherwise be adversely impacted if operations had to be curtailed until the primary means of\nimplementing the functions was restored. Given the cost and level of effort required to provide\nsuch alternative capabilities, the alternative or supplemental mechanisms are only applied to\ncritical security capabilities provided by systems, system components, or system services. For\nexample, an organization may issue one-time pads to senior executives, officials, and system\nadministrators if multi-factor tokens—the standard means for achieving secure authentication—\nare compromised.\nRelated Controls: CP-2, CP-11, SI-13.\nCHAPTER THREE PAGE 129"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements: None\nReferences: None.\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 130"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\020-3_6_CONTINGENCY_PLANNING\\3_6_CONTINGENCY_PLANNING.pdf",
+        "total_pages_extracted": 2
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-19",
+        "control_title": "VOICE OVER INTERNET PROTOCOL",
+        "start_page": 22,
+        "end_page": 22,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-19"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-19",
+                "control_title": "VOICE OVER INTERNET PROTOCOL",
+                "font_size": 11.0,
+                "start_page": 22
+            }
+        ]
+    },
+    "pdf_file": "SC-19_VOICE_OVER_INTERNET_PROTOCOL.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: Permitting the execution of mobile code only in confined virtual machine\nenvironments helps prevent the introduction of malicious code into other systems and\nsystem components.\nRelated Controls: SC-44, SI-7.\nReferences: [SP 800-28].\nSC-19 VOICE OVER INTERNET PROTOCOL\n[Withdrawn: Technology-specific; addressed as any other technology or protocol.]\nSC-20 SECURE NAME/ADDRESS RESOLUTION SERVICE (AUTHORITATIVE SOURCE)\nControl:\nThis\na. Provide additional data origin authentication and integrity verification artifacts along with\nthe authoritative name resolution data the system returns in response to external publication\nname/address resolution queries; and\nb. Provide the means to indicate the security status of child zones and (if the child supports\nsecure resolution services) to enable verification of a chain of trust among parent and child is\navailable\ndomains, when operating as part of a distributed, hierarchical namespace.\nDiscussion: Providing authoritative source information enables external clients, including remote\nInternet clients, to obtain origin authentication and integrity verification assurances for the\nfree\nhost/service name to network address resolution information obtained through the service.\nSystems that provide name and address resolution services include domain name system (DNS) of\ncharge\nservers. Additional artifacts include DNS Security Extensions (DNSSEC) digital signatures and\ncryptographic keys. Authoritative data includes DNS resource records. The means for indicating\nthe security status of child zones include the use of delegation signer resource records in the from:\nDNS. Systems that use technologies other than the DNS to map between host and service names\nand network addresses provide other means to assure the authenticity and integrity of response https://doi.org/10.6028/NIST.SP.800-53r5\ndata.\nRelated Controls: AU-10, SC-8, SC-12, SC-13, SC-21, SC-22.\nControl Enhancements:\n(1) SECURE NAME/ADDRESS RESOLUTION SERVICE (AUTHORITATIVE SOURCE) | CHILD SUBSPACES\n[Withdrawn: Incorporated into SC-20.]\n(2) SECURE NAME/ADDRESS RESOLUTION SERVICE (AUTHORITATIVE SOURCE) | DATA ORIGIN AND\nINTEGRITY\nProvide data origin and integrity protection artifacts for internal name/address resolution\nqueries.\nDiscussion: None.\nRelated Controls: None.\nReferences: [FIPS 140-3], [FIPS 186-4], [SP 800-81-2].\nSC-21 SECURE NAME/ADDRESS RESOLUTION SERVICE (RECURSIVE OR CACHING RESOLVER)\nControl: Request and perform data origin authentication and data integrity verification on the\nname/address resolution responses the system receives from authoritative sources.\nDiscussion: Each client of name resolution services either performs this validation on its own or\nhas authenticated channels to trusted validation providers. Systems that provide name and\nCHAPTER THREE PAGE 313"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,217 @@
+{
+    "control_headings": [
+        {
+            "control_code": "CP-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "CP-2",
+            "control_title": "CONTINGENCY PLAN",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "CP-3",
+            "control_title": "CONTINGENCY TRAINING",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "CP-4",
+            "control_title": "CONTINGENCY PLAN TESTING",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "CP-5",
+            "control_title": "CONTINGENCY PLAN UPDATE",
+            "font_size": 11.0,
+            "start_page": 7
+        },
+        {
+            "control_code": "CP-6",
+            "control_title": "ALTERNATE STORAGE SITE",
+            "font_size": "text_extraction",
+            "start_page": 7
+        },
+        {
+            "control_code": "CP-7",
+            "control_title": "ALTERNATE PROCESSING SITE",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "CP-8",
+            "control_title": "TELECOMMUNICATIONS SERVICES",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "CP-9",
+            "control_title": "SYSTEM BACKUP",
+            "font_size": 11.0,
+            "start_page": 11
+        },
+        {
+            "control_code": "CP-10",
+            "control_title": "SYSTEM RECOVERY AND RECONSTITUTION",
+            "font_size": "text_extraction",
+            "start_page": 14
+        },
+        {
+            "control_code": "CP-11",
+            "control_title": "ALTERNATE COMMUNICATIONS PROTOCOLS",
+            "font_size": 11.0,
+            "start_page": 15
+        },
+        {
+            "control_code": "CP-12",
+            "control_title": "SAFE MODE",
+            "font_size": "text_extraction",
+            "start_page": 15
+        },
+        {
+            "control_code": "CP-13",
+            "control_title": "ALTERNATIVE SECURITY MECHANISMS",
+            "font_size": "text_extraction",
+            "start_page": 15
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "CP-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "CP-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "CP-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "CP-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CP-1"
+            ]
+        },
+        {
+            "control_code": "CP-2",
+            "control_title": "CONTINGENCY PLAN",
+            "start_page": 2,
+            "end_page": 3,
+            "folder_name": "CP-2_CONTINGENCY_PLAN",
+            "pdf_file": "CP-2_CONTINGENCY_PLAN.pdf",
+            "json_file": "CP-2_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CP-2"
+            ]
+        },
+        {
+            "control_code": "CP-3",
+            "control_title": "CONTINGENCY TRAINING",
+            "start_page": 4,
+            "end_page": 4,
+            "folder_name": "CP-3_CONTINGENCY_TRAINING",
+            "pdf_file": "CP-3_CONTINGENCY_TRAINING.pdf",
+            "json_file": "CP-3_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CP-3"
+            ]
+        },
+        {
+            "control_code": "CP-4",
+            "control_title": "CONTINGENCY PLAN TESTING",
+            "start_page": 5,
+            "end_page": 6,
+            "folder_name": "CP-4_CONTINGENCY_PLAN_TESTING",
+            "pdf_file": "CP-4_CONTINGENCY_PLAN_TESTING.pdf",
+            "json_file": "CP-4_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CP-4"
+            ]
+        },
+        {
+            "control_code": "CP-5",
+            "control_title": "CONTINGENCY PLAN UPDATE",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "CP-5_CONTINGENCY_PLAN_UPDATE",
+            "pdf_file": "CP-5_CONTINGENCY_PLAN_UPDATE.pdf",
+            "json_file": "CP-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CP-5",
+                "CP-6"
+            ]
+        },
+        {
+            "control_code": "CP-7",
+            "control_title": "ALTERNATE PROCESSING SITE",
+            "start_page": 8,
+            "end_page": 9,
+            "folder_name": "CP-7_ALTERNATE_PROCESSING_SITE",
+            "pdf_file": "CP-7_ALTERNATE_PROCESSING_SITE.pdf",
+            "json_file": "CP-7_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CP-7"
+            ]
+        },
+        {
+            "control_code": "CP-8",
+            "control_title": "TELECOMMUNICATIONS SERVICES",
+            "start_page": 10,
+            "end_page": 10,
+            "folder_name": "CP-8_TELECOMMUNICATIONS_SERVICES",
+            "pdf_file": "CP-8_TELECOMMUNICATIONS_SERVICES.pdf",
+            "json_file": "CP-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CP-8"
+            ]
+        },
+        {
+            "control_code": "CP-9",
+            "control_title": "SYSTEM BACKUP",
+            "start_page": 11,
+            "end_page": 13,
+            "folder_name": "CP-9_SYSTEM_BACKUP",
+            "pdf_file": "CP-9_SYSTEM_BACKUP.pdf",
+            "json_file": "CP-9_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "CP-9"
+            ]
+        },
+        {
+            "control_code": "CP-10",
+            "control_title": "SYSTEM RECOVERY AND RECONSTITUTION",
+            "start_page": 14,
+            "end_page": 14,
+            "folder_name": "CP-10_SYSTEM_RECOVERY_AND_RECONSTITUTION",
+            "pdf_file": "CP-10_SYSTEM_RECOVERY_AND_RECONSTITUTION.pdf",
+            "json_file": "CP-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CP-10"
+            ]
+        },
+        {
+            "control_code": "CP-11",
+            "control_title": "ALTERNATE COMMUNICATIONS PROTOCOLS",
+            "start_page": 15,
+            "end_page": 16,
+            "folder_name": "CP-11_ALTERNATE_COMMUNICATIONS_PROTOCOLS",
+            "pdf_file": "CP-11_ALTERNATE_COMMUNICATIONS_PROTOCOLS.pdf",
+            "json_file": "CP-11_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "CP-11",
+                "CP-12",
+                "CP-13"
+            ]
+        }
+    ]
+}

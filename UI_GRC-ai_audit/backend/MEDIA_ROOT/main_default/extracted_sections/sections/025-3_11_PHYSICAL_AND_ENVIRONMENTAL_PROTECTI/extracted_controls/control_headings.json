@@ -1,0 +1,316 @@
+{
+    "control_headings": [
+        {
+            "control_code": "PE-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "PE-2",
+            "control_title": "PHYSICAL ACCESS AUTHORIZATIONS",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "PE-3",
+            "control_title": "PHYSICAL ACCESS CONTROL",
+            "font_size": "text_extraction",
+            "start_page": 3
+        },
+        {
+            "control_code": "PE-4",
+            "control_title": "ACCESS CONTROL FOR TRANSMISSION",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "PE-5",
+            "control_title": "ACCESS CONTROL FOR OUTPUT DEVICES",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "PE-6",
+            "control_title": "MONITORING PHYSICAL ACCESS",
+            "font_size": "text_extraction",
+            "start_page": 6
+        },
+        {
+            "control_code": "PE-7",
+            "control_title": "VISITOR CONTROL",
+            "font_size": 11.0,
+            "start_page": 7
+        },
+        {
+            "control_code": "PE-8",
+            "control_title": "VISITOR ACCESS RECORDS",
+            "font_size": "text_extraction",
+            "start_page": 7
+        },
+        {
+            "control_code": "PE-10",
+            "control_title": "EMERGENCY SHUTOFF",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "PE-11",
+            "control_title": "EMERGENCY POWER",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "PE-12",
+            "control_title": "EMERGENCY LIGHTING",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "PE-13",
+            "control_title": "FIRE PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "PE-14",
+            "control_title": "ENVIRONMENTAL CONTROLS",
+            "font_size": "text_extraction",
+            "start_page": 11
+        },
+        {
+            "control_code": "PE-15",
+            "control_title": "WATER DAMAGE PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 12
+        },
+        {
+            "control_code": "PE-16",
+            "control_title": "DELIVERY AND REMOVAL",
+            "font_size": 11.0,
+            "start_page": 12
+        },
+        {
+            "control_code": "PE-17",
+            "control_title": "ALTERNATE WORK SITE",
+            "font_size": 11.0,
+            "start_page": 13
+        },
+        {
+            "control_code": "PE-18",
+            "control_title": "LOCATION OF SYSTEM COMPONENTS",
+            "font_size": "text_extraction",
+            "start_page": 13
+        },
+        {
+            "control_code": "PE-19",
+            "control_title": "INFORMATION LEAKAGE",
+            "font_size": "text_extraction",
+            "start_page": 13
+        },
+        {
+            "control_code": "PE-20",
+            "control_title": "ASSET MONITORING AND TRACKING",
+            "font_size": 11.0,
+            "start_page": 14
+        },
+        {
+            "control_code": "PE-21",
+            "control_title": "ELECTROMAGNETIC PULSE PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 14
+        },
+        {
+            "control_code": "PE-22",
+            "control_title": "COMPONENT MARKING",
+            "font_size": "text_extraction",
+            "start_page": 14
+        },
+        {
+            "control_code": "PE-23",
+            "control_title": "FACILITY LOCATION",
+            "font_size": 11.0,
+            "start_page": 15
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "PE-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "PE-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "PE-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "PE-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-1"
+            ]
+        },
+        {
+            "control_code": "PE-2",
+            "control_title": "PHYSICAL ACCESS AUTHORIZATIONS",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "PE-2_PHYSICAL_ACCESS_AUTHORIZATIONS",
+            "pdf_file": "PE-2_PHYSICAL_ACCESS_AUTHORIZATIONS.pdf",
+            "json_file": "PE-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-2"
+            ]
+        },
+        {
+            "control_code": "PE-3",
+            "control_title": "PHYSICAL ACCESS CONTROL",
+            "start_page": 3,
+            "end_page": 4,
+            "folder_name": "PE-3_PHYSICAL_ACCESS_CONTROL",
+            "pdf_file": "PE-3_PHYSICAL_ACCESS_CONTROL.pdf",
+            "json_file": "PE-3_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "PE-3"
+            ]
+        },
+        {
+            "control_code": "PE-4",
+            "control_title": "ACCESS CONTROL FOR TRANSMISSION",
+            "start_page": 5,
+            "end_page": 5,
+            "folder_name": "PE-4_ACCESS_CONTROL_FOR_TRANSMISSION",
+            "pdf_file": "PE-4_ACCESS_CONTROL_FOR_TRANSMISSION.pdf",
+            "json_file": "PE-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-4",
+                "PE-5"
+            ]
+        },
+        {
+            "control_code": "PE-6",
+            "control_title": "MONITORING PHYSICAL ACCESS",
+            "start_page": 6,
+            "end_page": 6,
+            "folder_name": "PE-6_MONITORING_PHYSICAL_ACCESS",
+            "pdf_file": "PE-6_MONITORING_PHYSICAL_ACCESS.pdf",
+            "json_file": "PE-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-6"
+            ]
+        },
+        {
+            "control_code": "PE-7",
+            "control_title": "VISITOR CONTROL",
+            "start_page": 7,
+            "end_page": 8,
+            "folder_name": "PE-7_VISITOR_CONTROL",
+            "pdf_file": "PE-7_VISITOR_CONTROL.pdf",
+            "json_file": "PE-7_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "PE-7",
+                "PE-8"
+            ]
+        },
+        {
+            "control_code": "PE-10",
+            "control_title": "EMERGENCY SHUTOFF",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "PE-10_EMERGENCY_SHUTOFF",
+            "pdf_file": "PE-10_EMERGENCY_SHUTOFF.pdf",
+            "json_file": "PE-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-10",
+                "PE-11"
+            ]
+        },
+        {
+            "control_code": "PE-12",
+            "control_title": "EMERGENCY LIGHTING",
+            "start_page": 10,
+            "end_page": 10,
+            "folder_name": "PE-12_EMERGENCY_LIGHTING",
+            "pdf_file": "PE-12_EMERGENCY_LIGHTING.pdf",
+            "json_file": "PE-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-12",
+                "PE-13"
+            ]
+        },
+        {
+            "control_code": "PE-14",
+            "control_title": "ENVIRONMENTAL CONTROLS",
+            "start_page": 11,
+            "end_page": 11,
+            "folder_name": "PE-14_ENVIRONMENTAL_CONTROLS",
+            "pdf_file": "PE-14_ENVIRONMENTAL_CONTROLS.pdf",
+            "json_file": "PE-14_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-14"
+            ]
+        },
+        {
+            "control_code": "PE-15",
+            "control_title": "WATER DAMAGE PROTECTION",
+            "start_page": 12,
+            "end_page": 12,
+            "folder_name": "PE-15_WATER_DAMAGE_PROTECTION",
+            "pdf_file": "PE-15_WATER_DAMAGE_PROTECTION.pdf",
+            "json_file": "PE-15_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-15",
+                "PE-16"
+            ]
+        },
+        {
+            "control_code": "PE-17",
+            "control_title": "ALTERNATE WORK SITE",
+            "start_page": 13,
+            "end_page": 13,
+            "folder_name": "PE-17_ALTERNATE_WORK_SITE",
+            "pdf_file": "PE-17_ALTERNATE_WORK_SITE.pdf",
+            "json_file": "PE-17_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-17",
+                "PE-18",
+                "PE-19"
+            ]
+        },
+        {
+            "control_code": "PE-20",
+            "control_title": "ASSET MONITORING AND TRACKING",
+            "start_page": 14,
+            "end_page": 14,
+            "folder_name": "PE-20_ASSET_MONITORING_AND_TRACKING",
+            "pdf_file": "PE-20_ASSET_MONITORING_AND_TRACKING.pdf",
+            "json_file": "PE-20_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-20",
+                "PE-21",
+                "PE-22"
+            ]
+        },
+        {
+            "control_code": "PE-23",
+            "control_title": "FACILITY LOCATION",
+            "start_page": 15,
+            "end_page": 15,
+            "folder_name": "PE-23_FACILITY_LOCATION",
+            "pdf_file": "PE-23_FACILITY_LOCATION.pdf",
+            "json_file": "PE-23_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PE-23"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+  "families": [
+    {
+      "family_code": "PT",
+      "family_title": "Personally Identifiable Information Processing And",
+      "controls": [
+        {
+          "id": "PT-1",
+          "title": "POLICY AND PROCEDURES",
+          "control_text": "a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]: 1. [Selection (one or more): Organization-level; Mission/business process-level; System- level] personally identifiable information processing and transparency policy that: (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and 2. Procedures to facilitate the implementation of the personally identifiable information processing and transparency policy and the associated personally identifiable information processing and transparency controls; b. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the personally identifiable information processing and transparency policy and procedures; and c. Review and update the current personally identifiable information processing and transparency: 1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and 2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events].",
+          "enhancements": [],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "PT-2",
+          "title": "AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION",
+          "control_text": "a. Determine and document the [Assignment: organization-defined authority] that permits the [Assignment: organization-defined processing] of personally identifiable information; and b. Restrict the [Assignment: organization-defined processing] of personally identifiable information to only that which is authorized.",
+          "enhancements": [
+            {
+              "id": "PT-2(1)",
+              "title": "AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION | DATA TAGGING"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "PT-3",
+          "title": "PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES",
+          "control_text": "a. Identify and document the [Assignment: organization-defined purpose(s)] for processing personally identifiable information; b. Describe the purpose(s) in the public privacy notices and policies of the organization; c. Restrict the [Assignment: organization-defined processing] of personally identifiable information to only that which is compatible with the identified purpose(s); and d. Monitor changes in processing personally identifiable information and implement [Assignment: organization-defined mechanisms] to ensure that any changes are made in accordance with [Assignment: organization-defined requirements].",
+          "enhancements": [
+            {
+              "id": "PT-3(1)",
+              "title": "PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES | DATA TAGGING"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "PT-4",
+          "title": "CONSENT",
+          "control_text": "Implement [Assignment: organization-defined tools or mechanisms] for individuals to consent to the processing of their personally identifiable information prior to its collection that facilitate individuals’ informed decision-making.",
+          "enhancements": [
+            {
+              "id": "PT-4(1)",
+              "title": "CONSENT | TAILORED CONSENT"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "PT-5",
+          "title": "PRIVACY NOTICE",
+          "control_text": "Provide notice to individuals about the processing of personally identifiable information that: a. Is available to individuals upon first interacting with an organization, and subsequently at [Assignment: organization-defined frequency]; b. Is clear and easy-to-understand, expressing information about personally identifiable information processing in plain language; c. Identifies the authority that authorizes the processing of personally identifiable information; d. Identifies the purposes for which personally identifiable information is to be processed; and e. Includes [Assignment: organization-defined information].",
+          "enhancements": [
+            {
+              "id": "PT-5(1)",
+              "title": "PRIVACY NOTICE | JUST-IN-TIME NOTICE"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "PT-6",
+          "title": "SYSTEM OF RECORDS NOTICE",
+          "control_text": "For systems that process information that will be maintained in a Privacy Act system of records: a. Draft system of records notices in accordance with OMB guidance and submit new and significantly modified system of records notices to the OMB and appropriate congressional committees for advance review; b. Publish system of records notices in the Federal Register; and c. Keep system of records notices accurate, up-to-date, and scoped in accordance with policy.",
+          "enhancements": [
+            {
+              "id": "PT-6(1)",
+              "title": "SYSTEM OF RECORDS NOTICE | ROUTINE USES"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "PT-7",
+          "title": "SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION",
+          "control_text": "Apply [Assignment: organization-defined processing conditions] for specific categories of personally identifiable information.",
+          "enhancements": [
+            {
+              "id": "PT-7(1)",
+              "title": "SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION | SOCIAL SECURITY NUMBERS"
+            }
+          ],
+          "references": [
+            "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS  _________________________________________________________________________________________________  CHAPTER THREE  PAGE 237  This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-53r5"
+          ],
+          "related_controls": []
+        },
+        {
+          "id": "PT-8",
+          "title": "COMPUTER MATCHING REQUIREMENTS",
+          "control_text": "When a system or organization processes information for the purpose of conducting a matching program: a. Obtain approval from the Data Integrity Board to conduct the matching program; b. Develop and enter into a computer matching agreement; c. Publish a matching notice in the Federal Register; d. Independently verify the information produced by the matching program before taking adverse action against an individual, if required; and e. Provide individuals with notice and an opportunity to contest the findings before taking adverse action against an individual.",
+          "enhancements": [],
+          "references": [
+            "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS  _________________________________________________________________________________________________  CHAPTER THREE  PAGE 238  This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-53r5  Quick link to Risk Assessment Summary Table"
+          ],
+          "related_controls": []
+        }
+      ]
+    },
+    {
+      "family_code": "RA",
+      "family_title": "Risk Assessment",
+      "controls": [
+        {
+          "id": "RA-1",
+          "title": "POLICY AND PROCEDURES",
+          "control_text": "a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]: 1. [Selection (one or more): Organization-level; Mission/business process-level; System- level] risk assessment policy that: (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and 2. Procedures to facilitate the implementation of the risk assessment policy and the associated risk assessment controls; b. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the risk assessment policy and procedures; and c. Review and update the current risk assessment: 1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and 2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events].",
+          "enhancements": [],
+          "references": [],
+          "related_controls": []
+        }
+      ]
+    }
+  ]
+}

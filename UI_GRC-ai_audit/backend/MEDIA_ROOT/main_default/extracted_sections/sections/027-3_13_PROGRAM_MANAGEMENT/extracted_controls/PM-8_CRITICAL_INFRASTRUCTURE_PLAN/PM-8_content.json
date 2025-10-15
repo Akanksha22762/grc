@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PM-8",
+        "control_title": "CRITICAL INFRASTRUCTURE PLAN",
+        "start_page": 5,
+        "end_page": 5,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-8",
+            "PM-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-8",
+                "control_title": "CRITICAL INFRASTRUCTURE PLAN",
+                "font_size": 11.0,
+                "start_page": 5
+            },
+            {
+                "control_code": "PM-9",
+                "control_title": "RISK MANAGEMENT STRATEGY",
+                "font_size": "text_extraction",
+                "start_page": 5
+            }
+        ]
+    },
+    "pdf_file": "PM-8_CRITICAL_INFRASTRUCTURE_PLAN.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nsystems. For PL-8, the security and privacy architectures are developed at a level that represents\nan individual system. The system-level architectures are consistent with the security and privacy\narchitectures defined for the organization. Security and privacy requirements and control\nintegration are most effectively accomplished through the rigorous application of the Risk\nManagement Framework [SP 800-37] and supporting security standards and guidelines.\nRelated Controls: AU-6, PL-2, PL-8, PM-11, RA-2, SA-3, SA-8, SA-17.\nControl Enhancements:\n(1) ENTERPRISE ARCHITECTURE | OFFLOADING\nOffload [Assignment: organization-defined non-essential functions or services] to other\nsystems, system components, or an external provider.\nDiscussion: Not every function or service that a system provides is essential to\nThis\norganizational mission or business functions. Printing or copying is an example of a non-\nessential but supporting service for an organization. Whenever feasible, such supportive but publication\nnon-essential functions or services are not co-located with the functions or services that\nsupport essential mission or business functions. Maintaining such functions on the same\nsystem or system component increases the attack surface of the organization’s mission-\nessential functions or services. Moving supportive but non-essential functions to a non- is\navailable\ncritical system, system component, or external provider can also increase efficiency by\nputting those functions or services under the control of individuals or providers who are\nsubject matter experts in the functions or services.\nfree\nRelated Controls: SA-8.\nof\nReferences: [OMB A-130], [SP 800-37], [SP 800-39], [SP 800-160-1], [SP 800-160-2]. charge\nPM-8 CRITICAL INFRASTRUCTURE PLAN\nfrom:\nControl: Address information security and privacy issues in the development, documentation,\nand updating of a critical infrastructure and key resources protection plan. https://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Protection strategies are based on the prioritization of critical assets and resources.\nThe requirement and guidance for defining critical infrastructure and key resources and for\npreparing an associated critical infrastructure protection plan are found in applicable laws,\nexecutive orders, directives, policies, regulations, standards, and guidelines.\nRelated Controls: CP-2, CP-4, PE-18, PL-2, PM-9, PM-11, PM-18, RA-3, SI-12.\nControl Enhancements: None.\nReferences: [EO 13636], [OMB A-130], [HSPD 7], [DHS NIPP].\nPM-9 RISK MANAGEMENT STRATEGY\nControl:\na. Develops a comprehensive strategy to manage:\n1. Security risk to organizational operations and assets, individuals, other organizations,\nand the Nation associated with the operation and use of organizational systems; and\n2. Privacy risk to individuals resulting from the authorized processing of personally\nidentifiable information;\nb. Implement the risk management strategy consistently across the organization; and\nc. Review and update the risk management strategy [Assignment: organization-defined\nfrequency] or as required, to address organizational changes.\nCHAPTER THREE PAGE 207"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

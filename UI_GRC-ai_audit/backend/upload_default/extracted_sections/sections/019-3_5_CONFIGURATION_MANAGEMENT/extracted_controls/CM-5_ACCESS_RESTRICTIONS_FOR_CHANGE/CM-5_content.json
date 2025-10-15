@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CM-5",
+        "control_title": "ACCESS RESTRICTIONS FOR CHANGE",
+        "start_page": 7,
+        "end_page": 7,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-5"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-5",
+                "control_title": "ACCESS RESTRICTIONS FOR CHANGE",
+                "font_size": "text_extraction",
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "CM-5_ACCESS_RESTRICTIONS_FOR_CHANGE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nAfter system changes, verify that the impacted controls are implemented correctly,\noperating as intended, and producing the desired outcome with regard to meeting the\nsecurity and privacy requirements for the system.\nDiscussion: Implementation in this context refers to installing changed code in the\noperational system that may have an impact on security or privacy controls.\nRelated Controls: SA-11, SC-3, SI-6.\nReferences: [SP 800-128].\nCM-5 ACCESS RESTRICTIONS FOR CHANGE\nControl: Define, document, approve, and enforce physical and logical access restrictions\nassociated with changes to the system.\nThis\nDiscussion: Changes to the hardware, software, or firmware components of systems or the\noperational procedures related to the system can potentially have significant effects on the publication\nsecurity of the systems or individuals’ privacy. Therefore, organizations permit only qualified and\nauthorized individuals to access systems for purposes of initiating changes. Access restrictions\ninclude physical and logical access controls (see AC-3 and PE-3), software libraries, workflow\nautomation, media libraries, abstract layers (i.e., changes implemented into external interfaces is\navailable\nrather than directly into systems), and change windows (i.e., changes occur only during specified\ntimes).\nRelated Controls: AC-3, AC-5, AC-6, CM-9, PE-3, SC-28, SC-34, SC-37, SI-2, SI-10. free\nControl Enhancements: of\ncharge\n(1) ACCESS RESTRICTIONS FOR CHANGE | AUTOMATED ACCESS ENFORCEMENT AND AUDIT RECORDS\n(a) Enforce access restrictions using [Assignment: organization-defined automated\nfrom:\nmechanisms]; and\n(b) Automatically generate audit records of the enforcement actions. https://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Organizations log system accesses associated with applying configuration\nchanges to ensure that configuration change control is implemented and to support after-\nthe-fact actions should organizations discover any unauthorized changes.\nRelated Controls: AU-2, AU-6, AU-7, AU-12, CM-6, CM-11, SI-12.\n(2) ACCESS RESTRICTIONS FOR CHANGE | REVIEW SYSTEM CHANGES\n[Withdrawn: Incorporated into CM-3(7).]\n(3) ACCESS RESTRICTIONS FOR CHANGE | SIGNED COMPONENTS\n[Withdrawn: Moved to CM-14.]\n(4) ACCESS RESTRICTIONS FOR CHANGE | DUAL AUTHORIZATION\nEnforce dual authorization for implementing changes to [Assignment: organization-\ndefined system components and system-level information].\nDiscussion: Organizations employ dual authorization to help ensure that any changes to\nselected system components and information cannot occur unless two qualified individuals\napprove and implement such changes. The two individuals possess the skills and expertise to\ndetermine if the proposed changes are correct implementations of approved changes. The\nindividuals are also accountable for the changes. Dual authorization may also be known as\ntwo-person control. To reduce the risk of collusion, organizations consider rotating dual\nauthorization duties to other individuals. System-level information includes operational\nprocedures.\nRelated Controls: AC-2, AC-5, CM-3.\nCHAPTER THREE PAGE 102"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

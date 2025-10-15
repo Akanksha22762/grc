@@ -1,0 +1,115 @@
+{
+    "control_headings": [
+        {
+            "control_code": "MP-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "MP-2",
+            "control_title": "MEDIA ACCESS",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "MP-3",
+            "control_title": "MEDIA MARKING",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "MP-4",
+            "control_title": "MEDIA STORAGE",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "MP-5",
+            "control_title": "MEDIA TRANSPORT",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "MP-6",
+            "control_title": "MEDIA SANITIZATION",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "MP-7",
+            "control_title": "MEDIA USE",
+            "font_size": 11.0,
+            "start_page": 6
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "MP-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "MP-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "MP-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "MP-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "MP-1"
+            ]
+        },
+        {
+            "control_code": "MP-2",
+            "control_title": "MEDIA ACCESS",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "MP-2_MEDIA_ACCESS",
+            "pdf_file": "MP-2_MEDIA_ACCESS.pdf",
+            "json_file": "MP-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "MP-2",
+                "MP-3",
+                "MP-4"
+            ]
+        },
+        {
+            "control_code": "MP-5",
+            "control_title": "MEDIA TRANSPORT",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "MP-5_MEDIA_TRANSPORT",
+            "pdf_file": "MP-5_MEDIA_TRANSPORT.pdf",
+            "json_file": "MP-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "MP-5"
+            ]
+        },
+        {
+            "control_code": "MP-6",
+            "control_title": "MEDIA SANITIZATION",
+            "start_page": 4,
+            "end_page": 5,
+            "folder_name": "MP-6_MEDIA_SANITIZATION",
+            "pdf_file": "MP-6_MEDIA_SANITIZATION.pdf",
+            "json_file": "MP-6_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "MP-6"
+            ]
+        },
+        {
+            "control_code": "MP-7",
+            "control_title": "MEDIA USE",
+            "start_page": 6,
+            "end_page": 8,
+            "folder_name": "MP-7_MEDIA_USE",
+            "pdf_file": "MP-7_MEDIA_USE.pdf",
+            "json_file": "MP-7_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "MP-7"
+            ]
+        }
+    ]
+}

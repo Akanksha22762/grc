@@ -1,0 +1,45 @@
+PDF Sections Extracted:
+==================================================
+
+Control: RA-1 - POLICY AND PROCEDURES
+Folder: RA-1_POLICY_AND_PROCEDURES/
+PDF File: RA-1_POLICY_AND_PROCEDURES.pdf
+JSON File: RA-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: RA-2 - SECURITY CATEGORIZATION
+Folder: RA-2_SECURITY_CATEGORIZATION/
+PDF File: RA-2_SECURITY_CATEGORIZATION.pdf
+JSON File: RA-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: RA-3 - RISK ASSESSMENT
+Folder: RA-3_RISK_ASSESSMENT/
+PDF File: RA-3_RISK_ASSESSMENT.pdf
+JSON File: RA-3_content.json
+Pages: 3-4 (2 pages)
+------------------------------
+Control: RA-4 - RISK ASSESSMENT UPDATE
+Folder: RA-4_RISK_ASSESSMENT_UPDATE/
+PDF File: RA-4_RISK_ASSESSMENT_UPDATE.pdf
+JSON File: RA-4_content.json
+Pages: 5-7 (3 pages)
+------------------------------
+Control: RA-6 - TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY
+Folder: RA-6_TECHNICAL_SURVEILLANCE_COUNTERMEASURES_SURVEY/
+PDF File: RA-6_TECHNICAL_SURVEILLANCE_COUNTERMEASURES_SURVEY.pdf
+JSON File: RA-6_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: RA-7 - RISK RESPONSE
+Folder: RA-7_RISK_RESPONSE/
+PDF File: RA-7_RISK_RESPONSE.pdf
+JSON File: RA-7_content.json
+Pages: 9-9 (1 pages)
+------------------------------
+Control: RA-9 - CRITICALITY ANALYSIS
+Folder: RA-9_CRITICALITY_ANALYSIS/
+PDF File: RA-9_CRITICALITY_ANALYSIS.pdf
+JSON File: RA-9_content.json
+Pages: 10-11 (2 pages)
+------------------------------

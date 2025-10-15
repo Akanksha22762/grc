@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PS-7",
+        "control_title": "EXTERNAL PERSONNEL SECURITY",
+        "start_page": 6,
+        "end_page": 6,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-7",
+            "PS-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-7",
+                "control_title": "EXTERNAL PERSONNEL SECURITY",
+                "font_size": 11.0,
+                "start_page": 6
+            },
+            {
+                "control_code": "PS-8",
+                "control_title": "PERSONNEL SANCTIONS",
+                "font_size": "text_extraction",
+                "start_page": 6
+            }
+        ]
+    },
+    "pdf_file": "PS-7_EXTERNAL_PERSONNEL_SECURITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(b) Require individuals to sign an acknowledgment of these requirements, if applicable, as\npart of granting initial access to covered information.\nDiscussion: Organizations consult with the Office of the General Counsel regarding matters\nof post-employment requirements on terminated individuals.\nRelated Controls: PS-4.\nReferences: None.\nPS-7 EXTERNAL PERSONNEL SECURITY\nControl:\na. Establish personnel security requirements, including security roles and responsibilities for\nexternal providers;\nThis\nb. Require external providers to comply with personnel security policies and procedures\npublication\nestablished by the organization;\nc. Document personnel security requirements;\nd. Require external providers to notify [Assignment: organization-defined personnel or roles] of\nis\nany personnel transfers or terminations of external personnel who possess organizational available\ncredentials and/or badges, or who have system privileges within [Assignment: organization-\ndefined time period]; and\nfree\ne. Monitor provider compliance with personnel security requirements.\nof\nDiscussion: External provider refers to organizations other than the organization operating or\ncharge\nacquiring the system. External providers include service bureaus, contractors, and other\norganizations that provide system development, information technology services, testing or\nassessment services, outsourced applications, and network/security management. Organizations from:\nexplicitly include personnel security requirements in acquisition-related documents. External\nproviders may have personnel working at organizational facilities with credentials, badges, or https://doi.org/10.6028/NIST.SP.800-53r5\nsystem privileges issued by organizations. Notifications of external personnel changes ensure the\nappropriate termination of privileges and credentials. Organizations define the transfers and\nterminations deemed reportable by security-related characteristics that include functions, roles,\nand the nature of credentials or privileges associated with transferred or terminated individuals.\nRelated Controls: AT-2, AT-3, MA-5, PE-3, PS-2, PS-3, PS-4, PS-5, PS-6, SA-5, SA-9, SA-21.\nControl Enhancements: None.\nReferences: [SP 800-35], [SP 800-63-3].\nPS-8 PERSONNEL SANCTIONS\nControl:\na. Employ a formal sanctions process for individuals failing to comply with established\ninformation security and privacy policies and procedures; and\nb. Notify [Assignment: organization-defined personnel or roles] within [Assignment:\norganization-defined time period] when a formal employee sanctions process is initiated,\nidentifying the individual sanctioned and the reason for the sanction.\nDiscussion: Organizational sanctions reflect applicable laws, executive orders, directives,\nregulations, policies, standards, and guidelines. Sanctions processes are described in access\nagreements and can be included as part of general personnel policies for organizations and/or\nspecified in security and privacy policies. Organizations consult with the Office of the General\nCounsel regarding matters of employee sanctions.\nCHAPTER THREE PAGE 227"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

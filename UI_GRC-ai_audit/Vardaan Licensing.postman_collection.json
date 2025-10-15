@@ -1,0 +1,86 @@
+{
+	"info": {
+		"_postman_id": "52a2411a-064f-408a-881b-206bf42710f3",
+		"name": "Vardaan Licensing",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "21136378"
+	},
+	"item": [
+		{
+			"name": "Verify License",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{endpoint}}/licenseverification?license=\"\"",
+					"host": [
+						"{{endpoint}}"
+					],
+					"path": [
+						"licenseverification"
+					],
+					"query": [
+						{
+							"key": "license",
+							"value": "\"\""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create License",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"license\": \"10a5833d2635416bb64909779b84a4f0\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{endpoint}}/license",
+					"host": [
+						"{{endpoint}}"
+					],
+					"path": [
+						"license"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "endpoint",
+			"value": "https://backend.orcasho.com/",
+			"type": "string"
+		}
+	]
+}

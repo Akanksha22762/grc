@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CA-6",
+        "control_title": "AUTHORIZATION",
+        "start_page": 7,
+        "end_page": 7,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CA-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CA-6",
+                "control_title": "AUTHORIZATION",
+                "font_size": 11.0,
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "CA-6_AUTHORIZATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements:\n(1) PLAN OF ACTION AND MILESTONES | AUTOMATION SUPPORT FOR ACCURACY AND CURRENCY\nEnsure the accuracy, currency, and availability of the plan of action and milestones for the\nsystem using [Assignment: organization-defined automated mechanisms].\nDiscussion: Using automated tools helps maintain the accuracy, currency, and availability of\nthe plan of action and milestones and facilitates the coordination and sharing of security and\nprivacy information throughout the organization. Such coordination and information sharing\nhelp to identify systemic weaknesses or deficiencies in organizational systems and ensure\nthat appropriate resources are directed at the most critical system vulnerabilities in a timely\nmanner.\nRelated Controls: None.\nThis\nReferences: [OMB A-130], [SP 800-37].\npublication\nCA-6 AUTHORIZATION\nControl:\na. Assign a senior official as the authorizing official for the system; is\navailable\nb. Assign a senior official as the authorizing official for common controls available for\ninheritance by organizational systems;\nc. Ensure that the authorizing official for the system, before commencing operations: free\n1. Accepts the use of common controls inherited by the system; and of\ncharge\n2. Authorizes the system to operate;\nd. Ensure that the authorizing official for common controls authorizes the use of those controls from:\nfor inheritance by organizational systems;\nhttps://doi.org/10.6028/NIST.SP.800-53r5\ne. Update the authorizations [Assignment: organization-defined frequency].\nDiscussion: Authorizations are official management decisions by senior officials to authorize\noperation of systems, authorize the use of common controls for inheritance by organizational\nsystems, and explicitly accept the risk to organizational operations and assets, individuals, other\norganizations, and the Nation based on the implementation of agreed-upon controls. Authorizing\nofficials provide budgetary oversight for organizational systems and common controls or assume\nresponsibility for the mission and business functions supported by those systems or common\ncontrols. The authorization process is a federal responsibility, and therefore, authorizing officials\nmust be federal employees. Authorizing officials are both responsible and accountable for\nsecurity and privacy risks associated with the operation and use of organizational systems.\nNonfederal organizations may have similar processes to authorize systems and senior officials\nthat assume the authorization role and associated responsibilities.\nAuthorizing officials issue ongoing authorizations of systems based on evidence produced from\nimplemented continuous monitoring programs. Robust continuous monitoring programs reduce\nthe need for separate reauthorization processes. Through the employment of comprehensive\ncontinuous monitoring processes, the information contained in authorization packages (i.e.,\nsecurity and privacy plans, assessment reports, and plans of action and milestones) is updated on\nan ongoing basis. This provides authorizing officials, common control providers, and system\nowners with an up-to-date status of the security and privacy posture of their systems, controls,\nand operating environments. To reduce the cost of reauthorization, authorizing officials can\nleverage the results of continuous monitoring processes to the maximum extent possible as the\nbasis for rendering reauthorization decisions.\nCHAPTER THREE PAGE 89"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\018-3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR\\3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR.pdf",
+        "total_pages_extracted": 1
+    }
+}

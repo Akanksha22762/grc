@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-26",
+        "control_title": "COMPLAINT MANAGEMENT",
+        "start_page": 15,
+        "end_page": 15,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-26"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-26",
+                "control_title": "COMPLAINT MANAGEMENT",
+                "font_size": "text_extraction",
+                "start_page": 15
+            }
+        ]
+    },
+    "pdf_file": "PM-26_COMPLAINT_MANAGEMENT.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements: None.\nReferences: [PRIVACT], [OMB A-130], [OMB A-108].\nPM-25 MINIMIZATION OF PERSONALLY IDENTIFIABLE INFORMATION USED IN TESTING,\nTRAINING, AND RESEARCH\nControl:\na. Develop, document, and implement policies and procedures that address the use of\npersonally identifiable information for internal testing, training, and research;\nb. Limit or minimize the amount of personally identifiable information used for internal testing,\ntraining, and research purposes;\nc. Authorize the use of personally identifiable information when such information is required This\nfor internal testing, training, and research; and\npublication\nd. Review and update policies and procedures [Assignment: organization-defined frequency].\nDiscussion: The use of personally identifiable information in testing, research, and training\nincreases the risk of unauthorized disclosure or misuse of such information. Organizations\nis\nconsult with the senior agency official for privacy and/or legal counsel to ensure that the use of available\npersonally identifiable information in testing, training, and research is compatible with the\noriginal purpose for which it was collected. When possible, organizations use placeholder data to\navoid exposure of personally identifiable information when conducting testing, training, and free\nresearch.\nof\nRelated Controls: PM-23, PT-3, SA-3, SA-8, SI-12. charge\nControl Enhancements: None.\nfrom:\nReferences: [OMB A-130].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nPM-26 COMPLAINT MANAGEMENT\nControl: Implement a process for receiving and responding to complaints, concerns, or questions\nfrom individuals about the organizational security and privacy practices that includes:\na. Mechanisms that are easy to use and readily accessible by the public;\nb. All information necessary for successfully filing complaints;\nc. Tracking mechanisms to ensure all complaints received are reviewed and addressed within\n[Assignment: organization-defined time period];\nd. Acknowledgement of receipt of complaints, concerns, or questions from individuals within\n[Assignment: organization-defined time period]; and\ne. Response to complaints, concerns, or questions from individuals within [Assignment:\norganization-defined time period].\nDiscussion: Complaints, concerns, and questions from individuals can serve as valuable sources\nof input to organizations and ultimately improve operational models, uses of technology, data\ncollection practices, and controls. Mechanisms that can be used by the public include telephone\nhotline, email, or web-based forms. The information necessary for successfully filing complaints\nincludes contact information for the senior agency official for privacy or other official designated\nto receive complaints. Privacy complaints may also include personally identifiable information\nwhich is handled in accordance with relevant policies and processes.\nRelated Controls: IR-7, IR-9, PM-22, SI-18.\nCHAPTER THREE PAGE 217"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

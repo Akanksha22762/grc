@@ -1,0 +1,260 @@
+{
+    "control_headings": [
+        {
+            "control_code": "CM-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "CM-2",
+            "control_title": "BASELINE CONFIGURATION",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "CM-3",
+            "control_title": "CONFIGURATION CHANGE CONTROL",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "CM-4",
+            "control_title": "IMPACT ANALYSES",
+            "font_size": "text_extraction",
+            "start_page": 6
+        },
+        {
+            "control_code": "CM-5",
+            "control_title": "ACCESS RESTRICTIONS FOR CHANGE",
+            "font_size": "text_extraction",
+            "start_page": 7
+        },
+        {
+            "control_code": "CM-6",
+            "control_title": "CONFIGURATION SETTINGS",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "CM-7",
+            "control_title": "LEAST FUNCTIONALITY",
+            "font_size": 11.0,
+            "start_page": 9
+        },
+        {
+            "control_code": "CM-8",
+            "control_title": "SYSTEM COMPONENT INVENTORY",
+            "font_size": 11.0,
+            "start_page": 12
+        },
+        {
+            "control_code": "CM-9",
+            "control_title": "CONFIGURATION MANAGEMENT PLAN",
+            "font_size": 11.0,
+            "start_page": 15
+        },
+        {
+            "control_code": "CM-10",
+            "control_title": "SOFTWARE USAGE RESTRICTIONS",
+            "font_size": 11.0,
+            "start_page": 16
+        },
+        {
+            "control_code": "CM-11",
+            "control_title": "USER-INSTALLED SOFTWARE",
+            "font_size": "text_extraction",
+            "start_page": 17
+        },
+        {
+            "control_code": "CM-12",
+            "control_title": "INFORMATION LOCATION",
+            "font_size": "text_extraction",
+            "start_page": 18
+        },
+        {
+            "control_code": "CM-13",
+            "control_title": "DATA ACTION MAPPING",
+            "font_size": 11.0,
+            "start_page": 18
+        },
+        {
+            "control_code": "CM-14",
+            "control_title": "SIGNED COMPONENTS",
+            "font_size": 11.0,
+            "start_page": 19
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "CM-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "CM-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "CM-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "CM-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-1"
+            ]
+        },
+        {
+            "control_code": "CM-2",
+            "control_title": "BASELINE CONFIGURATION",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "CM-2_BASELINE_CONFIGURATION",
+            "pdf_file": "CM-2_BASELINE_CONFIGURATION.pdf",
+            "json_file": "CM-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-2"
+            ]
+        },
+        {
+            "control_code": "CM-3",
+            "control_title": "CONFIGURATION CHANGE CONTROL",
+            "start_page": 3,
+            "end_page": 5,
+            "folder_name": "CM-3_CONFIGURATION_CHANGE_CONTROL",
+            "pdf_file": "CM-3_CONFIGURATION_CHANGE_CONTROL.pdf",
+            "json_file": "CM-3_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "CM-3"
+            ]
+        },
+        {
+            "control_code": "CM-4",
+            "control_title": "IMPACT ANALYSES",
+            "start_page": 6,
+            "end_page": 6,
+            "folder_name": "CM-4_IMPACT_ANALYSES",
+            "pdf_file": "CM-4_IMPACT_ANALYSES.pdf",
+            "json_file": "CM-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-4"
+            ]
+        },
+        {
+            "control_code": "CM-5",
+            "control_title": "ACCESS RESTRICTIONS FOR CHANGE",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "CM-5_ACCESS_RESTRICTIONS_FOR_CHANGE",
+            "pdf_file": "CM-5_ACCESS_RESTRICTIONS_FOR_CHANGE.pdf",
+            "json_file": "CM-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-5"
+            ]
+        },
+        {
+            "control_code": "CM-6",
+            "control_title": "CONFIGURATION SETTINGS",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "CM-6_CONFIGURATION_SETTINGS",
+            "pdf_file": "CM-6_CONFIGURATION_SETTINGS.pdf",
+            "json_file": "CM-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-6"
+            ]
+        },
+        {
+            "control_code": "CM-7",
+            "control_title": "LEAST FUNCTIONALITY",
+            "start_page": 9,
+            "end_page": 11,
+            "folder_name": "CM-7_LEAST_FUNCTIONALITY",
+            "pdf_file": "CM-7_LEAST_FUNCTIONALITY.pdf",
+            "json_file": "CM-7_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "CM-7"
+            ]
+        },
+        {
+            "control_code": "CM-8",
+            "control_title": "SYSTEM COMPONENT INVENTORY",
+            "start_page": 12,
+            "end_page": 14,
+            "folder_name": "CM-8_SYSTEM_COMPONENT_INVENTORY",
+            "pdf_file": "CM-8_SYSTEM_COMPONENT_INVENTORY.pdf",
+            "json_file": "CM-8_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "CM-8"
+            ]
+        },
+        {
+            "control_code": "CM-9",
+            "control_title": "CONFIGURATION MANAGEMENT PLAN",
+            "start_page": 15,
+            "end_page": 15,
+            "folder_name": "CM-9_CONFIGURATION_MANAGEMENT_PLAN",
+            "pdf_file": "CM-9_CONFIGURATION_MANAGEMENT_PLAN.pdf",
+            "json_file": "CM-9_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-9"
+            ]
+        },
+        {
+            "control_code": "CM-10",
+            "control_title": "SOFTWARE USAGE RESTRICTIONS",
+            "start_page": 16,
+            "end_page": 16,
+            "folder_name": "CM-10_SOFTWARE_USAGE_RESTRICTIONS",
+            "pdf_file": "CM-10_SOFTWARE_USAGE_RESTRICTIONS.pdf",
+            "json_file": "CM-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-10"
+            ]
+        },
+        {
+            "control_code": "CM-11",
+            "control_title": "USER-INSTALLED SOFTWARE",
+            "start_page": 17,
+            "end_page": 17,
+            "folder_name": "CM-11_USER_INSTALLED_SOFTWARE",
+            "pdf_file": "CM-11_USER_INSTALLED_SOFTWARE.pdf",
+            "json_file": "CM-11_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-11"
+            ]
+        },
+        {
+            "control_code": "CM-12",
+            "control_title": "INFORMATION LOCATION",
+            "start_page": 18,
+            "end_page": 18,
+            "folder_name": "CM-12_INFORMATION_LOCATION",
+            "pdf_file": "CM-12_INFORMATION_LOCATION.pdf",
+            "json_file": "CM-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-12",
+                "CM-13"
+            ]
+        },
+        {
+            "control_code": "CM-14",
+            "control_title": "SIGNED COMPONENTS",
+            "start_page": 19,
+            "end_page": 19,
+            "folder_name": "CM-14_SIGNED_COMPONENTS",
+            "pdf_file": "CM-14_SIGNED_COMPONENTS.pdf",
+            "json_file": "CM-14_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "CM-14"
+            ]
+        }
+    ]
+}

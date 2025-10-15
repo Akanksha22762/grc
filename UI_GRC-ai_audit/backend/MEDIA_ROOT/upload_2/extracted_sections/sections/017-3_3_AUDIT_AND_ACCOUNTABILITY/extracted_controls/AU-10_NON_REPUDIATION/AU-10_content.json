@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AU-10",
+        "control_title": "NON-REPUDIATION",
+        "start_page": 12,
+        "end_page": 12,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AU-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AU-10",
+                "control_title": "NON-REPUDIATION",
+                "font_size": "text_extraction",
+                "start_page": 12
+            }
+        ]
+    },
+    "pdf_file": "AU-10_NON_REPUDIATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nAU-10 NON-REPUDIATION\nControl: Provide irrefutable evidence that an individual (or process acting on behalf of an\nindividual) has performed [Assignment: organization-defined actions to be covered by non-\nrepudiation].\nDiscussion: Types of individual actions covered by non-repudiation include creating information,\nsending and receiving messages, and approving information. Non-repudiation protects against\nclaims by authors of not having authored certain documents, senders of not having transmitted\nmessages, receivers of not having received messages, and signatories of not having signed\ndocuments. Non-repudiation services can be used to determine if information originated from an\nindividual or if an individual took specific actions (e.g., sending an email, signing a contract,\napproving a procurement request, or receiving specific information). Organizations obtain non-\nrepudiation services by employing various techniques or mechanisms, including digital signatures\nThis\nand digital message receipts.\npublication\nRelated Controls: AU-9, PM-12, SA-8, SC-8, SC-12, SC-13, SC-16, SC-17, SC-23.\nControl Enhancements:\n(1) NON-REPUDIATION | ASSOCIATION OF IDENTITIES is\navailable\n(a) Bind the identity of the information producer with the information to [Assignment:\norganization-defined strength of binding]; and\n(b) Provide the means for authorized individuals to determine the identity of the\nfree\nproducer of the information.\nDiscussion: Binding identities to the information supports audit requirements that provide of\ncharge\norganizational personnel with the means to identify who produced specific information in\nthe event of an information transfer. Organizations determine and approve the strength of\nattribute binding between the information producer and the information based on the from:\nsecurity category of the information and other relevant risk factors.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: AC-4, AC-16.\n(2) NON-REPUDIATION | VALIDATE BINDING OF INFORMATION PRODUCER IDENTITY\n(a) Validate the binding of the information producer identity to the information at\n[Assignment: organization-defined frequency]; and\n(b) Perform [Assignment: organization-defined actions] in the event of a validation error.\nDiscussion: Validating the binding of the information producer identity to the information\nprevents the modification of information between production and review. The validation of\nbindings can be achieved by, for example, using cryptographic checksums. Organizations\ndetermine if validations are in response to user requests or generated automatically.\nRelated Controls: AC-3, AC-4, AC-16.\n(3) NON-REPUDIATION | CHAIN OF CUSTODY\nMaintain reviewer or releaser credentials within the established chain of custody for\ninformation reviewed or released.\nDiscussion: Chain of custody is a process that tracks the movement of evidence through its\ncollection, safeguarding, and analysis life cycle by documenting each individual who handled\nthe evidence, the date and time the evidence was collected or transferred, and the purpose\nfor the transfer. If the reviewer is a human or if the review function is automated but\nseparate from the release or transfer function, the system associates the identity of the\nreviewer of the information to be released with the information and the information label.\nIn the case of human reviews, maintaining the credentials of reviewers or releasers provides\nCHAPTER THREE PAGE 76"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\017-3_3_AUDIT_AND_ACCOUNTABILITY\\3_3_AUDIT_AND_ACCOUNTABILITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

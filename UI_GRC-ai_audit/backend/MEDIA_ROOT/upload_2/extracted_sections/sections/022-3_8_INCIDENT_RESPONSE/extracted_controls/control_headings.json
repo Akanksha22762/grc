@@ -1,0 +1,165 @@
+{
+    "control_headings": [
+        {
+            "control_code": "IR-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "IR-2",
+            "control_title": "INCIDENT RESPONSE TRAINING",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "IR-4",
+            "control_title": "INCIDENT HANDLING",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "IR-5",
+            "control_title": "INCIDENT MONITORING",
+            "font_size": "text_extraction",
+            "start_page": 8
+        },
+        {
+            "control_code": "IR-6",
+            "control_title": "INCIDENT REPORTING",
+            "font_size": "text_extraction",
+            "start_page": 9
+        },
+        {
+            "control_code": "IR-7",
+            "control_title": "INCIDENT RESPONSE ASSISTANCE",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "IR-8",
+            "control_title": "INCIDENT RESPONSE PLAN",
+            "font_size": 11.0,
+            "start_page": 10
+        },
+        {
+            "control_code": "IR-9",
+            "control_title": "INFORMATION SPILLAGE RESPONSE",
+            "font_size": 11.0,
+            "start_page": 11
+        },
+        {
+            "control_code": "IR-10",
+            "control_title": "INTEGRATEDINFORMATIONSECURITYANALYSISTEAM",
+            "font_size": 11.0,
+            "start_page": 13
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "IR-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "IR-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "IR-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "IR-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "IR-1"
+            ]
+        },
+        {
+            "control_code": "IR-2",
+            "control_title": "INCIDENT RESPONSE TRAINING",
+            "start_page": 2,
+            "end_page": 3,
+            "folder_name": "IR-2_INCIDENT_RESPONSE_TRAINING",
+            "pdf_file": "IR-2_INCIDENT_RESPONSE_TRAINING.pdf",
+            "json_file": "IR-2_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "IR-2"
+            ]
+        },
+        {
+            "control_code": "IR-4",
+            "control_title": "INCIDENT HANDLING",
+            "start_page": 4,
+            "end_page": 7,
+            "folder_name": "IR-4_INCIDENT_HANDLING",
+            "pdf_file": "IR-4_INCIDENT_HANDLING.pdf",
+            "json_file": "IR-4_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "IR-4"
+            ]
+        },
+        {
+            "control_code": "IR-5",
+            "control_title": "INCIDENT MONITORING",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "IR-5_INCIDENT_MONITORING",
+            "pdf_file": "IR-5_INCIDENT_MONITORING.pdf",
+            "json_file": "IR-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "IR-5"
+            ]
+        },
+        {
+            "control_code": "IR-6",
+            "control_title": "INCIDENT REPORTING",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "IR-6_INCIDENT_REPORTING",
+            "pdf_file": "IR-6_INCIDENT_REPORTING.pdf",
+            "json_file": "IR-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "IR-6"
+            ]
+        },
+        {
+            "control_code": "IR-7",
+            "control_title": "INCIDENT RESPONSE ASSISTANCE",
+            "start_page": 10,
+            "end_page": 10,
+            "folder_name": "IR-7_INCIDENT_RESPONSE_ASSISTANCE",
+            "pdf_file": "IR-7_INCIDENT_RESPONSE_ASSISTANCE.pdf",
+            "json_file": "IR-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "IR-7",
+                "IR-8"
+            ]
+        },
+        {
+            "control_code": "IR-9",
+            "control_title": "INFORMATION SPILLAGE RESPONSE",
+            "start_page": 11,
+            "end_page": 12,
+            "folder_name": "IR-9_INFORMATION_SPILLAGE_RESPONSE",
+            "pdf_file": "IR-9_INFORMATION_SPILLAGE_RESPONSE.pdf",
+            "json_file": "IR-9_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "IR-9"
+            ]
+        },
+        {
+            "control_code": "IR-10",
+            "control_title": "INTEGRATEDINFORMATIONSECURITYANALYSISTEAM",
+            "start_page": 13,
+            "end_page": 13,
+            "folder_name": "IR-10_INTEGRATEDINFORMATIONSECURITYANALYSISTEAM",
+            "pdf_file": "IR-10_INTEGRATEDINFORMATIONSECURITYANALYSISTEAM.pdf",
+            "json_file": "IR-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "IR-10"
+            ]
+        }
+    ]
+}

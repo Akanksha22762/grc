@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "SC-9",
+        "control_title": "TRANSMISSION CONFIDENTIALITY",
+        "start_page": 15,
+        "end_page": 15,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-9",
+            "SC-10",
+            "SC-11"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-9",
+                "control_title": "TRANSMISSION CONFIDENTIALITY",
+                "font_size": 11.0,
+                "start_page": 15
+            },
+            {
+                "control_code": "SC-10",
+                "control_title": "NETWORK DISCONNECT",
+                "font_size": "text_extraction",
+                "start_page": 15
+            },
+            {
+                "control_code": "SC-11",
+                "control_title": "TRUSTED PATH",
+                "font_size": "text_extraction",
+                "start_page": 15
+            }
+        ]
+    },
+    "pdf_file": "SC-9_TRANSMISSION_CONFIDENTIALITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nImplement cryptographic mechanisms to conceal or randomize communication patterns\nunless otherwise protected by [Assignment: organization-defined alternative physical\ncontrols].\nDiscussion: Concealing or randomizing communication patterns addresses protection from\nunauthorized disclosure of information. Communication patterns include frequency, periods,\npredictability, and amount. Changes to communications patterns can reveal information\nwith intelligence value, especially when combined with other available information related\nto the mission and business functions of the organization. Concealing or randomizing\ncommunications prevents the derivation of intelligence based on communications patterns\nand applies to both internal and external networks or links that may be visible to individuals\nwho are not authorized users. Encrypting the links and transmitting in continuous, fixed, or\nrandom patterns prevents the derivation of intelligence from the system communications\npatterns. Alternative physical controls include protected distribution systems.\nThis\nRelated Controls: SC-12, SC-13.\npublication\n(5) TRANSMISSION CONFIDENTIALITY AND INTEGRITY | PROTECTED DISTRIBUTION SYSTEM\nImplement [Assignment: organization-defined protected distribution system] to [Selection\n(one or more): prevent unauthorized disclosure of information; detect changes to\nis\ninformation] during transmission.\navailable\nDiscussion: The purpose of a protected distribution system is to deter, detect, and/or make\ndifficult physical access to the communication lines that carry national security information.\nRelated Controls: None. free\nReferences: [FIPS 140-3], [FIPS 197], [SP 800-52], [SP 800-77], [SP 800-81-2], [SP 800-113], [SP of\ncharge\n800-177], [IR 8023].\nSC-9 TRANSMISSION CONFIDENTIALITY from:\n[Withdrawn: Incorporated into SC-8.]\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nSC-10 NETWORK DISCONNECT\nControl: Terminate the network connection associated with a communications session at the\nend of the session or after [Assignment: organization-defined time period] of inactivity.\nDiscussion: Network disconnect applies to internal and external networks. Terminating network\nconnections associated with specific communications sessions includes de-allocating TCP/IP\naddress or port pairs at the operating system level and de-allocating the networking assignments\nat the application level if multiple application sessions are using a single operating system-level\nnetwork connection. Periods of inactivity may be established by organizations and include time\nperiods by type of network access or for specific network accesses.\nRelated Controls: AC-17, SC-23.\nControl Enhancements: None.\nReferences: None.\nSC-11 TRUSTED PATH\nControl:\na. Provide a [Selection: physically; logically] isolated trusted communications path for\ncommunications between the user and the trusted components of the system; and\nCHAPTER THREE PAGE 306"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

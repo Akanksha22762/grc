@@ -1,0 +1,51 @@
+PDF Sections Extracted:
+==================================================
+
+Control: CA-1 - POLICY AND PROCEDURES
+Folder: CA-1_POLICY_AND_PROCEDURES/
+PDF File: CA-1_POLICY_AND_PROCEDURES.pdf
+JSON File: CA-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: CA-2 - CONTROL ASSESSMENTS
+Folder: CA-2_CONTROL_ASSESSMENTS/
+PDF File: CA-2_CONTROL_ASSESSMENTS.pdf
+JSON File: CA-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: CA-3 - INFORMATION EXCHANGE
+Folder: CA-3_INFORMATION_EXCHANGE/
+PDF File: CA-3_INFORMATION_EXCHANGE.pdf
+JSON File: CA-3_content.json
+Pages: 4-5 (2 pages)
+------------------------------
+Control: CA-4 - SECURITY CERTIFICATION
+Folder: CA-4_SECURITY_CERTIFICATION/
+PDF File: CA-4_SECURITY_CERTIFICATION.pdf
+JSON File: CA-4_content.json
+Pages: 6-6 (1 pages)
+------------------------------
+Control: CA-6 - AUTHORIZATION
+Folder: CA-6_AUTHORIZATION/
+PDF File: CA-6_AUTHORIZATION.pdf
+JSON File: CA-6_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: CA-7 - CONTINUOUS MONITORING
+Folder: CA-7_CONTINUOUS_MONITORING/
+PDF File: CA-7_CONTINUOUS_MONITORING.pdf
+JSON File: CA-7_content.json
+Pages: 8-10 (3 pages)
+------------------------------
+Control: CA-8 - PENETRATION TESTING
+Folder: CA-8_PENETRATION_TESTING/
+PDF File: CA-8_PENETRATION_TESTING.pdf
+JSON File: CA-8_content.json
+Pages: 11-11 (1 pages)
+------------------------------
+Control: CA-9 - INTERNAL SYSTEM CONNECTIONS
+Folder: CA-9_INTERNAL_SYSTEM_CONNECTIONS/
+PDF File: CA-9_INTERNAL_SYSTEM_CONNECTIONS.pdf
+JSON File: CA-9_content.json
+Pages: 12-13 (2 pages)
+------------------------------

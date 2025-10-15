@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "SC-17",
+        "control_title": "PUBLIC KEY INFRASTRUCTURE CERTIFICATES",
+        "start_page": 20,
+        "end_page": 21,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "SC-17",
+            "SC-18"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-17",
+                "control_title": "PUBLIC KEY INFRASTRUCTURE CERTIFICATES",
+                "font_size": 11.0,
+                "start_page": 20
+            },
+            {
+                "control_code": "SC-18",
+                "control_title": "MOBILE CODE",
+                "font_size": "text_extraction",
+                "start_page": 20
+            }
+        ]
+    },
+    "pdf_file": "SC-17_PUBLIC_KEY_INFRASTRUCTURE_CERTIFICATES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(1) TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES | INTEGRITY VERIFICATION\nVerify the integrity of transmitted security and privacy attributes.\nDiscussion: Part of verifying the integrity of transmitted information is ensuring that security\nand privacy attributes that are associated with such information have not been modified in\nan unauthorized manner. Unauthorized modification of security or privacy attributes can\nresult in a loss of integrity for transmitted information.\nRelated Controls: AU-10, SC-8.\n(2) TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES | ANTI-SPOOFING MECHANISMS\nImplement anti-spoofing mechanisms to prevent adversaries from falsifying the security\nattributes indicating the successful application of the security process.\nDiscussion: Some attack vectors operate by altering the security attributes of an information\nThis\nsystem to intentionally and maliciously implement an insufficient level of security within the\nsystem. The alteration of attributes leads organizations to believe that a greater number of publication\nsecurity functions are in place and operational than have actually been implemented.\nRelated Controls: SI-3, SI-4, SI-7.\n(3) TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES | CRYPTOGRAPHIC BINDING is\navailable\nImplement [Assignment: organization-defined mechanisms or techniques] to bind security\nand privacy attributes to transmitted information.\nDiscussion: Cryptographic mechanisms and techniques can provide strong security and\nfree\nprivacy attribute binding to transmitted information to help ensure the integrity of such\ninformation. of\ncharge\nRelated Controls: AC-16, SC-12, SC-13.\nReferences: [OMB A-130].\nfrom:\nSC-17 PUBLIC KEY INFRASTRUCTURE CERTIFICATES\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl:\na. Issue public key certificates under an [Assignment: organization-defined certificate policy] or\nobtain public key certificates from an approved service provider; and\nb. Include only approved trust anchors in trust stores or certificate stores managed by the\norganization.\nDiscussion: Public key infrastructure (PKI) certificates are certificates with visibility external to\norganizational systems and certificates related to the internal operations of systems, such as\napplication-specific time services. In cryptographic systems with a hierarchical structure, a trust\nanchor is an authoritative source (i.e., a certificate authority) for which trust is assumed and not\nderived. A root certificate for a PKI system is an example of a trust anchor. A trust store or\ncertificate store maintains a list of trusted root certificates.\nRelated Controls: AU-10, IA-5, SC-12.\nControl Enhancements: None.\nReferences: [SP 800-32], [SP 800-57-1], [SP 800-57-2], [SP 800-57-3], [SP 800-63-3].\nSC-18 MOBILE CODE\nControl:\na. Define acceptable and unacceptable mobile code and mobile code technologies; and\nb. Authorize, monitor, and control the use of mobile code within the system.\nCHAPTER THREE PAGE 311"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: Mobile code includes any program, application, or content that can be transmitted\nacross a network (e.g., embedded in an email, document, or website) and executed on a remote\nsystem. Decisions regarding the use of mobile code within organizational systems are based on\nthe potential for the code to cause damage to the systems if used maliciously. Mobile code\ntechnologies include Java applets, JavaScript, HTML5, WebGL, and VBScript. Usage restrictions\nand implementation guidelines apply to both the selection and use of mobile code installed on\nservers and mobile code downloaded and executed on individual workstations and devices,\nincluding notebook computers and smart phones. Mobile code policy and procedures address\nspecific actions taken to prevent the development, acquisition, and introduction of unacceptable\nmobile code within organizational systems, including requiring mobile code to be digitally signed\nby a trusted source.\nRelated Controls: AU-2, AU-12, CM-2, CM-6, SI-3.\nThis\nControl Enhancements:\npublication\n(1) MOBILE CODE | IDENTIFY UNACCEPTABLE CODE AND TAKE CORRECTIVE ACTIONS\nIdentify [Assignment: organization-defined unacceptable mobile code] and take\n[Assignment: organization-defined corrective actions].\nDiscussion: Corrective actions when unacceptable mobile code is detected include blocking, is\navailable\nquarantine, or alerting administrators. Blocking includes preventing the transmission of\nword processing files with embedded macros when such macros have been determined to\nbe unacceptable mobile code.\nfree\nRelated Controls: None.\nof\n(2) MOBILE CODE | ACQUISITION, DEVELOPMENT, AND USE charge\nVerify that the acquisition, development, and use of mobile code to be deployed in the\nsystem meets [Assignment: organization-defined mobile code requirements].\nfrom:\nDiscussion: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: None.\n(3) MOBILE CODE | PREVENT DOWNLOADING AND EXECUTION\nPrevent the download and execution of [Assignment: organization-defined unacceptable\nmobile code].\nDiscussion: None.\nRelated Controls: None.\n(4) MOBILE CODE | PREVENT AUTOMATIC EXECUTION\nPrevent the automatic execution of mobile code in [Assignment: organization-defined\nsoftware applications] and enforce [Assignment: organization-defined actions] prior to\nexecuting the code.\nDiscussion: Actions enforced before executing mobile code include prompting users prior to\nopening email attachments or clicking on web links. Preventing the automatic execution of\nmobile code includes disabling auto-execute features on system components that employ\nportable storage devices, such as compact discs, digital versatile discs, and universal serial\nbus devices.\nRelated Controls: None.\n(5) MOBILE CODE | ALLOW EXECUTION ONLY IN CONFINED ENVIRONMENTS\nAllow execution of permitted mobile code only in confined virtual machine environments.\nCHAPTER THREE PAGE 312"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 2
+    }
+}

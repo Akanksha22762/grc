@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "RA-6",
+        "control_title": "TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "RA-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "RA-6",
+                "control_title": "TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY",
+                "font_size": 11.0,
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "RA-6_TECHNICAL_SURVEILLANCE_COUNTERMEASURES_SURVEY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(9) VULNERABILITY MONITORING AND SCANNING | PENETRATION TESTING AND ANALYSES\n[Withdrawn: Incorporated into CA-8.]\n(10) VULNERABILITY MONITORING AND SCANNING | CORRELATE SCANNING INFORMATION\nCorrelate the output from vulnerability scanning tools to determine the presence of multi-\nvulnerability and multi-hop attack vectors.\nDiscussion: An attack vector is a path or means by which an adversary can gain access to a\nsystem in order to deliver malicious code or exfiltrate information. Organizations can use\nattack trees to show how hostile activities by adversaries interact and combine to produce\nadverse impacts or negative consequences to systems and organizations. Such information,\ntogether with correlated data from vulnerability scanning tools, can provide greater clarity\nregarding multi-vulnerability and multi-hop attack vectors. The correlation of vulnerability\nscanning information is especially important when organizations are transitioning from older This\ntechnologies to newer technologies (e.g., transitioning from IPv4 to IPv6 network protocols).\npublication\nDuring such transitions, some system components may inadvertently be unmanaged and\ncreate opportunities for adversary exploitation.\nRelated Controls: None.\nis\n(11) VULNERABILITY MONITORING AND SCANNING | PUBLIC DISCLOSURE PROGRAM\navailable\nEstablish a public reporting channel for receiving reports of vulnerabilities in\norganizational systems and system components.\nfree\nDiscussion: The reporting channel is publicly discoverable and contains clear language\nauthorizing good-faith research and the disclosure of vulnerabilities to the organization. The of\norganization does not condition its authorization on an expectation of indefinite non- charge\ndisclosure to the public by the reporting entity but may request a specific time period to\nproperly remediate the vulnerability. from:\nRelated Controls: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReferences: [ISO 29147], [SP 800-40], [SP 800-53A], [SP 800-70], [SP 800-115], [SP 800-126], [IR\n7788], [IR 8011-4], [IR 8023].\nRA-6 TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY\nControl: Employ a technical surveillance countermeasures survey at [Assignment: organization-\ndefined locations] [Selection (one or more): [Assignment: organization-defined frequency]; when\nthe following events or indicators occur: [Assignment: organization-defined events or\nindicators]].\nDiscussion: A technical surveillance countermeasures survey is a service provided by qualified\npersonnel to detect the presence of technical surveillance devices and hazards and to identify\ntechnical security weaknesses that could be used in the conduct of a technical penetration of the\nsurveyed facility. Technical surveillance countermeasures surveys also provide evaluations of the\ntechnical security posture of organizations and facilities and include visual, electronic, and\nphysical examinations of surveyed facilities, internally and externally. The surveys also provide\nuseful input for risk assessments and information regarding organizational exposure to potential\nadversaries.\nRelated Controls: None.\nControl Enhancements: None.\nReferences: None.\nCHAPTER THREE PAGE 245"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\030-3_16_RISK_ASSESSMENT\\3_16_RISK_ASSESSMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

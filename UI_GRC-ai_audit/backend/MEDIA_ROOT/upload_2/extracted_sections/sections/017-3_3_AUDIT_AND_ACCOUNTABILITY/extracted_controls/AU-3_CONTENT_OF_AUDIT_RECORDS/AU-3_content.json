@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AU-3",
+        "control_title": "CONTENT OF AUDIT RECORDS",
+        "start_page": 3,
+        "end_page": 3,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AU-3"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AU-3",
+                "control_title": "CONTENT OF AUDIT RECORDS",
+                "font_size": "text_extraction",
+                "start_page": 3
+            }
+        ]
+    },
+    "pdf_file": "AU-3_CONTENT_OF_AUDIT_RECORDS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements:\n(1) EVENT LOGGING | COMPILATION OF AUDIT RECORDS FROM MULTIPLE SOURCES\n[Withdrawn: Incorporated into AU-12.]\n(2) EVENT LOGGING | SELECTION OF AUDIT EVENTS BY COMPONENT\n[Withdrawn: Incorporated into AU-12.]\n(3) EVENT LOGGING | REVIEWS AND UPDATES\n[Withdrawn: Incorporated into AU-2.]\n(4) EVENT LOGGING | PRIVILEGED FUNCTIONS\n[Withdrawn: Incorporated into AC-6(9).]\nThis\nReferences: [OMB A-130], [SP 800-92].\npublication\nAU-3 CONTENT OF AUDIT RECORDS\nControl: Ensure that audit records contain information that establishes the following:\na. What type of event occurred; is\navailable\nb. When the event occurred;\nc. Where the event occurred;\nfree\nd. Source of the event;\nof\ne. Outcome of the event; and charge\nf. Identity of any individuals, subjects, or objects/entities associated with the event.\nfrom:\nDiscussion: Audit record content that may be necessary to support the auditing function\nincludes event descriptions (item a), time stamps (item b), source and destination addresses\nhttps://doi.org/10.6028/NIST.SP.800-53r5\n(item c), user or process identifiers (items d and f), success or fail indications (item e), and\nfilenames involved (items a, c, e, and f) . Event outcomes include indicators of event success or\nfailure and event-specific results, such as the system security and privacy posture after the event\noccurred. Organizations consider how audit records can reveal information about individuals that\nmay give rise to privacy risks and how best to mitigate such risks. For example, there is the\npotential to reveal personally identifiable information in the audit trail, especially if the trail\nrecords inputs or is based on patterns or time of usage.\nRelated Controls: AU-2, AU-8, AU-12, AU-14, MA-4, PL-9, SA-8, SI-7, SI-11.\nControl Enhancements:\n(1) CONTENT OF AUDIT RECORDS | ADDITIONAL AUDIT INFORMATION\nGenerate audit records containing the following additional information: [Assignment:\norganization-defined additional information].\nDiscussion: The ability to add information generated in audit records is dependent on\nsystem functionality to configure the audit record content. Organizations may consider\nadditional information in audit records including, but not limited to, access control or flow\ncontrol rules invoked and individual identities of group account users. Organizations may\nalso consider limiting additional audit record information to only information that is\nexplicitly needed for audit requirements. This facilitates the use of audit trails and audit logs\nby not including information in audit records that could potentially be misleading, make it\nmore difficult to locate information of interest, or increase the risk to individuals' privacy.\nRelated Controls: None.\nCHAPTER THREE PAGE 67"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\017-3_3_AUDIT_AND_ACCOUNTABILITY\\3_3_AUDIT_AND_ACCOUNTABILITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-4",
+        "control_title": "PLAN OF ACTION AND MILESTONES PROCESS",
+        "start_page": 3,
+        "end_page": 3,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-4"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-4",
+                "control_title": "PLAN OF ACTION AND MILESTONES PROCESS",
+                "font_size": 11.0,
+                "start_page": 3
+            }
+        ]
+    },
+    "pdf_file": "PM-4_PLAN_OF_ACTION_AND_MILESTONES_PROCESS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\na. Include the resources needed to implement the information security and privacy programs\nin capital planning and investment requests and document all exceptions to this\nrequirement;\nb. Prepare documentation required for addressing information security and privacy programs\nin capital planning and investment requests in accordance with applicable laws, executive\norders, directives, policies, regulations, standards; and\nc. Make available for expenditure, the planned information security and privacy resources.\nDiscussion: Organizations consider establishing champions for information security and privacy\nand, as part of including the necessary resources, assign specialized expertise and resources as\nneeded. Organizations may designate and empower an Investment Review Board or similar\ngroup to manage and provide oversight for the information security and privacy aspects of the\ncapital planning and investment control process. This\nRelated Controls: PM-4, SA-2. publication\nControl Enhancements: None.\nReferences: [OMB A-130].\nis\navailable\nPM-4 PLAN OF ACTION AND MILESTONES PROCESS\nControl:\nfree\na. Implement a process to ensure that plans of action and milestones for the information\nsecurity, privacy, and supply chain risk management programs and associated organizational of\nsystems: charge\n1. Are developed and maintained;\nfrom:\n2. Document the remedial information security, privacy, and supply chain risk\nmanagement actions to adequately respond to risk to organizational operations and\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nassets, individuals, other organizations, and the Nation; and\n3. Are reported in accordance with established reporting requirements.\nb. Review plans of action and milestones for consistency with the organizational risk\nmanagement strategy and organization-wide priorities for risk response actions.\nDiscussion: The plan of action and milestones is a key organizational document and is subject to\nreporting requirements established by the Office of Management and Budget. Organizations\ndevelop plans of action and milestones with an organization-wide perspective, prioritizing risk\nresponse actions and ensuring consistency with the goals and objectives of the organization. Plan\nof action and milestones updates are based on findings from control assessments and continuous\nmonitoring activities. There can be multiple plans of action and milestones corresponding to the\ninformation system level, mission/business process level, and organizational/governance level.\nWhile plans of action and milestones are required for federal organizations, other types of\norganizations can help reduce risk by documenting and tracking planned remediations. Specific\nguidance on plans of action and milestones at the system level is provided in CA-5.\nRelated Controls: CA-5, CA-7, PM-3, RA-7, SI-12.\nControl Enhancements: None.\nReferences: [PRIVACT], [OMB A-130], [SP 800-37].\nCHAPTER THREE PAGE 205"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

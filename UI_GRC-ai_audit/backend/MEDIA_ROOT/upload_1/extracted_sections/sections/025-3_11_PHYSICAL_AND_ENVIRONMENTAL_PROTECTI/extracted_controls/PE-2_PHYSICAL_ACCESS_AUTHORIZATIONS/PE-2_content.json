@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PE-2",
+        "control_title": "PHYSICAL ACCESS AUTHORIZATIONS",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-2"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-2",
+                "control_title": "PHYSICAL ACCESS AUTHORIZATIONS",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "PE-2_PHYSICAL_ACCESS_AUTHORIZATIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPE-2 PHYSICAL ACCESS AUTHORIZATIONS\nControl:\na. Develop, approve, and maintain a list of individuals with authorized access to the facility\nwhere the system resides;\nb. Issue authorization credentials for facility access;\nc. Review the access list detailing authorized facility access by individuals [Assignment:\norganization-defined frequency]; and\nd. Remove individuals from the facility access list when access is no longer required.\nDiscussion: Physical access authorizations apply to employees and visitors. Individuals with\npermanent physical access authorization credentials are not considered visitors. Authorization\nThis\ncredentials include ID badges, identification cards, and smart cards. Organizations determine the\nstrength of authorization credentials needed consistent with applicable laws, executive orders, publication\ndirectives, regulations, policies, standards, and guidelines. Physical access authorizations may not\nbe necessary to access certain areas within facilities that are designated as publicly accessible.\nRelated Controls: AT-3, AU-9, IA-4, MA-5, MP-2, PE-3, PE-4, PE-5, PE-8, PM-12, PS-3, PS-4, PS-5,\nis\nPS-6. available\nControl Enhancements:\n(1) PHYSICAL ACCESS AUTHORIZATIONS | ACCESS BY POSITION OR ROLE free\nAuthorize physical access to the facility where the system resides based on position or\nof\nrole. charge\nDiscussion: Role-based facility access includes access by authorized permanent and\nregular/routine maintenance personnel, duty officers, and emergency medical staff.\nfrom:\nRelated Controls: AC-2, AC-3, AC-6.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\n(2) PHYSICAL ACCESS AUTHORIZATIONS | TWO FORMS OF IDENTIFICATION\nRequire two forms of identification from the following forms of identification for visitor\naccess to the facility where the system resides: [Assignment: organization-defined list of\nacceptable forms of identification].\nDiscussion: Acceptable forms of identification include passports, REAL ID-compliant drivers’\nlicenses, and Personal Identity Verification (PIV) cards. For gaining access to facilities using\nautomated mechanisms, organizations may use PIV cards, key cards, PINs, and biometrics.\nRelated Controls: IA-2, IA-4, IA-5.\n(3) PHYSICAL ACCESS AUTHORIZATIONS | RESTRICT UNESCORTED ACCESS\nRestrict unescorted access to the facility where the system resides to personnel with\n[Selection (one or more): security clearances for all information contained within the\nsystem; formal access authorizations for all information contained within the system; need\nfor access to all information contained within the system; [Assignment: organization-\ndefined physical access authorizations]].\nDiscussion: Individuals without required security clearances, access approvals, or need to\nknow are escorted by individuals with appropriate physical access authorizations to ensure\nthat information is not exposed or otherwise compromised.\nRelated Controls: PS-2, PS-6.\nReferences: [FIPS 201-2], [SP 800-73-4], [SP 800-76-2], [SP 800-78-4].\nCHAPTER THREE PAGE 180"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

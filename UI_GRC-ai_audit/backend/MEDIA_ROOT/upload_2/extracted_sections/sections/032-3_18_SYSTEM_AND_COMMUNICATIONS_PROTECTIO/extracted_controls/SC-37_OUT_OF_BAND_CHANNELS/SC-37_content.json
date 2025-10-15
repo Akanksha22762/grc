@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-37",
+        "control_title": "OUT-OF-BAND CHANNELS",
+        "start_page": 32,
+        "end_page": 32,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-37",
+            "SC-38"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-37",
+                "control_title": "OUT-OF-BAND CHANNELS",
+                "font_size": 11.0,
+                "start_page": 32
+            },
+            {
+                "control_code": "SC-38",
+                "control_title": "OPERATIONS SECURITY",
+                "font_size": "text_extraction",
+                "start_page": 32
+            }
+        ]
+    },
+    "pdf_file": "SC-37_OUT_OF_BAND_CHANNELS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: SC-36 and CP-9(6) require the duplication of systems or system components in\ndistributed locations. The synchronization of duplicated and redundant services and data\nhelps to ensure that information contained in the distributed locations can be used in the\nmission or business functions of organizations, as needed.\nRelated Controls: CP-9.\nReferences: [SP 800-160-2].\nSC-37 OUT-OF-BAND CHANNELS\nControl: Employ the following out-of-band channels for the physical delivery or electronic\ntransmission of [Assignment: organization-defined information, system components, or devices]\nto [Assignment: organization-defined individuals or systems]: [Assignment: organization-defined\nout-of-band channels].\nThis\nDiscussion: Out-of-band channels include local, non-network accesses to systems; network paths\npublication\nphysically separate from network paths used for operational traffic; or non-electronic paths, such\nas the U.S. Postal Service. The use of out-of-band channels is contrasted with the use of in-band\nchannels (i.e., the same channels) that carry routine operational traffic. Out-of-band channels do\nnot have the same vulnerability or exposure as in-band channels. Therefore, the confidentiality, is\nintegrity, or availability compromises of in-band channels will not compromise or adversely affect available\nthe out-of-band channels. Organizations may employ out-of-band channels in the delivery or\ntransmission of organizational items, including authenticators and credentials; cryptographic key\nmanagement information; system and data backups; configuration management changes for free\nhardware, firmware, or software; security updates; maintenance information; and malicious\nof\ncode protection updates. charge\nRelated Controls: AC-2, CM-3, CM-5, CM-7, IA-2, IA-4, IA-5, MA-4, SC-12, SI-3, SI-4, SI-7.\nfrom:\nControl Enhancements:\n(1) OUT-OF-BAND CHANNELS | ENSURE DELIVERY AND TRANSMISSION https://doi.org/10.6028/NIST.SP.800-53r5\nEmploy [Assignment: organization-defined controls] to ensure that only [Assignment:\norganization-defined individuals or systems] receive the following information, system\ncomponents, or devices: [Assignment: organization-defined information, system\ncomponents, or devices].\nDiscussion: Techniques employed by organizations to ensure that only designated systems\nor individuals receive certain information, system components, or devices include sending\nauthenticators via an approved courier service but requiring recipients to show some form\nof government-issued photographic identification as a condition of receipt.\nRelated Controls: None.\nReferences: [SP 800-57-1], [SP 800-57-2], [SP 800-57-3].\nSC-38 OPERATIONS SECURITY\nControl: Employ the following operations security controls to protect key organizational\ninformation throughout the system development life cycle: [Assignment: organization-defined\noperations security controls].\nDiscussion: Operations security (OPSEC) is a systematic process by which potential adversaries\ncan be denied information about the capabilities and intentions of organizations by identifying,\ncontrolling, and protecting generally unclassified information that specifically relates to the\nplanning and execution of sensitive organizational activities. The OPSEC process involves five\nsteps: identification of critical information, analysis of threats, analysis of vulnerabilities,\nassessment of risks, and the application of appropriate countermeasures. OPSEC controls are\nCHAPTER THREE PAGE 323"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

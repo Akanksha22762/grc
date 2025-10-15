@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "IR-1",
+        "control_title": "POLICY AND PROCEDURES",
+        "start_page": 1,
+        "end_page": 1,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "IR-1"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IR-1",
+                "control_title": "POLICY AND PROCEDURES",
+                "font_size": 11.0,
+                "start_page": 1
+            }
+        ]
+    },
+    "pdf_file": "IR-1_POLICY_AND_PROCEDURES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n3.8 INCIDENT RESPONSE\nQuick link to Incident Response Summary Table\nIR-1 POLICY AND PROCEDURES\nControl:\na. Develop, document, and disseminate to [Assignment: organization-defined personnel or\nroles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-\nlevel] incident response policy that:\nThis\n(a) Addresses purpose, scope, roles, responsibilities, management commitment,\ncoordination among organizational entities, and compliance; and publication\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies,\nstandards, and guidelines; and\n2. Procedures to facilitate the implementation of the incident response policy and the is\navailable\nassociated incident response controls;\nb. Designate an [Assignment: organization-defined official] to manage the development,\ndocumentation, and dissemination of the incident response policy and procedures; and free\nc. Review and update the current incident response: of\ncharge\n1. Policy [Assignment: organization-defined frequency] and following [Assignment:\norganization-defined events]; and\nfrom:\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment:\norganization-defined events].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Incident response policy and procedures address the controls in the IR family that\nare implemented within systems and organizations. The risk management strategy is an\nimportant factor in establishing such policies and procedures. Policies and procedures contribute\nto security and privacy assurance. Therefore, it is important that security and privacy programs\ncollaborate on the development of incident response policy and procedures. Security and privacy\nprogram policies and procedures at the organization level are preferable, in general, and may\nobviate the need for mission- or system-specific policies and procedures. The policy can be\nincluded as part of the general security and privacy policy or be represented by multiple policies\nthat reflect the complex nature of organizations. Procedures can be established for security and\nprivacy programs, for mission or business processes, and for systems, if needed. Procedures\ndescribe how the policies or controls are implemented and can be directed at the individual or\nrole that is the object of the procedure. Procedures can be documented in system security and\nprivacy plans or in one or more separate documents. Events that may precipitate an update to\nincident response policy and procedures include assessment or audit findings, security incidents\nor breaches, or changes in laws, executive orders, directives, regulations, policies, standards, and\nguidelines. Simply restating controls does not constitute an organizational policy or procedure.\nRelated Controls: PM-9, PS-8, SI-12.\nControl Enhancements: None.\nReferences: [OMB A-130], [SP 800-12], [SP 800-30], [SP 800-39], [SP 800-50], [SP 800-61], [SP\n800-83], [SP 800-100].\nCHAPTER THREE PAGE 149"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\022-3_8_INCIDENT_RESPONSE\\3_8_INCIDENT_RESPONSE.pdf",
+        "total_pages_extracted": 1
+    }
+}

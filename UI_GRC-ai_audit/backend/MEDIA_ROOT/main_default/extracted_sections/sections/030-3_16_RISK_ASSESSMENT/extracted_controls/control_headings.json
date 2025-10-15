@@ -1,0 +1,153 @@
+{
+    "control_headings": [
+        {
+            "control_code": "RA-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "RA-2",
+            "control_title": "SECURITY CATEGORIZATION",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "RA-3",
+            "control_title": "RISK ASSESSMENT",
+            "font_size": "text_extraction",
+            "start_page": 3
+        },
+        {
+            "control_code": "RA-4",
+            "control_title": "RISK ASSESSMENT UPDATE",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "RA-5",
+            "control_title": "VULNERABILITY MONITORING AND SCANNING",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "RA-6",
+            "control_title": "TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "RA-7",
+            "control_title": "RISK RESPONSE",
+            "font_size": 11.0,
+            "start_page": 9
+        },
+        {
+            "control_code": "RA-9",
+            "control_title": "CRITICALITY ANALYSIS",
+            "font_size": 11.0,
+            "start_page": 10
+        },
+        {
+            "control_code": "RA-10",
+            "control_title": "THREAT HUNTING",
+            "font_size": "text_extraction",
+            "start_page": 10
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "RA-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "RA-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "RA-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "RA-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "RA-1"
+            ]
+        },
+        {
+            "control_code": "RA-2",
+            "control_title": "SECURITY CATEGORIZATION",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "RA-2_SECURITY_CATEGORIZATION",
+            "pdf_file": "RA-2_SECURITY_CATEGORIZATION.pdf",
+            "json_file": "RA-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "RA-2"
+            ]
+        },
+        {
+            "control_code": "RA-3",
+            "control_title": "RISK ASSESSMENT",
+            "start_page": 3,
+            "end_page": 4,
+            "folder_name": "RA-3_RISK_ASSESSMENT",
+            "pdf_file": "RA-3_RISK_ASSESSMENT.pdf",
+            "json_file": "RA-3_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "RA-3"
+            ]
+        },
+        {
+            "control_code": "RA-4",
+            "control_title": "RISK ASSESSMENT UPDATE",
+            "start_page": 5,
+            "end_page": 7,
+            "folder_name": "RA-4_RISK_ASSESSMENT_UPDATE",
+            "pdf_file": "RA-4_RISK_ASSESSMENT_UPDATE.pdf",
+            "json_file": "RA-4_content.json",
+            "total_pages_in_section": 3,
+            "controls_in_section": [
+                "RA-4",
+                "RA-5"
+            ]
+        },
+        {
+            "control_code": "RA-6",
+            "control_title": "TECHNICAL SURVEILLANCE COUNTERMEASURES SURVEY",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "RA-6_TECHNICAL_SURVEILLANCE_COUNTERMEASURES_SURVEY",
+            "pdf_file": "RA-6_TECHNICAL_SURVEILLANCE_COUNTERMEASURES_SURVEY.pdf",
+            "json_file": "RA-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "RA-6"
+            ]
+        },
+        {
+            "control_code": "RA-7",
+            "control_title": "RISK RESPONSE",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "RA-7_RISK_RESPONSE",
+            "pdf_file": "RA-7_RISK_RESPONSE.pdf",
+            "json_file": "RA-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "RA-7"
+            ]
+        },
+        {
+            "control_code": "RA-9",
+            "control_title": "CRITICALITY ANALYSIS",
+            "start_page": 10,
+            "end_page": 11,
+            "folder_name": "RA-9_CRITICALITY_ANALYSIS",
+            "pdf_file": "RA-9_CRITICALITY_ANALYSIS.pdf",
+            "json_file": "RA-9_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "RA-9",
+                "RA-10"
+            ]
+        }
+    ]
+}

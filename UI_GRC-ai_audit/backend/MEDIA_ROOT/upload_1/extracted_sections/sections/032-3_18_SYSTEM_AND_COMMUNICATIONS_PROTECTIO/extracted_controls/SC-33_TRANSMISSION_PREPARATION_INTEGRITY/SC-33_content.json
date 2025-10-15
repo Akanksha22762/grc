@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-33",
+        "control_title": "TRANSMISSION PREPARATION INTEGRITY",
+        "start_page": 30,
+        "end_page": 30,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-33",
+            "SC-34"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-33",
+                "control_title": "TRANSMISSION PREPARATION INTEGRITY",
+                "font_size": 11.0,
+                "start_page": 30
+            },
+            {
+                "control_code": "SC-34",
+                "control_title": "NON-MODIFIABLE EXECUTABLE PROGRAMS",
+                "font_size": "text_extraction",
+                "start_page": 30
+            }
+        ]
+    },
+    "pdf_file": "SC-33_TRANSMISSION_PREPARATION_INTEGRITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements:\n(1) SYSTEM PARTITIONING | SEPARATE PHYSICAL DOMAINS FOR PRIVILEGED FUNCTIONS\nPartition privileged functions into separate physical domains.\nDiscussion: Privileged functions that operate in a single physical domain may represent a\nsingle point of failure if that domain becomes compromised or experiences a denial of\nservice.\nRelated Controls: None.\nReferences: [FIPS 199], [IR 8179].\nSC-33 TRANSMISSION PREPARATION INTEGRITY\n[Withdrawn: Incorporated into SC-8.] This\npublication\nSC-34 NON-MODIFIABLE EXECUTABLE PROGRAMS\nControl: For [Assignment: organization-defined system components], load and execute:\na. The operating environment from hardware-enforced, read-only media; and\nis\navailable\nb. The following applications from hardware-enforced, read-only media: [Assignment:\norganization-defined applications].\nDiscussion: The operating environment for a system contains the code that hosts applications,\nfree\nincluding operating systems, executives, or virtual machine monitors (i.e., hypervisors). It can\nalso include certain applications that run directly on hardware platforms. Hardware-enforced, of\ncharge\nread-only media include Compact Disc-Recordable (CD-R) and Digital Versatile Disc-Recordable\n(DVD-R) disk drives as well as one-time, programmable, read-only memory. The use of non-\nmodifiable storage ensures the integrity of software from the point of creation of the read-only from:\nimage. The use of reprogrammable, read-only memory can be accepted as read-only media\nprovided that integrity can be adequately protected from the point of initial writing to the https://doi.org/10.6028/NIST.SP.800-53r5\ninsertion of the memory into the system, and there are reliable hardware protections against\nreprogramming the memory while installed in organizational systems.\nRelated Controls: AC-3, SI-7, SI-14.\nControl Enhancements:\n(1) NON-MODIFIABLE EXECUTABLE PROGRAMS | NO WRITABLE STORAGE\nEmploy [Assignment: organization-defined system components] with no writeable storage\nthat is persistent across component restart or power on/off.\nDiscussion: Disallowing writeable storage eliminates the possibility of malicious code\ninsertion via persistent, writeable storage within the designated system components. The\nrestriction applies to fixed and removable storage, with the latter being addressed either\ndirectly or as specific restrictions imposed through access controls for mobile devices.\nRelated Controls: AC-19, MP-7.\n(2) NON-MODIFIABLE EXECUTABLE PROGRAMS | INTEGRITY PROTECTION ON READ-ONLY MEDIA\nProtect the integrity of information prior to storage on read-only media and control the\nmedia after such information has been recorded onto the media.\nDiscussion: Controls prevent the substitution of media into systems or the reprogramming\nof programmable read-only media prior to installation into the systems. Integrity protection\ncontrols include a combination of prevention, detection, and response.\nRelated Controls: CM-3, CM-5, CM-9, MP-2, MP-4, MP-5, SC-28, SI-3.\nCHAPTER THREE PAGE 321"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

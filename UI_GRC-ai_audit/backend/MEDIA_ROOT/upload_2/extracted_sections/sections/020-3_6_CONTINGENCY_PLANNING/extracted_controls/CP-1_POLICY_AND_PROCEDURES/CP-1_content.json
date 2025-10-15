@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CP-1",
+        "control_title": "POLICY AND PROCEDURES",
+        "start_page": 1,
+        "end_page": 1,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CP-1"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CP-1",
+                "control_title": "POLICY AND PROCEDURES",
+                "font_size": 11.0,
+                "start_page": 1
+            }
+        ]
+    },
+    "pdf_file": "CP-1_POLICY_AND_PROCEDURES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n3.6 CONTINGENCY PLANNING\nQuick link to Contingency Planning Summary Table\nCP-1 POLICY AND PROCEDURES\nControl:\na. Develop, document, and disseminate to [Assignment: organization-defined personnel or\nroles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-\nlevel] contingency planning policy that:\nThis\n(a) Addresses purpose, scope, roles, responsibilities, management commitment,\ncoordination among organizational entities, and compliance; and publication\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies,\nstandards, and guidelines; and\n2. Procedures to facilitate the implementation of the contingency planning policy and the is\navailable\nassociated contingency planning controls;\nb. Designate an [Assignment: organization-defined official] to manage the development,\ndocumentation, and dissemination of the contingency planning policy and procedures; and free\nc. Review and update the current contingency planning: of\ncharge\n1. Policy [Assignment: organization-defined frequency] and following [Assignment:\norganization-defined events]; and\nfrom:\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment:\norganization-defined events].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Contingency planning policy and procedures address the controls in the CP family\nthat are implemented within systems and organizations. The risk management strategy is an\nimportant factor in establishing such policies and procedures. Policies and procedures contribute\nto security and privacy assurance. Therefore, it is important that security and privacy programs\ncollaborate on the development of contingency planning policy and procedures. Security and\nprivacy program policies and procedures at the organization level are preferable, in general, and\nmay obviate the need for mission- or system-specific policies and procedures. The policy can be\nincluded as part of the general security and privacy policy or be represented by multiple policies\nthat reflect the complex nature of organizations. Procedures can be established for security and\nprivacy programs, for mission or business processes, and for systems, if needed. Procedures\ndescribe how the policies or controls are implemented and can be directed at the individual or\nrole that is the object of the procedure. Procedures can be documented in system security and\nprivacy plans or in one or more separate documents. Events that may precipitate an update to\ncontingency planning policy and procedures include assessment or audit findings, security\nincidents or breaches, or changes in laws, executive orders, directives, regulations, policies,\nstandards, and guidelines. Simply restating controls does not constitute an organizational policy\nor procedure.\nRelated Controls: PM-9, PS-8, SI-12.\nControl Enhancements: None.\nReferences: [SP 800-12], [SP 800-30], [SP 800-34], [SP 800-39], [SP 800-50], [SP 800-100].\nCHAPTER THREE PAGE 115"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\020-3_6_CONTINGENCY_PLANNING\\3_6_CONTINGENCY_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

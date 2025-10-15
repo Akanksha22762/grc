@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SI-14",
+        "control_title": "NON-PERSISTENCE",
+        "start_page": 23,
+        "end_page": 23,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SI-14"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-14",
+                "control_title": "NON-PERSISTENCE",
+                "font_size": "text_extraction",
+                "start_page": 23
+            }
+        ]
+    },
+    "pdf_file": "SI-14_NON_PERSISTENCE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(a) Ensure that the standby components are successfully and transparently installed\nwithin [Assignment: organization-defined time period]; and\n(b) [Selection (one or more): Activate [Assignment: organization-defined alarm];\nAutomatically shut down the system; [Assignment: organization-defined action]].\nDiscussion: Automatic or manual transfer of components from standby to active mode can\noccur upon the detection of component failures.\nRelated Controls: None.\n(5) PREDICTABLE FAILURE PREVENTION | FAILOVER CAPABILITY\nProvide [Selection: real-time; near real-time] [Assignment: organization-defined failover\ncapability] for the system.\nDiscussion: Failover refers to the automatic switchover to an alternate system upon the\nThis\nfailure of the primary system. Failover capability includes incorporating mirrored system\noperations at alternate processing sites or periodic data mirroring at regular intervals\npublication\ndefined by the recovery time periods of organizations.\nRelated Controls: CP-6, CP-7, CP-9.\nReferences: None.\nis\navailable\nSI-14 NON-PERSISTENCE\nControl: Implement non-persistent [Assignment: organization-defined system components and\nfree\nservices] that are initiated in a known state and terminated [Selection (one or more): upon end of\nsession of use; periodically at [Assignment: organization-defined frequency]]. of\ncharge\nDiscussion: Implementation of non-persistent components and services mitigates risk from\nadvanced persistent threats (APTs) by reducing the targeting capability of adversaries (i.e.,\nwindow of opportunity and available attack surface) to initiate and complete attacks. By from:\nimplementing the concept of non-persistence for selected system components, organizations can\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nprovide a trusted, known state computing resource for a specific time period that does not give\nadversaries sufficient time to exploit vulnerabilities in organizational systems or operating\nenvironments. Since the APT is a high-end, sophisticated threat with regard to capability, intent,\nand targeting, organizations assume that over an extended period, a percentage of attacks will\nbe successful. Non-persistent system components and services are activated as required using\nprotected information and terminated periodically or at the end of sessions. Non-persistence\nincreases the work factor of adversaries attempting to compromise or breach organizational\nsystems.\nNon-persistence can be achieved by refreshing system components, periodically reimaging\ncomponents, or using a variety of common virtualization techniques. Non-persistent services can\nbe implemented by using virtualization techniques as part of virtual machines or as new\ninstances of processes on physical machines (either persistent or non-persistent). The benefit of\nperiodic refreshes of system components and services is that it does not require organizations to\nfirst determine whether compromises of components or services have occurred (something that\nmay often be difficult to determine). The refresh of selected system components and services\noccurs with sufficient frequency to prevent the spread or intended impact of attacks, but not\nwith such frequency that it makes the system unstable. Refreshes of critical components and\nservices may be done periodically to hinder the ability of adversaries to exploit optimum\nwindows of vulnerabilities.\nRelated Controls: SC-30, SC-34, SI-21.\nControl Enhancements:\n(1) NON-PERSISTENCE | REFRESH FROM TRUSTED SOURCES\nCHAPTER THREE PAGE 354"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

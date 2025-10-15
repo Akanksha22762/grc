@@ -1,0 +1,39 @@
+{
+  "families": [
+    {
+      "family_code": "AC",
+      "family_title": "",
+      "controls": [
+        {
+          "id": "AC-7",
+          "title": "UNSUCCESSFUL LOGON ATTEMPTS",
+          "control_text": {
+            "original_text": "a. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and b. Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded.",
+            "sub_sections": {
+              "A": {
+                "text": "Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and",
+                "order": 1
+              },
+              "B": {
+                "text": "Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded.",
+                "order": 2
+              }
+            }
+          },
+          "enhancements": [
+            {
+              "id": "AC-7(1)",
+              "title": "UNSUCCESSFUL LOGON ATTEMPTS | AUTOMATIC ACCOUNT LOCK"
+            },
+            {
+              "id": "AC-7(2)",
+              "title": "UNSUCCESSFUL LOGON ATTEMPTS | PURGE OR WIPE MOBILE DEVICE"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        }
+      ]
+    }
+  ]
+}

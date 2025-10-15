@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "MA-6",
+        "control_title": "TIMELY MAINTENANCE",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "MA-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "MA-6",
+                "control_title": "TIMELY MAINTENANCE",
+                "font_size": "text_extraction",
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "MA-6_TIMELY_MAINTENANCE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nEnsure that non-escorted personnel performing maintenance activities not directly\nassociated with the system but in the physical proximity of the system, have required\naccess authorizations.\nDiscussion: Personnel who perform maintenance activities in other capacities not directly\nrelated to the system include physical plant personnel and custodial personnel.\nRelated Controls: None.\nReferences: None.\nMA-6 TIMELY MAINTENANCE\nControl: Obtain maintenance support and/or spare parts for [Assignment: organization-defined\nsystem components] within [Assignment: organization-defined time period] of failure.\nThis\nDiscussion: Organizations specify the system components that result in increased risk to\norganizational operations and assets, individuals, other organizations, or the Nation when the publication\nfunctionality provided by those components is not operational. Organizational actions to obtain\nmaintenance support include having appropriate contracts in place.\nRelated Controls: CM-8, CP-2, CP-7, RA-7, SA-15, SI-13, SR-2, SR-3, SR-4.\nis\navailable\nControl Enhancements:\n(1) TIMELY MAINTENANCE | PREVENTIVE MAINTENANCE\nPerform preventive maintenance on [Assignment: organization-defined system free\ncomponents] at [Assignment: organization-defined time intervals].\nof\nDiscussion: Preventive maintenance includes proactive care and the servicing of system charge\ncomponents to maintain organizational equipment and facilities in satisfactory operating\ncondition. Such maintenance provides for the systematic inspection, tests, measurements,\nfrom:\nadjustments, parts replacement, detection, and correction of incipient failures either before\nthey occur or before they develop into major defects. The primary goal of preventive\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nmaintenance is to avoid or mitigate the consequences of equipment failures. Preventive\nmaintenance is designed to preserve and restore equipment reliability by replacing worn\ncomponents before they fail. Methods of determining what preventive (or other) failure\nmanagement policies to apply include original equipment manufacturer recommendations;\nstatistical failure records; expert opinion; maintenance that has already been conducted on\nsimilar equipment; requirements of codes, laws, or regulations within a jurisdiction; or\nmeasured values and performance indications.\nRelated Controls: None.\n(2) TIMELY MAINTENANCE | PREDICTIVE MAINTENANCE\nPerform predictive maintenance on [Assignment: organization-defined system\ncomponents] at [Assignment: organization-defined time intervals].\nDiscussion: Predictive maintenance evaluates the condition of equipment by performing\nperiodic or continuous (online) equipment condition monitoring. The goal of predictive\nmaintenance is to perform maintenance at a scheduled time when the maintenance activity\nis most cost-effective and before the equipment loses performance within a threshold. The\npredictive component of predictive maintenance stems from the objective of predicting the\nfuture trend of the equipment's condition. The predictive maintenance approach employs\nprinciples of statistical process control to determine at what point in the future maintenance\nactivities will be appropriate. Most predictive maintenance inspections are performed while\nequipment is in service, thus minimizing disruption of normal system operations. Predictive\nmaintenance can result in substantial cost savings and higher system reliability.\nRelated Controls: None.\nCHAPTER THREE PAGE 169"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\023-3_9_MAINTENANCE\\3_9_MAINTENANCE.pdf",
+        "total_pages_extracted": 1
+    }
+}

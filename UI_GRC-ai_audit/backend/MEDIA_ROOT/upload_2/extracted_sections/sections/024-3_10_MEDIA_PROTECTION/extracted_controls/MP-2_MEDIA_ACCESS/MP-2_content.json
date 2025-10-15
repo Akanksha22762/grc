@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "MP-2",
+        "control_title": "MEDIA ACCESS",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "MP-2",
+            "MP-3",
+            "MP-4"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "MP-2",
+                "control_title": "MEDIA ACCESS",
+                "font_size": "text_extraction",
+                "start_page": 2
+            },
+            {
+                "control_code": "MP-3",
+                "control_title": "MEDIA MARKING",
+                "font_size": 11.0,
+                "start_page": 2
+            },
+            {
+                "control_code": "MP-4",
+                "control_title": "MEDIA STORAGE",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "MP-2_MEDIA_ACCESS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nMP-2 MEDIA ACCESS\nControl: Restrict access to [Assignment: organization-defined types of digital and/or non-digital\nmedia] to [Assignment: organization-defined personnel or roles].\nDiscussion: System media includes digital and non-digital media. Digital media includes flash\ndrives, diskettes, magnetic tapes, external or removable hard disk drives (e.g., solid state,\nmagnetic), compact discs, and digital versatile discs. Non-digital media includes paper and\nmicrofilm. Denying access to patient medical records in a community hospital unless the\nindividuals seeking access to such records are authorized healthcare providers is an example of\nrestricting access to non-digital media. Limiting access to the design specifications stored on\ncompact discs in the media library to individuals on the system development team is an example\nof restricting access to digital media.\nRelated Controls: AC-19, AU-9, CP-2, CP-9, CP-10, MA-5, MP-4, MP-6, PE-2, PE-3, SC-12, SC-13, This\nSC-34, SI-12.\npublication\nControl Enhancements:\n(1) MEDIA ACCESS | AUTOMATED RESTRICTED ACCESS\n[Withdrawn: Incorporated into MP-4(2).] is\navailable\n(2) MEDIA ACCESS | CRYPTOGRAPHIC PROTECTION\n[Withdrawn: Incorporated into SC-28(1).]\nfree\nReferences: [OMB A-130], [FIPS 199], [SP 800-111].\nof\ncharge\nMP-3 MEDIA MARKING\nControl:\nfrom:\na. Mark system media indicating the distribution limitations, handling caveats, and applicable\nsecurity markings (if any) of the information; and https://doi.org/10.6028/NIST.SP.800-53r5\nb. Exempt [Assignment: organization-defined types of system media] from marking if the media\nremain within [Assignment: organization-defined controlled areas].\nDiscussion: Security marking refers to the application or use of human-readable security\nattributes. Digital media includes diskettes, magnetic tapes, external or removable hard disk\ndrives (e.g., solid state, magnetic), flash drives, compact discs, and digital versatile discs. Non-\ndigital media includes paper and microfilm. Controlled unclassified information is defined by the\nNational Archives and Records Administration along with the appropriate safeguarding and\ndissemination requirements for such information and is codified in [32 CFR 2002]. Security\nmarkings are generally not required for media that contains information determined by\norganizations to be in the public domain or to be publicly releasable. Some organizations may\nrequire markings for public information indicating that the information is publicly releasable.\nSystem media marking reflects applicable laws, executive orders, directives, policies, regulations,\nstandards, and guidelines.\nRelated Controls: AC-16, CP-9, MP-5, PE-22, SI-12.\nControl Enhancements: None.\nReferences: [EO 13556], [32 CFR 2002], [FIPS 199].\nMP-4 MEDIA STORAGE\nControl:\nCHAPTER THREE PAGE 172"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\024-3_10_MEDIA_PROTECTION\\3_10_MEDIA_PROTECTION.pdf",
+        "total_pages_extracted": 1
+    }
+}

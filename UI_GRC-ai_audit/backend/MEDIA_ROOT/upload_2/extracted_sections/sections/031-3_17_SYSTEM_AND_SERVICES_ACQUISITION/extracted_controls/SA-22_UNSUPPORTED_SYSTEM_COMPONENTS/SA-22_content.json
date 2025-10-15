@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SA-22",
+        "control_title": "UNSUPPORTED SYSTEM COMPONENTS",
+        "start_page": 42,
+        "end_page": 42,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SA-22"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SA-22",
+                "control_title": "UNSUPPORTED SYSTEM COMPONENTS",
+                "font_size": "text_extraction",
+                "start_page": 42
+            }
+        ]
+    },
+    "pdf_file": "SA-22_UNSUPPORTED_SYSTEM_COMPONENTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ntrust required of developers may need to be consistent with that of the individuals who access\nthe systems, system components, or system services once deployed. Authorization and\npersonnel screening criteria include clearances, background checks, citizenship, and nationality.\nDeveloper trustworthiness may also include a review and analysis of company ownership and\nrelationships that the company has with entities that may potentially affect the quality and\nreliability of the systems, components, or services being developed. Satisfying the required\naccess authorizations and personnel screening criteria includes providing a list of all individuals\nwho are authorized to perform development activities on the selected system, system\ncomponent, or system service so that organizations can validate that the developer has satisfied\nthe authorization and screening requirements.\nRelated Controls: PS-2, PS-3, PS-6, PS-7, SA-4, SR-6.\nControl Enhancements:\nThis\n(1) DEVELOPER SCREENING | VALIDATION OF SCREENING\npublication\n[Withdrawn: Incorporated into SA-21.]\nReferences: None.\nis\nSA-22 UNSUPPORTED SYSTEM COMPONENTS\navailable\nControl:\na. Replace system components when support for the components is no longer available from\nfree\nthe developer, vendor, or manufacturer; or\nof\nb. Provide the following options for alternative sources for continued support for unsupported charge\ncomponents [Selection (one or more): in-house support; [Assignment: organization-defined\nsupport from external providers]].\nfrom:\nDiscussion: Support for system components includes software patches, firmware updates,\nreplacement parts, and maintenance contracts. An example of unsupported components https://doi.org/10.6028/NIST.SP.800-53r5\nincludes when vendors no longer provide critical software patches or product updates, which can\nresult in an opportunity for adversaries to exploit weaknesses in the installed components.\nExceptions to replacing unsupported system components include systems that provide critical\nmission or business capabilities where newer technologies are not available or where the\nsystems are so isolated that installing replacement components is not an option.\nAlternative sources for support address the need to provide continued support for system\ncomponents that are no longer supported by the original manufacturers, developers, or vendors\nwhen such components remain essential to organizational mission and business functions. If\nnecessary, organizations can establish in-house support by developing customized patches for\ncritical software components or, alternatively, obtain the services of external providers who\nprovide ongoing support for the designated unsupported components through contractual\nrelationships. Such contractual relationships can include open-source software value-added\nvendors. The increased risk of using unsupported system components can be mitigated, for\nexample, by prohibiting the connection of such components to public or uncontrolled networks,\nor implementing other forms of isolation.\nRelated Controls: PL-2, SA-3.\nControl Enhancements:\n(1) UNSUPPORTED SYSTEM COMPONENTS | ALTERNATIVE SOURCES FOR CONTINUED SUPPORT\n[Withdrawn: Incorporated into SA-22.]\nReferences: None.\nCHAPTER THREE PAGE 290"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\031-3_17_SYSTEM_AND_SERVICES_ACQUISITION\\3_17_SYSTEM_AND_SERVICES_ACQUISITION.pdf",
+        "total_pages_extracted": 1
+    }
+}

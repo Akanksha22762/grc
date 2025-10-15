@@ -1,0 +1,33 @@
+PDF Sections Extracted:
+==================================================
+
+Control: MP-1 - POLICY AND PROCEDURES
+Folder: MP-1_POLICY_AND_PROCEDURES/
+PDF File: MP-1_POLICY_AND_PROCEDURES.pdf
+JSON File: MP-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: MP-2 - MEDIA ACCESS
+Folder: MP-2_MEDIA_ACCESS/
+PDF File: MP-2_MEDIA_ACCESS.pdf
+JSON File: MP-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: MP-5 - MEDIA TRANSPORT
+Folder: MP-5_MEDIA_TRANSPORT/
+PDF File: MP-5_MEDIA_TRANSPORT.pdf
+JSON File: MP-5_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: MP-6 - MEDIA SANITIZATION
+Folder: MP-6_MEDIA_SANITIZATION/
+PDF File: MP-6_MEDIA_SANITIZATION.pdf
+JSON File: MP-6_content.json
+Pages: 4-5 (2 pages)
+------------------------------
+Control: MP-7 - MEDIA USE
+Folder: MP-7_MEDIA_USE/
+PDF File: MP-7_MEDIA_USE.pdf
+JSON File: MP-7_content.json
+Pages: 6-8 (3 pages)
+------------------------------

@@ -1,0 +1,51 @@
+PDF Sections Extracted:
+==================================================
+
+Control: IR-1 - POLICY AND PROCEDURES
+Folder: IR-1_POLICY_AND_PROCEDURES/
+PDF File: IR-1_POLICY_AND_PROCEDURES.pdf
+JSON File: IR-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: IR-2 - INCIDENT RESPONSE TRAINING
+Folder: IR-2_INCIDENT_RESPONSE_TRAINING/
+PDF File: IR-2_INCIDENT_RESPONSE_TRAINING.pdf
+JSON File: IR-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: IR-4 - INCIDENT HANDLING
+Folder: IR-4_INCIDENT_HANDLING/
+PDF File: IR-4_INCIDENT_HANDLING.pdf
+JSON File: IR-4_content.json
+Pages: 4-7 (4 pages)
+------------------------------
+Control: IR-5 - INCIDENT MONITORING
+Folder: IR-5_INCIDENT_MONITORING/
+PDF File: IR-5_INCIDENT_MONITORING.pdf
+JSON File: IR-5_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: IR-6 - INCIDENT REPORTING
+Folder: IR-6_INCIDENT_REPORTING/
+PDF File: IR-6_INCIDENT_REPORTING.pdf
+JSON File: IR-6_content.json
+Pages: 9-9 (1 pages)
+------------------------------
+Control: IR-7 - INCIDENT RESPONSE ASSISTANCE
+Folder: IR-7_INCIDENT_RESPONSE_ASSISTANCE/
+PDF File: IR-7_INCIDENT_RESPONSE_ASSISTANCE.pdf
+JSON File: IR-7_content.json
+Pages: 10-10 (1 pages)
+------------------------------
+Control: IR-9 - INFORMATION SPILLAGE RESPONSE
+Folder: IR-9_INFORMATION_SPILLAGE_RESPONSE/
+PDF File: IR-9_INFORMATION_SPILLAGE_RESPONSE.pdf
+JSON File: IR-9_content.json
+Pages: 11-12 (2 pages)
+------------------------------
+Control: IR-10 - INTEGRATEDINFORMATIONSECURITYANALYSISTEAM
+Folder: IR-10_INTEGRATEDINFORMATIONSECURITYANALYSISTEAM/
+PDF File: IR-10_INTEGRATEDINFORMATIONSECURITYANALYSISTEAM.pdf
+JSON File: IR-10_content.json
+Pages: 13-13 (1 pages)
+------------------------------

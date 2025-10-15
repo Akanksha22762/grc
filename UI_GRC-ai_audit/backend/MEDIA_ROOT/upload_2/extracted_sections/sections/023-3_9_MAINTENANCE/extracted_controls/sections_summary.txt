@@ -1,0 +1,39 @@
+PDF Sections Extracted:
+==================================================
+
+Control: MA-1 - POLICY AND PROCEDURES
+Folder: MA-1_POLICY_AND_PROCEDURES/
+PDF File: MA-1_POLICY_AND_PROCEDURES.pdf
+JSON File: MA-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: MA-2 - CONTROLLED MAINTENANCE
+Folder: MA-2_CONTROLLED_MAINTENANCE/
+PDF File: MA-2_CONTROLLED_MAINTENANCE.pdf
+JSON File: MA-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: MA-4 - NONLOCAL MAINTENANCE
+Folder: MA-4_NONLOCAL_MAINTENANCE/
+PDF File: MA-4_NONLOCAL_MAINTENANCE.pdf
+JSON File: MA-4_content.json
+Pages: 4-5 (2 pages)
+------------------------------
+Control: MA-5 - MAINTENANCE PERSONNEL
+Folder: MA-5_MAINTENANCE_PERSONNEL/
+PDF File: MA-5_MAINTENANCE_PERSONNEL.pdf
+JSON File: MA-5_content.json
+Pages: 6-7 (2 pages)
+------------------------------
+Control: MA-6 - TIMELY MAINTENANCE
+Folder: MA-6_TIMELY_MAINTENANCE/
+PDF File: MA-6_TIMELY_MAINTENANCE.pdf
+JSON File: MA-6_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: MA-7 - FIELD MAINTENANCE
+Folder: MA-7_FIELD_MAINTENANCE/
+PDF File: MA-7_FIELD_MAINTENANCE.pdf
+JSON File: MA-7_content.json
+Pages: 9-9 (1 pages)
+------------------------------

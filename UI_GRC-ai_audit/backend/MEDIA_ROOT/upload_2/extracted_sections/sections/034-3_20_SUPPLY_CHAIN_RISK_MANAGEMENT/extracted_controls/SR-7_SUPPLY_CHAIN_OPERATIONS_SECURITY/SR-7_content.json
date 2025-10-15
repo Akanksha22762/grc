@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SR-7",
+        "control_title": "SUPPLY CHAIN OPERATIONS SECURITY",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SR-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SR-7",
+                "control_title": "SUPPLY CHAIN OPERATIONS SECURITY",
+                "font_size": 11.0,
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "SR-7_SUPPLY_CHAIN_OPERATIONS_SECURITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: An assessment and review of supplier risk includes security and supply chain risk\nmanagement processes, foreign ownership, control or influence (FOCI), and the ability of the\nsupplier to effectively assess subordinate second-tier and third-tier suppliers and contractors.\nThe reviews may be conducted by the organization or by an independent third party. The reviews\nconsider documented processes, documented controls, all-source intelligence, and publicly\navailable information related to the supplier or contractor. Organizations can use open-source\ninformation to monitor for indications of stolen information, poor development and quality\ncontrol practices, information spillage, or counterfeits. In some cases, it may be appropriate or\nrequired to share assessment and review results with other organizations in accordance with any\napplicable rules, policies, or inter-organizational agreements or contracts.\nRelated Controls: SR-3, SR-5.\nControl Enhancements:\nThis\n(1) SUPPLIER ASSESSMENTS AND REVIEWS | TESTING AND ANALYSIS\npublication\nEmploy [Selection (one or more): organizational analysis; independent third-party analysis;\norganizational testing; independent third-party testing] of the following supply chain\nelements, processes, and actors associated with the system, system component, or system\nservice: [Assignment: organization-defined supply chain elements, processes, and actors]. is\navailable\nDiscussion: Relationships between entities and procedures within the supply chain,\nincluding development and delivery, are considered. Supply chain elements include\norganizations, entities, or tools that are used for the research and development, design,\nfree\nmanufacturing, acquisition, delivery, integration, operations, maintenance, and disposal of\nsystems, system components, or system services. Supply chain processes include supply of\nchain risk management programs; SCRM strategies and implementation plans; personnel charge\nand physical security programs; hardware, software, and firmware development processes;\nconfiguration management tools, techniques, and measures to maintain provenance;\nfrom:\nshipping and handling procedures; and programs, processes, or procedures associated with\nthe production and distribution of supply chain elements. Supply chain actors are individuals\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nwith specific roles and responsibilities in the supply chain. The evidence generated and\ncollected during analyses and testing of supply chain elements, processes, and actors is\ndocumented and used to inform organizational risk management activities and decisions.\nRelated Controls: CA-8, SI-4.\nReferences: [FASC18], [41 CFR 201], [EO 13873], [ISO 27036], [ISO 20243], [FIPS 140-3], [FIPS\n180-4], [FIPS 186-4], [FIPS 202], [SP 800-30], [SP 800-161], [IR 7622], [IR 8272].\nSR-7 SUPPLY CHAIN OPERATIONS SECURITY\nControl: Employ the following Operations Security (OPSEC) controls to protect supply chain-\nrelated information for the system, system component, or system service: [Assignment:\norganization-defined Operations Security (OPSEC) controls].\nDiscussion: Supply chain OPSEC expands the scope of OPSEC to include suppliers and potential\nsuppliers. OPSEC is a process that includes identifying critical information, analyzing friendly\nactions related to operations and other activities to identify actions that can be observed by\npotential adversaries, determining indicators that potential adversaries might obtain that could\nbe interpreted or pieced together to derive information in sufficient time to cause harm to\norganizations, implementing safeguards or countermeasures to eliminate or reduce exploitable\nvulnerabilities and risk to an acceptable level, and considering how aggregated information may\nexpose users or specific uses of the supply chain. Supply chain information includes user\nidentities; uses for systems, system components, and system services; supplier identities;\nsecurity and privacy requirements; system and component configurations; supplier processes;\ndesign specifications; and testing and evaluation results. Supply chain OPSEC may require\nCHAPTER THREE PAGE 370"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\034-3_20_SUPPLY_CHAIN_RISK_MANAGEMENT\\3_20_SUPPLY_CHAIN_RISK_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

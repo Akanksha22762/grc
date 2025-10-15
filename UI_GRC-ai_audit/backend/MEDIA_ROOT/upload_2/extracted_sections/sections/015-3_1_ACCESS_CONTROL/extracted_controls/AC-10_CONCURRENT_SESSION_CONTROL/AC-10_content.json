@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-10",
+        "control_title": "CONCURRENT SESSION CONTROL",
+        "start_page": 25,
+        "end_page": 25,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-10",
+                "control_title": "CONCURRENT SESSION CONTROL",
+                "font_size": 11.0,
+                "start_page": 25
+            }
+        ]
+    },
+    "pdf_file": "AC-10_CONCURRENT_SESSION_CONTROL.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: None.\n(4) PREVIOUS LOGON NOTIFICATION | ADDITIONAL LOGON INFORMATION\nNotify the user, upon successful logon, of the following additional information:\n[Assignment: organization-defined additional information].\nDiscussion: Organizations can specify additional information to be provided to users upon\nlogon, including the location of the last logon. User location is defined as information that\ncan be determined by systems, such as Internet Protocol (IP) addresses from which network\nlogons occurred, notifications of local logons, or device identifiers.\nRelated Controls: None.\nReferences: None.\nThis\nAC-10 CONCURRENT SESSION CONTROL\nControl: Limit the number of concurrent sessions for each [Assignment: organization-defined publication\naccount and/or account type] to [Assignment: organization-defined number].\nDiscussion: Organizations may define the maximum number of concurrent sessions for system\naccounts globally, by account type, by account, or any combination thereof. For example, is\navailable\norganizations may limit the number of concurrent sessions for system administrators or other\nindividuals working in particularly sensitive domains or mission-critical applications. Concurrent\nsession control addresses concurrent sessions for system accounts. It does not, however, address\nconcurrent sessions by single users via multiple system accounts. free\nRelated Controls: SC-23. of\ncharge\nControl Enhancements: None.\nReferences: None. from:\nAC-11 DEVICE LOCK https://doi.org/10.6028/NIST.SP.800-53r5\nControl:\na. Prevent further access to the system by [Selection (one or more): initiating a device lock after\n[Assignment: organization-defined time period] of inactivity; requiring the user to initiate a\ndevice lock before leaving the system unattended]; and\nb. Retain the device lock until the user reestablishes access using established identification and\nauthentication procedures.\nDiscussion: Device locks are temporary actions taken to prevent logical access to organizational\nsystems when users stop work and move away from the immediate vicinity of those systems but\ndo not want to log out because of the temporary nature of their absences. Device locks can be\nimplemented at the operating system level or at the application level. A proximity lock may be\nused to initiate the device lock (e.g., via a Bluetooth-enabled device or dongle). User-initiated\ndevice locking is behavior or policy-based and, as such, requires users to take physical action to\ninitiate the device lock. Device locks are not an acceptable substitute for logging out of systems,\nsuch as when organizations require users to log out at the end of workdays.\nRelated Controls: AC-2, AC-7, IA-11, PL-4.\nControl Enhancements:\n(1) DEVICE LOCK | PATTERN-HIDING DISPLAYS\nConceal, via the device lock, information previously visible on the display with a publicly\nviewable image.\nCHAPTER THREE PAGE 42"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

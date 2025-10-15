@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PE-15",
+        "control_title": "WATER DAMAGE PROTECTION",
+        "start_page": 12,
+        "end_page": 12,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-15",
+            "PE-16"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-15",
+                "control_title": "WATER DAMAGE PROTECTION",
+                "font_size": "text_extraction",
+                "start_page": 12
+            },
+            {
+                "control_code": "PE-16",
+                "control_title": "DELIVERY AND REMOVAL",
+                "font_size": 11.0,
+                "start_page": 12
+            }
+        ]
+    },
+    "pdf_file": "PE-15_WATER_DAMAGE_PROTECTION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nEmploy the following automatic environmental controls in the facility to prevent\nfluctuations potentially harmful to the system: [Assignment: organization-defined\nautomatic environmental controls].\nDiscussion: The implementation of automatic environmental controls provides an\nimmediate response to environmental conditions that can damage, degrade, or destroy\norganizational systems or systems components.\nRelated Controls: None.\n(2) ENVIRONMENTAL CONTROLS | MONITORING WITH ALARMS AND NOTIFICATIONS\nEmploy environmental control monitoring that provides an alarm or notification of\nchanges potentially harmful to personnel or equipment to [Assignment: organization-\ndefined personnel or roles].\nDiscussion: The alarm or notification may be an audible alarm or a visual message in real This\ntime to personnel or roles defined by the organization. Such alarms and notifications can\npublication\nhelp minimize harm to individuals and damage to organizational assets by facilitating a\ntimely incident response.\nRelated Controls: None.\nis\nReferences: None.\navailable\nPE-15 WATER DAMAGE PROTECTION\nControl: Protect the system from damage resulting from water leakage by providing master free\nshutoff or isolation valves that are accessible, working properly, and known to key personnel.\nof\ncharge\nDiscussion: The provision of water damage protection primarily applies to organizational\nfacilities that contain concentrations of system resources, including data centers, server rooms,\nand mainframe computer rooms. Isolation valves can be employed in addition to or in lieu of from:\nmaster shutoff valves to shut off water supplies in specific areas of concern without affecting\nentire organizations. https://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: AT-3, PE-10.\nControl Enhancements:\n(1) WATER DAMAGE PROTECTION | AUTOMATION SUPPORT\nDetect the presence of water near the system and alert [Assignment: organization-defined\npersonnel or roles] using [Assignment: organization-defined automated mechanisms].\nDiscussion: Automated mechanisms include notification systems, water detection sensors,\nand alarms.\nRelated Controls: None.\nReferences: None.\nPE-16 DELIVERY AND REMOVAL\nControl:\na. Authorize and control [Assignment: organization-defined types of system components]\nentering and exiting the facility; and\nb. Maintain records of the system components.\nDiscussion: Enforcing authorizations for entry and exit of system components may require\nrestricting access to delivery areas and isolating the areas from the system and media libraries.\nRelated Controls: CM-3, CM-8, MA-2, MA-3, MP-5, PE-20, SR-2, SR-3, SR-4, SR-6.\nCHAPTER THREE PAGE 190"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

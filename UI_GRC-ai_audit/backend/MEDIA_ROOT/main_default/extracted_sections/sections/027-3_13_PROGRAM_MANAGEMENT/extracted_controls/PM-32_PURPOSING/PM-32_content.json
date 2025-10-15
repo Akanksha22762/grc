@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-32",
+        "control_title": "PURPOSING",
+        "start_page": 19,
+        "end_page": 19,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-32"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-32",
+                "control_title": "PURPOSING",
+                "font_size": 11.0,
+                "start_page": 19
+            }
+        ]
+    },
+    "pdf_file": "PM-32_PURPOSING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPM-9, PM-10, PM-12, PM-14, PM-23, PM-28, PS-7, PT-7, RA-3, RA-5, RA-7, SA-9, SA-11, SC-5, SC-\n7, SC-18, SC-38, SC-43, SI-3, SI-4, SI-12, SR-2, SR-4.\nReferences: [SP 800-37], [SP 800-39], [SP 800-137], [SP 800-137A].\nPM-32 PURPOSING\nControl: Analyze [Assignment: organization-defined systems or systems components] supporting\nmission essential services or functions to ensure that the information resources are being used\nconsistent with their intended purpose.\nDiscussion: Systems are designed to support a specific mission or business function. However,\nover time, systems and system components may be used to support services and functions that\nare outside of the scope of the intended mission or business functions. This can result in\nexposing information resources to unintended environments and uses that can significantly This\nincrease threat exposure. In doing so, the systems are more vulnerable to compromise, which\npublication\ncan ultimately impact the services and functions for which they were intended. This is especially\nimpactful for mission-essential services and functions. By analyzing resource use, organizations\ncan identify such potential exposures.\nRelated Controls: CA-7, PL-2, RA-3, RA-9. is\navailable\nControl Enhancements: None.\nReferences: [SP 800-160-1], [SP 800-160-2].\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 221"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

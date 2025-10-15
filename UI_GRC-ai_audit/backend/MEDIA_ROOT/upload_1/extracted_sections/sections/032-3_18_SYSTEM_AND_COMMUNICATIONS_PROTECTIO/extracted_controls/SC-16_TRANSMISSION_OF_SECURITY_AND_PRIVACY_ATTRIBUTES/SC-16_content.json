@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-16",
+        "control_title": "TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES",
+        "start_page": 19,
+        "end_page": 19,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-16"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-16",
+                "control_title": "TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES",
+                "font_size": 11.0,
+                "start_page": 19
+            }
+        ]
+    },
+    "pdf_file": "SC-16_TRANSMISSION_OF_SECURITY_AND_PRIVACY_ATTRIBUTES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(1) COLLABORATIVE COMPUTING DEVICES | PHYSICAL OR LOGICAL DISCONNECT\nProvide [Selection (one or more): physical; logical] disconnect of collaborative computing\ndevices in a manner that supports ease of use.\nDiscussion: Failing to disconnect from collaborative computing devices can result in\nsubsequent compromises of organizational information. Providing easy methods to\ndisconnect from such devices after a collaborative computing session ensures that\nparticipants carry out the disconnect activity without having to go through complex and\ntedious procedures. Disconnect from collaborative computing devices can be manual or\nautomatic.\nRelated Controls: None.\n(2) COLLABORATIVE COMPUTING DEVICES | BLOCKING INBOUND AND OUTBOUND COMMUNICATIONS\nTRAFFIC This\n[Withdrawn: Incorporated into SC-7.]\npublication\n(3) COLLABORATIVE COMPUTING DEVICES | DISABLING AND REMOVAL IN SECURE WORK AREAS\nDisable or remove collaborative computing devices and applications from [Assignment:\norganization-defined systems or system components] in [Assignment: organization-defined\nis\nsecure work areas]. available\nDiscussion: Failing to disable or remove collaborative computing devices and applications\nfrom systems or system components can result in compromises of information, including\neavesdropping on conversations. A Sensitive Compartmented Information Facility (SCIF) is free\nan example of a secure work area.\nof\nRelated Controls: None. charge\n(4) COLLABORATIVE COMPUTING DEVICES | EXPLICITLY INDICATE CURRENT PARTICIPANTS\nfrom:\nProvide an explicit indication of current participants in [Assignment: organization-defined\nonline meetings and teleconferences].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Explicitly indicating current participants prevents unauthorized individuals from\nparticipating in collaborative computing sessions without the explicit knowledge of other\nparticipants.\nRelated Controls: None.\nReferences: None.\nSC-16 TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES\nControl: Associate [Assignment: organization-defined security and privacy attributes] with\ninformation exchanged between systems and between system components.\nDiscussion: Security and privacy attributes can be explicitly or implicitly associated with the\ninformation contained in organizational systems or system components. Attributes are\nabstractions that represent the basic properties or characteristics of an entity with respect to\nprotecting information or the management of personally identifiable information. Attributes are\ntypically associated with internal data structures, including records, buffers, and files within the\nsystem. Security and privacy attributes are used to implement access control and information\nflow control policies; reflect special dissemination, management, or distribution instructions,\nincluding permitted uses of personally identifiable information; or support other aspects of the\ninformation security and privacy policies. Privacy attributes may be used independently or in\nconjunction with security attributes.\nRelated Controls: AC-3, AC-4, AC-16.\nControl Enhancements:\nCHAPTER THREE PAGE 310"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

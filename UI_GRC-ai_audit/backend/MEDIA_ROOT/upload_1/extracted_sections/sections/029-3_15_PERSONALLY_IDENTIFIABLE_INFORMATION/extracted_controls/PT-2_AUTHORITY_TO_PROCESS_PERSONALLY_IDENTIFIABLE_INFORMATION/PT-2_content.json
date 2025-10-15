@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PT-2",
+        "control_title": "AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PT-2"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PT-2",
+                "control_title": "AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "PT-2_AUTHORITY_TO_PROCESS_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: None.\nControl Enhancements: None.\nReferences: [OMB A-130].\nPT-2 AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION\nControl:\na. Determine and document the [Assignment: organization-defined authority] that permits the\n[Assignment: organization-defined processing] of personally identifiable information; and\nb. Restrict the [Assignment: organization-defined processing] of personally identifiable\ninformation to only that which is authorized.\nThis\nDiscussion: The processing of personally identifiable information is an operation or set of\noperations that the information system or organization performs with respect to personally publication\nidentifiable information across the information life cycle. Processing includes but is not limited to\ncreation, collection, use, processing, storage, maintenance, dissemination, disclosure, and\ndisposal. Processing operations also include logging, generation, and transformation, as well as\nanalysis techniques, such as data mining. is\navailable\nOrganizations may be subject to laws, executive orders, directives, regulations, or policies that\nestablish the organization’s authority and thereby limit certain types of processing of personally\nidentifiable information or establish other requirements related to the processing. Organizational free\npersonnel consult with the senior agency official for privacy and legal counsel regarding such\nof\nauthority, particularly if the organization is subject to multiple jurisdictions or sources of\ncharge\nauthority. For organizations whose processing is not determined according to legal authorities,\nthe organization’s policies and determinations govern how they process personally identifiable\ninformation. While processing of personally identifiable information may be legally permissible, from:\nprivacy risks may still arise. Privacy risk assessments can identify the privacy risks associated with\nthe authorized processing of personally identifiable information and support solutions to manage https://doi.org/10.6028/NIST.SP.800-53r5\nsuch risks.\nOrganizations consider applicable requirements and organizational policies to determine how to\ndocument this authority. For federal agencies, the authority to process personally identifiable\ninformation is documented in privacy policies and notices, system of records notices, privacy\nimpact assessments, [PRIVACT] statements, computer matching agreements and notices,\ncontracts, information sharing agreements, memoranda of understanding, and other\ndocumentation.\nOrganizations take steps to ensure that personally identifiable information is only processed for\nauthorized purposes, including training organizational personnel on the authorized processing of\npersonally identifiable information and monitoring and auditing organizational use of personally\nidentifiable information.\nRelated Controls: AC-2, AC-3, CM-13, IR-9, PM-9, PM-24, PT-1, PT-3, PT-5, PT-6, RA-3, RA-8, SI-\n12, SI-18.\nControl Enhancements:\n(1) AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION | DATA TAGGING\nAttach data tags containing [Assignment: organization-defined authorized processing] to\n[Assignment: organization-defined elements of personally identifiable information].\nDiscussion: Data tags support the tracking and enforcement of authorized processing by\nconveying the types of processing that are authorized along with the relevant elements of\nCHAPTER THREE PAGE 230"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\029-3_15_PERSONALLY_IDENTIFIABLE_INFORMATION\\3_15_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+        "total_pages_extracted": 1
+    }
+}

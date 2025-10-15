@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-25",
+        "control_title": "REFERENCE MONITOR",
+        "start_page": 41,
+        "end_page": 41,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-25"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-25",
+                "control_title": "REFERENCE MONITOR",
+                "font_size": 11.0,
+                "start_page": 41
+            }
+        ]
+    },
+    "pdf_file": "AC-25_REFERENCE_MONITOR.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nsituations, user identification information is simply not needed for access control decisions,\nand especially in the case of distributed systems, transmitting such information with the\nneeded degree of assurance may be very expensive or difficult to accomplish. MAC, RBAC,\nABAC, and label-based control policies, for example, might not include user identity as an\nattribute.\nRelated Controls: None.\nReferences: [SP 800-162], [SP 800-178].\nAC-25 REFERENCE MONITOR\nControl: Implement a reference monitor for [Assignment: organization-defined access control\npolicies] that is tamperproof, always invoked, and small enough to be subject to analysis and\ntesting, the completeness of which can be assured. This\nDiscussion: A reference monitor is a set of design requirements on a reference validation\npublication\nmechanism that, as a key component of an operating system, enforces an access control policy\nover all subjects and objects. A reference validation mechanism is always invoked, tamper-proof,\nand small enough to be subject to analysis and tests, the completeness of which can be assured\n(i.e., verifiable). Information is represented internally within systems using abstractions known as is\ndata structures. Internal data structures can represent different types of entities, both active and available\npassive. Active entities, also known as subjects, are associated with individuals, devices, or\nprocesses acting on behalf of individuals. Passive entities, also known as objects, are associated\nwith data structures, such as records, buffers, communications ports, tables, files, and inter- free\nprocess pipes. Reference monitors enforce access control policies that restrict access to objects\nof\nbased on the identity of subjects or groups to which the subjects belong. The system enforces charge\nthe access control policy based on the rule set established by the policy. The tamper-proof\nproperty of the reference monitor prevents determined adversaries from compromising the\nfrom:\nfunctioning of the reference validation mechanism. The always invoked property prevents\nadversaries from bypassing the mechanism and violating the security policy. The smallness\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nproperty helps to ensure completeness in the analysis and testing of the mechanism to detect\nany weaknesses or deficiencies (i.e., latent flaws) that would prevent the enforcement of the\nsecurity policy.\nRelated Controls: AC-3, AC-16, SA-8, SA-17, SC-3, SC-11, SC-39, SI-13.\nControl Enhancements: None.\nReferences: None.\nCHAPTER THREE PAGE 58"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

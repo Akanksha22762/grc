@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "CM-12",
+        "control_title": "INFORMATION LOCATION",
+        "start_page": 18,
+        "end_page": 18,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-12",
+            "CM-13"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-12",
+                "control_title": "INFORMATION LOCATION",
+                "font_size": "text_extraction",
+                "start_page": 18
+            },
+            {
+                "control_code": "CM-13",
+                "control_title": "DATA ACTION MAPPING",
+                "font_size": 11.0,
+                "start_page": 18
+            }
+        ]
+    },
+    "pdf_file": "CM-12_INFORMATION_LOCATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nEnforce and monitor compliance with software installation policies using [Assignment:\norganization-defined automated mechanisms].\nDiscussion: Organizations enforce and monitor compliance with software installation\npolicies using automated mechanisms to more quickly detect and respond to unauthorized\nsoftware installation which can be an indicator of an internal or external hostile attack.\nRelated Controls: None.\nReferences: None.\nCM-12 INFORMATION LOCATION\nControl:\na. Identify and document the location of [Assignment: organization-defined information] and\nThis\nthe specific system components on which the information is processed and stored;\npublication\nb. Identify and document the users who have access to the system and system components\nwhere the information is processed and stored; and\nc. Document changes to the location (i.e., system or system components) where the\ninformation is processed and stored. is\navailable\nDiscussion: Information location addresses the need to understand where information is being\nprocessed and stored. Information location includes identifying where specific information types\nand information reside in system components and how information is being processed so that free\ninformation flow can be understood and adequate protection and policy management provided\nof\nfor such information and system components. The security category of the information is also a\ncharge\nfactor in determining the controls necessary to protect the information and the system\ncomponent where the information resides (see FIPS 199). The location of the information and\nsystem components is also a factor in the architecture and design of the system (see SA-4, SA-8, from:\nSA-17).\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: AC-2, AC-3, AC-4, AC-6, AC-23, CM-8, PM-5, RA-2, SA-4, SA-8, SA-17, SC-4, SC-\n16, SC-28, SI-4, SI-7.\nControl Enhancements:\n(1) INFORMATION LOCATION | AUTOMATED TOOLS TO SUPPORT INFORMATION LOCATION\nUse automated tools to identify [Assignment: organization-defined information by\ninformation type] on [Assignment: organization-defined system components] to ensure\ncontrols are in place to protect organizational information and individual privacy.\nDiscussion: The use of automated tools helps to increase the effectiveness and efficiency of\nthe information location capability implemented within the system. Automation also helps\norganizations manage the data produced during information location activities and share\nsuch information across the organization. The output of automated information location\ntools can be used to guide and inform system architecture and design decisions.\nRelated Controls: None.\nReferences: [FIPS 199], [SP 800-60-1], [SP 800-60-2].\nCM-13 DATA ACTION MAPPING\nControl: Develop and document a map of system data actions.\nDiscussion: Data actions are system operations that process personally identifiable information.\nThe processing of such information encompasses the full information life cycle, which includes\ncollection, generation, transformation, use, disclosure, retention, and disposal. A map of system\nCHAPTER THREE PAGE 113"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

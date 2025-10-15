@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CP-8",
+        "control_title": "TELECOMMUNICATIONS SERVICES",
+        "start_page": 10,
+        "end_page": 10,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CP-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CP-8",
+                "control_title": "TELECOMMUNICATIONS SERVICES",
+                "font_size": "text_extraction",
+                "start_page": 10
+            }
+        ]
+    },
+    "pdf_file": "CP-8_TELECOMMUNICATIONS_SERVICES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ndestroyed a facility and it was determined that rebuilding in the same location was not\nprudent.\nRelated Controls: None.\nReferences: [SP 800-34].\nCP-8 TELECOMMUNICATIONS SERVICES\nControl: Establish alternate telecommunications services, including necessary agreements to\npermit the resumption of [Assignment: organization-defined system operations] for essential\nmission and business functions within [Assignment: organization-defined time period] when the\nprimary telecommunications capabilities are unavailable at either the primary or alternate\nprocessing or storage sites.\nDiscussion: Telecommunications services (for data and voice) for primary and alternate This\nprocessing and storage sites are in scope for CP-8. Alternate telecommunications services reflect\npublication\nthe continuity requirements in contingency plans to maintain essential mission and business\nfunctions despite the loss of primary telecommunications services. Organizations may specify\ndifferent time periods for primary or alternate sites. Alternate telecommunications services\ninclude additional organizational or commercial ground-based circuits or lines, network-based is\napproaches to telecommunications, or the use of satellites. Organizations consider factors such available\nas availability, quality of service, and access when entering into alternate telecommunications\nagreements.\nfree\nRelated Controls: CP-2, CP-6, CP-7, CP-11, SC-7.\nof\nControl Enhancements: charge\n(1) TELECOMMUNICATIONS SERVICES | PRIORITY OF SERVICE PROVISIONS\n(a) Develop primary and alternate telecommunications service agreements that contain from:\npriority-of-service provisions in accordance with availability requirements (including\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nrecovery time objectives); and\n(b) Request Telecommunications Service Priority for all telecommunications services used\nfor national security emergency preparedness if the primary and/or alternate\ntelecommunications services are provided by a common carrier.\nDiscussion: Organizations consider the potential mission or business impact in situations\nwhere telecommunications service providers are servicing other organizations with similar\npriority of service provisions. Telecommunications Service Priority (TSP) is a Federal\nCommunications Commission (FCC) program that directs telecommunications service\nproviders (e.g., wireline and wireless phone companies) to give preferential treatment to\nusers enrolled in the program when they need to add new lines or have their lines restored\nfollowing a disruption of service, regardless of the cause. The FCC sets the rules and policies\nfor the TSP program, and the Department of Homeland Security manages the TSP program.\nThe TSP program is always in effect and not contingent on a major disaster or attack taking\nplace. Federal sponsorship is required to enroll in the TSP program.\nRelated Controls: None.\n(2) TELECOMMUNICATIONS SERVICES | SINGLE POINTS OF FAILURE\nObtain alternate telecommunications services to reduce the likelihood of sharing a single\npoint of failure with primary telecommunications services.\nDiscussion: In certain circumstances, telecommunications service providers or services may\nshare the same physical lines, which increases the vulnerability of a single failure point. It is\nimportant to have provider transparency for the actual physical transmission capability for\ntelecommunication services.\nCHAPTER THREE PAGE 124"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\020-3_6_CONTINGENCY_PLANNING\\3_6_CONTINGENCY_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

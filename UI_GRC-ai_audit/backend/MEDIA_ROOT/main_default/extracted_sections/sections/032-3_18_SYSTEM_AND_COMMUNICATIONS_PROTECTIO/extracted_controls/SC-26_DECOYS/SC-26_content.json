@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "SC-26",
+        "control_title": "DECOYS",
+        "start_page": 25,
+        "end_page": 25,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-26",
+            "SC-27",
+            "SC-28"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-26",
+                "control_title": "DECOYS",
+                "font_size": "text_extraction",
+                "start_page": 25
+            },
+            {
+                "control_code": "SC-27",
+                "control_title": "PLATFORM-INDEPENDENT APPLICATIONS",
+                "font_size": 11.0,
+                "start_page": 25
+            },
+            {
+                "control_code": "SC-28",
+                "control_title": "PROTECTION OF INFORMATION AT REST",
+                "font_size": "text_extraction",
+                "start_page": 25
+            }
+        ]
+    },
+    "pdf_file": "SC-26_DECOYS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: The deployment of system components with minimal functionality reduces the need\nto secure every endpoint and may reduce the exposure of information, systems, and services to\nattacks. Reduced or minimal functionality includes diskless nodes and thin client technologies.\nRelated Controls: SC-30, SC-44.\nControl Enhancements: None.\nReferences: None.\nSC-26 DECOYS\nControl: Include components within organizational systems specifically designed to be the target\nof malicious attacks for detecting, deflecting, and analyzing such attacks.\nDiscussion: Decoys (i.e., honeypots, honeynets, or deception nets) are established to attract This\nadversaries and deflect attacks away from the operational systems that support organizational\npublication\nmission and business functions. Use of decoys requires some supporting isolation measures to\nensure that any deflected malicious code does not infect organizational systems. Depending on\nthe specific usage of the decoy, consultation with the Office of the General Counsel before\ndeployment may be needed.\nis\navailable\nRelated Controls: RA-5, SC-7, SC-30, SC-35, SC-44, SI-3, SI-4.\nControl Enhancements: None.\nfree\n(1) DECOYS | DETECTION OF MALICIOUS CODE\n[Withdrawn: Incorporated into SC-35.] of\ncharge\nReferences: None.\nfrom:\nSC-27 PLATFORM-INDEPENDENT APPLICATIONS\nControl: Include within organizational systems the following platform independent applications: https://doi.org/10.6028/NIST.SP.800-53r5\n[Assignment: organization-defined platform-independent applications].\nDiscussion: Platforms are combinations of hardware, firmware, and software components used\nto execute software applications. Platforms include operating systems, the underlying computer\narchitectures, or both. Platform-independent applications are applications with the capability to\nexecute on multiple platforms. Such applications promote portability and reconstitution on\ndifferent platforms. Application portability and the ability to reconstitute on different platforms\nincrease the availability of mission-essential functions within organizations in situations where\nsystems with specific operating systems are under attack.\nRelated Controls: SC-29.\nControl Enhancements: None.\nReferences: None.\nSC-28 PROTECTION OF INFORMATION AT REST\nControl: Protect the [Selection (one or more): confidentiality; integrity] of the following\ninformation at rest: [Assignment: organization-defined information at rest].\nDiscussion: Information at rest refers to the state of information when it is not in process or in\ntransit and is located on system components. Such components include internal or external hard\ndisk drives, storage area network devices, or databases. However, the focus of protecting\ninformation at rest is not on the type of storage device or frequency of access but rather on the\nstate of the information. Information at rest addresses the confidentiality and integrity of\nCHAPTER THREE PAGE 316"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

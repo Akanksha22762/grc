@@ -1,0 +1,447 @@
+{
+  "metadata": {
+    "task_id": "default_1756582489",
+    "creation_timestamp": 1756582534,
+    "creation_date": "2025-08-31 01:05:34",
+    "total_policies": 14,
+    "total_sub_policies": 8,
+    "total_compliance_items": 0,
+    "unique_sections": [
+      "3.1_ACCESS_CONTROL",
+      "3.2_AWARENESS_AND_TRAINING",
+      "3.3_AUDIT_AND_ACCOUNTABILITY"
+    ],
+    "hierarchy_levels": 4
+  },
+  "hierarchy": {
+    "level_1_framework": {
+      "level": 1,
+      "type": "framework",
+      "data": {
+        "title": "muni12wsfcsdfcdsv",
+        "description": "",
+        "category": "",
+        "effectiveDate": "",
+        "startDate": "",
+        "endDate": ""
+      },
+      "children": [
+        {
+          "level": 2,
+          "type": "policy",
+          "section_name": "3.1_ACCESS_CONTROL",
+          "section_index": 1,
+          "data": {
+            "documentUrl": "",
+            "identifier": "",
+            "createdBy": "",
+            "reviewer": "",
+            "policyName": "3.1_ACCESS_CONTROL",
+            "department": "",
+            "scope": "",
+            "applicability": "",
+            "objective": "",
+            "coverageRate": 0
+          },
+          "children": [
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.1_ACCESS_CONTROL",
+              "sub_policy_index": 1,
+              "parent_policy_section": "3.1_ACCESS_CONTROL",
+              "data": {
+                "policy_name": "3.1_ACCESS_CONTROL",
+                "sub_policies": [
+                  {
+                    "id": "AC-10",
+                    "title": "CONCURRENT SESSION CONTROL",
+                    "sub_sections": {
+                      "main": {
+                        "text": "Limit the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: organization-defined number].",
+                        "order": 1
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AC-10",
+                    "sub_policy_name": "CONCURRENT SESSION CONTROL"
+                  },
+                  {
+                    "id": "AC-11",
+                    "title": "DEVICE LOCK",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Prevent further access to the system by [Selection (one or more): initiating a device lock after [Assignment: organization-defined time period] of inactivity; requiring the user to initiate a device lock before leaving the system unattended]; and",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Retain the device lock until the user reestablishes access using established identification and authentication procedures.",
+                        "order": 2
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AC-11",
+                    "sub_policy_name": "DEVICE LOCK"
+                  }
+                ],
+                "section_name": "3.1_ACCESS_CONTROL"
+              },
+              "children": []
+            },
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.1_ACCESS_CONTROL",
+              "sub_policy_index": 2,
+              "parent_policy_section": "3.1_ACCESS_CONTROL",
+              "data": {
+                "policy_name": "3.1_ACCESS_CONTROL",
+                "sub_policies": [
+                  {
+                    "id": "AC-5",
+                    "title": "SEPARATION OF DUTIES",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Identify and document [Assignment: organization-defined duties of individuals requiring separation]; and",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Define system access authorizations to support separation of duties.",
+                        "order": 2
+                      }
+                    },
+                    "related_controls": [
+                      "PS-2",
+                      "SA-8",
+                      "SA-17"
+                    ],
+                    "Sub_policy_id": "AC-5",
+                    "sub_policy_name": "SEPARATION OF DUTIES"
+                  },
+                  {
+                    "id": "AC-6",
+                    "title": "LEAST PRIVILEGE",
+                    "sub_sections": {
+                      "main": {
+                        "text": "Employ the principle of least privilege, allowing only authorized accesses for users (or processes acting on behalf of users) that are necessary to accomplish assigned organizational tasks.",
+                        "order": 1
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AC-6",
+                    "sub_policy_name": "LEAST PRIVILEGE"
+                  }
+                ],
+                "section_name": "3.1_ACCESS_CONTROL"
+              },
+              "children": []
+            },
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.1_ACCESS_CONTROL",
+              "sub_policy_index": 3,
+              "parent_policy_section": "3.1_ACCESS_CONTROL",
+              "data": {
+                "policy_name": "3.1_ACCESS_CONTROL",
+                "sub_policies": [
+                  {
+                    "id": "AC-7",
+                    "title": "UNSUCCESSFUL LOGON ATTEMPTS",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded.",
+                        "order": 2
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AC-7",
+                    "sub_policy_name": "UNSUCCESSFUL LOGON ATTEMPTS"
+                  }
+                ],
+                "section_name": "3.1_ACCESS_CONTROL"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "type": "policy",
+          "section_name": "3.2_AWARENESS_AND_TRAINING",
+          "section_index": 2,
+          "data": {
+            "documentUrl": "",
+            "identifier": "",
+            "createdBy": "",
+            "reviewer": "",
+            "policyName": "3.2_AWARENESS_AND_TRAINING",
+            "department": "",
+            "scope": "",
+            "applicability": "",
+            "objective": "",
+            "coverageRate": 0
+          },
+          "children": [
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.2_AWARENESS_AND_TRAINING",
+              "sub_policy_index": 1,
+              "parent_policy_section": "3.2_AWARENESS_AND_TRAINING",
+              "data": {
+                "policy_name": "3.2_AWARENESS_AND_TRAINING",
+                "sub_policies": [
+                  {
+                    "id": "AT-2",
+                    "title": "LITERACY TRAINING AND AWARENESS",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Provide security and privacy literacy training to system users (including managers, senior executives, and contractors): 1. As part of initial training for new users and [Assignment: organization-defined frequency] thereafter; and 2. When required by system changes or following [Assignment: organization-defined events];",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Employ the following techniques to increase the security and privacy awareness of system users [Assignment: organization-defined awareness techniques];",
+                        "order": 2
+                      },
+                      "C": {
+                        "text": "Update literacy training and awareness content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and",
+                        "order": 3
+                      },
+                      "D": {
+                        "text": "Incorporate lessons learned from internal or external security incidents or breaches into literacy training and awareness techniques.",
+                        "order": 4
+                      }
+                    },
+                    "related_controls": [
+                      "PS-7",
+                      "PT-2",
+                      "SA-8",
+                      "SA-16"
+                    ],
+                    "Sub_policy_id": "AT-2",
+                    "sub_policy_name": "LITERACY TRAINING AND AWARENESS"
+                  }
+                ],
+                "section_name": "3.2_AWARENESS_AND_TRAINING"
+              },
+              "children": []
+            },
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.2_AWARENESS_AND_TRAINING",
+              "sub_policy_index": 2,
+              "parent_policy_section": "3.2_AWARENESS_AND_TRAINING",
+              "data": {
+                "policy_name": "3.2_AWARENESS_AND_TRAINING",
+                "sub_policies": [
+                  {
+                    "id": "AT-3",
+                    "title": "ROLE-BASED TRAINING",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Provide role-based security and privacy training to personnel with the following roles and responsibilities: [Assignment: organization-defined roles and responsibilities]: 1. Before authorizing access to the system, information, or performing assigned duties, and [Assignment: organization-defined frequency] thereafter; and 2. When required by system changes;",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Update role-based training content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and",
+                        "order": 2
+                      },
+                      "C": {
+                        "text": "Incorporate lessons learned from internal or external security incidents or breaches into role-based training.",
+                        "order": 3
+                      }
+                    },
+                    "related_controls": [
+                      "PS-7",
+                      "PS-9",
+                      "SA-3",
+                      "SA-8",
+                      "SA-11",
+                      "SA-16",
+                      "SR-5",
+                      "SR-6",
+                      "SR-11"
+                    ],
+                    "Sub_policy_id": "AT-3",
+                    "sub_policy_name": "ROLE-BASED TRAINING"
+                  }
+                ],
+                "section_name": "3.2_AWARENESS_AND_TRAINING"
+              },
+              "children": []
+            },
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.2_AWARENESS_AND_TRAINING",
+              "sub_policy_index": 3,
+              "parent_policy_section": "3.2_AWARENESS_AND_TRAINING",
+              "data": {
+                "policy_name": "3.2_AWARENESS_AND_TRAINING",
+                "sub_policies": [
+                  {
+                    "id": "AT-4",
+                    "title": "TRAINING RECORDS",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Document and monitor information security and privacy training activities, including security and privacy awareness training and specific role-based security and privacy training; and",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Retain individual training records for [Assignment: organization-defined time period].",
+                        "order": 2
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AT-4",
+                    "sub_policy_name": "TRAINING RECORDS"
+                  },
+                  {
+                    "id": "AT-6",
+                    "title": "TRAINING FEEDBACK",
+                    "sub_sections": {
+                      "main": {
+                        "text": "Provide feedback on organizational training results to the following personnel [Assignment: organization-defined frequency]: [Assignment: organization-defined personnel].",
+                        "order": 1
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AT-6",
+                    "sub_policy_name": "TRAINING FEEDBACK"
+                  }
+                ],
+                "section_name": "3.2_AWARENESS_AND_TRAINING"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "type": "policy",
+          "section_name": "3.3_AUDIT_AND_ACCOUNTABILITY",
+          "section_index": 3,
+          "data": {
+            "documentUrl": "",
+            "identifier": "",
+            "createdBy": "",
+            "reviewer": "",
+            "policyName": "3.3_AUDIT_AND_ACCOUNTABILITY",
+            "department": "",
+            "scope": "",
+            "applicability": "",
+            "objective": "",
+            "coverageRate": 0
+          },
+          "children": [
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.3_AUDIT_AND_ACCOUNTABILITY",
+              "sub_policy_index": 1,
+              "parent_policy_section": "3.3_AUDIT_AND_ACCOUNTABILITY",
+              "data": {
+                "policy_name": "3.3_AUDIT_AND_ACCOUNTABILITY",
+                "sub_policies": [
+                  {
+                    "id": "AU-1",
+                    "title": "POLICY AND PROCEDURES",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]: 1. [Selection (one or more): Organization-level; Mission/business process-level; System- level] audit and accountability policy that: (a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and (b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and 2. Procedures to facilitate the implementation of the audit and accountability policy and the associated audit and accountability controls;",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the audit and accountability policy and procedures; and",
+                        "order": 2
+                      },
+                      "C": {
+                        "text": "Review and update the current audit and accountability: 1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and 2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events].",
+                        "order": 3
+                      }
+                    },
+                    "related_controls": [],
+                    "Sub_policy_id": "AU-1",
+                    "sub_policy_name": "POLICY AND PROCEDURES"
+                  }
+                ],
+                "section_name": "3.3_AUDIT_AND_ACCOUNTABILITY"
+              },
+              "children": []
+            },
+            {
+              "level": 3,
+              "type": "sub_policy",
+              "section_name": "3.3_AUDIT_AND_ACCOUNTABILITY",
+              "sub_policy_index": 2,
+              "parent_policy_section": "3.3_AUDIT_AND_ACCOUNTABILITY",
+              "data": {
+                "policy_name": "3.3_AUDIT_AND_ACCOUNTABILITY",
+                "sub_policies": [
+                  {
+                    "id": "AU-2",
+                    "title": "EVENT LOGGING",
+                    "sub_sections": {
+                      "A": {
+                        "text": "Identify the types of events that the system is capable of logging in support of the audit function: [Assignment: organization-defined event types that the system is capable of logging];",
+                        "order": 1
+                      },
+                      "B": {
+                        "text": "Coordinate the event logging function with other organizational entities requiring audit- related information to guide and inform the selection criteria for events to be logged;",
+                        "order": 2
+                      },
+                      "C": {
+                        "text": "Specify the following event types for logging within the system: [Assignment: organization- defined event types (subset of the event types defined in AU-2a.) along with the frequency of (or situation requiring) logging for each identified event type];",
+                        "order": 3
+                      },
+                      "D": {
+                        "text": "Provide a rationale for why the event types selected for logging are deemed to be adequate to support after-the-fact investigations of incidents; and",
+                        "order": 4
+                      },
+                      "E": {
+                        "text": "Review and update the event types selected for logging [Assignment: organization-defined frequency].",
+                        "order": 5
+                      }
+                    },
+                    "related_controls": [
+                      "AU-12",
+                      "CM-3",
+                      "CM-5",
+                      "CM-6",
+                      "CM-13",
+                      "IA-3",
+                      "MA-4",
+                      "MP-4",
+                      "PE-3",
+                      "PM-21",
+                      "PT-2",
+                      "PT-7",
+                      "RA-8",
+                      "SA-8",
+                      "SC-18",
+                      "SI-3",
+                      "SI-4",
+                      "SI-7",
+                      "SI-10",
+                      "SI-11"
+                    ],
+                    "Sub_policy_id": "AU-2",
+                    "sub_policy_name": "EVENT LOGGING"
+                  }
+                ],
+                "section_name": "3.3_AUDIT_AND_ACCOUNTABILITY"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

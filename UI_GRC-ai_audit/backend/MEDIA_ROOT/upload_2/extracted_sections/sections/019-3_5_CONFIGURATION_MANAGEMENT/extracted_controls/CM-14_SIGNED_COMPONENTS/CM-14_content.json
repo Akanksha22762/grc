@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CM-14",
+        "control_title": "SIGNED COMPONENTS",
+        "start_page": 19,
+        "end_page": 19,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-14"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-14",
+                "control_title": "SIGNED COMPONENTS",
+                "font_size": 11.0,
+                "start_page": 19
+            }
+        ]
+    },
+    "pdf_file": "CM-14_SIGNED_COMPONENTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ndata actions includes discrete data actions, elements of personally identifiable information being\nprocessed in the data actions, system components involved in the data actions, and the owners\nor operators of the system components. Understanding what personally identifiable information\nis being processed (e.g., the sensitivity of the personally identifiable information), how personally\nidentifiable information is being processed (e.g., if the data action is visible to the individual or is\nprocessed in another part of the system), and by whom (e.g., individuals may have different\nprivacy perceptions based on the entity that is processing the personally identifiable information)\nprovides a number of contextual factors that are important to assessing the degree of privacy\nrisk created by the system. Data maps can be illustrated in different ways, and the level of detail\nmay vary based on the mission and business needs of the organization. The data map may be an\noverlay of any system design artifact that the organization is using. The development of this map\nmay necessitate coordination between the privacy and security programs regarding the covered\ndata actions and the components that are identified as part of the system.\nThis\nRelated Controls: AC-3, CM-4, CM-12, PM-5, PM-27, PT-2, PT-3, RA-3, RA-8.\npublication\nCM-14 SIGNED COMPONENTS\nControl: Prevent the installation of [Assignment: organization-defined software and firmware\ncomponents] without verification that the component has been digitally signed using a certificate is\navailable\nthat is recognized and approved by the organization.\nDiscussion: Software and firmware components prevented from installation unless signed with\nrecognized and approved certificates include software and firmware version updates, patches, free\nservice packs, device drivers, and basic input/output system updates. Organizations can identify\nof\napplicable software and firmware components by type, by specific items, or a combination of\ncharge\nboth. Digital signatures and organizational verification of such signatures is a method of code\nauthentication.\nfrom:\nRelated Controls: CM-7, SC-12, SC-13, SI-7.\nReferences: [IR 8062]. https://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 114"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

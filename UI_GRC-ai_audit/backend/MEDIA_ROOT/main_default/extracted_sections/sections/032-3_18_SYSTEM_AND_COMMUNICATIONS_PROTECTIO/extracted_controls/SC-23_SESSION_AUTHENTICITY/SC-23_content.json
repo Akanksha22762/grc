@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-23",
+        "control_title": "SESSION AUTHENTICITY",
+        "start_page": 23,
+        "end_page": 23,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-23"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-23",
+                "control_title": "SESSION AUTHENTICITY",
+                "font_size": "text_extraction",
+                "start_page": 23
+            }
+        ]
+    },
+    "pdf_file": "SC-23_SESSION_AUTHENTICITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\naddress resolution services for local clients include recursive resolving or caching domain name\nsystem (DNS) servers. DNS client resolvers either perform validation of DNSSEC signatures, or\nclients use authenticated channels to recursive resolvers that perform such validations. Systems\nthat use technologies other than the DNS to map between host and service names and network\naddresses provide some other means to enable clients to verify the authenticity and integrity of\nresponse data.\nRelated Controls: SC-20, SC-22.\nControl Enhancements: None.\n(1) SECURE NAME/ADDRESS RESOLUTION SERVICE (RECURSIVE OR CACHING RESOLVER) | DATA ORIGIN\nAND INTEGRITY\n[Withdrawn: Incorporated into SC-21.]\nThis\nReferences: [SP 800-81-2].\npublication\nSC-22 ARCHITECTURE AND PROVISIONING FOR NAME/ADDRESS RESOLUTION SERVICE\nControl: Ensure the systems that collectively provide name/address resolution service for an\norganization are fault-tolerant and implement internal and external role separation. is\navailable\nDiscussion: Systems that provide name and address resolution services include domain name\nsystem (DNS) servers. To eliminate single points of failure in systems and enhance redundancy,\norganizations employ at least two authoritative domain name system servers—one configured as\nfree\nthe primary server and the other configured as the secondary server. Additionally, organizations\nof\ntypically deploy the servers in two geographically separated network subnetworks (i.e., not\ncharge\nlocated in the same physical facility). For role separation, DNS servers with internal roles only\nprocess name and address resolution requests from within organizations (i.e., from internal\nclients). DNS servers with external roles only process name and address resolution information from:\nrequests from clients external to organizations (i.e., on external networks, including the\nInternet). Organizations specify clients that can access authoritative DNS servers in certain roles https://doi.org/10.6028/NIST.SP.800-53r5\n(e.g., by address ranges and explicit lists).\nRelated Controls: SC-2, SC-20, SC-21, SC-24.\nControl Enhancements: None.\nReferences: [SP 800-81-2].\nSC-23 SESSION AUTHENTICITY\nControl: Protect the authenticity of communications sessions.\nDiscussion: Protecting session authenticity addresses communications protection at the session\nlevel, not at the packet level. Such protection establishes grounds for confidence at both ends of\ncommunications sessions in the ongoing identities of other parties and the validity of transmitted\ninformation. Authenticity protection includes protecting against “man-in-the-middle” attacks,\nsession hijacking, and the insertion of false information into sessions.\nRelated Controls: AU-10, SC-8, SC-10, SC-11.\nControl Enhancements:\n(1) SESSION AUTHENTICITY | INVALIDATE SESSION IDENTIFIERS AT LOGOUT\nInvalidate session identifiers upon user logout or other session termination.\nDiscussion: Invalidating session identifiers at logout curtails the ability of adversaries to\ncapture and continue to employ previously valid session IDs.\nCHAPTER THREE PAGE 314"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

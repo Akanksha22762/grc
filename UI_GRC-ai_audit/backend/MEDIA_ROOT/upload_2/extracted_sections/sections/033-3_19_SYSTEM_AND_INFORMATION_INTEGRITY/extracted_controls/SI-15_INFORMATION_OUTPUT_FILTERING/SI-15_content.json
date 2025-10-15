@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SI-15",
+        "control_title": "INFORMATION OUTPUT FILTERING",
+        "start_page": 24,
+        "end_page": 24,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SI-15",
+            "SI-16"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-15",
+                "control_title": "INFORMATION OUTPUT FILTERING",
+                "font_size": 11.0,
+                "start_page": 24
+            },
+            {
+                "control_code": "SI-16",
+                "control_title": "MEMORY PROTECTION",
+                "font_size": "text_extraction",
+                "start_page": 24
+            }
+        ]
+    },
+    "pdf_file": "SI-15_INFORMATION_OUTPUT_FILTERING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nObtain software and data employed during system component and service refreshes from\nthe following trusted sources: [Assignment: organization-defined trusted sources].\nDiscussion: Trusted sources include software and data from write-once, read-only media or\nfrom selected offline secure storage facilities.\nRelated Controls: None.\n(2) NON-PERSISTENCE | NON-PERSISTENT INFORMATION\n(a) [Selection: Refresh [Assignment: organization-defined information] [Assignment:\norganization-defined frequency]; Generate [Assignment: organization-defined\ninformation] on demand]; and\n(b) Delete information when no longer needed.\nDiscussion: Retaining information longer than is needed makes the information a potential\nThis\ntarget for advanced adversaries searching for high value assets to compromise through\nunauthorized disclosure, unauthorized modification, or exfiltration. For system-related\npublication\ninformation, unnecessary retention provides advanced adversaries information that can\nassist in their reconnaissance and lateral movement through the system.\nRelated Controls: None.\nis\n(3) NON-PERSISTENCE | NON-PERSISTENT CONNECTIVITY available\nEstablish connections to the system on demand and terminate connections after\n[Selection: completion of a request; a period of non-use].\nfree\nDiscussion: Persistent connections to systems can provide advanced adversaries with paths\nto move laterally through systems and potentially position themselves closer to high value of\nassets. Limiting the availability of such connections impedes the adversary’s ability to move charge\nfreely through organizational systems.\nRelated Controls: SC-10. from:\nReferences: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nSI-15 INFORMATION OUTPUT FILTERING\nControl: Validate information output from the following software programs and/or applications\nto ensure that the information is consistent with the expected content: [Assignment:\norganization-defined software programs and/or applications].\nDiscussion: Certain types of attacks, including SQL injections, produce output results that are\nunexpected or inconsistent with the output results that would be expected from software\nprograms or applications. Information output filtering focuses on detecting extraneous content,\npreventing such extraneous content from being displayed, and then alerting monitoring tools\nthat anomalous behavior has been discovered.\nRelated Controls: SI-3, SI-4, SI-11.\nControl Enhancements: None.\nReferences: None.\nSI-16 MEMORY PROTECTION\nControl: Implement the following controls to protect the system memory from unauthorized\ncode execution: [Assignment: organization-defined controls].\nDiscussion: Some adversaries launch attacks with the intent of executing code in non-executable\nregions of memory or in memory locations that are prohibited. Controls employed to protect\nmemory include data execution prevention and address space layout randomization. Data\nCHAPTER THREE PAGE 355"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

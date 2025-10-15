@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PE-4",
+        "control_title": "ACCESS CONTROL FOR TRANSMISSION",
+        "start_page": 5,
+        "end_page": 5,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-4",
+            "PE-5"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-4",
+                "control_title": "ACCESS CONTROL FOR TRANSMISSION",
+                "font_size": 11.0,
+                "start_page": 5
+            },
+            {
+                "control_code": "PE-5",
+                "control_title": "ACCESS CONTROL FOR OUTPUT DEVICES",
+                "font_size": "text_extraction",
+                "start_page": 5
+            }
+        ]
+    },
+    "pdf_file": "PE-4_ACCESS_CONTROL_FOR_TRANSMISSION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: An access control vestibule is part of a physical access control system that\ntypically provides a space between two sets of interlocking doors. Vestibules are designed to\nprevent unauthorized individuals from following authorized individuals into facilities with\ncontrolled access. This activity, also known as piggybacking or tailgating, results in\nunauthorized access to the facility. Interlocking door controllers can be used to limit the\nnumber of individuals who enter controlled access points and to provide containment areas\nwhile authorization for physical access is verified. Interlocking door controllers can be fully\nautomated (i.e., controlling the opening and closing of the doors) or partially automated\n(i.e., using security guards to control the number of individuals entering the containment\narea).\nRelated Controls: None.\nReferences: [FIPS 201-2], [SP 800-73-4], [SP 800-76-2], [SP 800-78-4], [SP 800-116].\nThis\nPE-4 ACCESS CONTROL FOR TRANSMISSION\npublication\nControl: Control physical access to [Assignment: organization-defined system distribution and\ntransmission lines] within organizational facilities using [Assignment: organization-defined\nsecurity controls].\nis\nDiscussion: Security controls applied to system distribution and transmission lines prevent available\naccidental damage, disruption, and physical tampering. Such controls may also be necessary to\nprevent eavesdropping or modification of unencrypted transmissions. Security controls used to\ncontrol physical access to system distribution and transmission lines include disconnected or free\nlocked spare jacks, locked wiring closets, protection of cabling by conduit or cable trays, and\nof\nwiretapping sensors. charge\nRelated Controls: AT-3, IA-4, MP-2, MP-4, PE-2, PE-3, PE-5, PE-9, SC-7, SC-8.\nfrom:\nControl Enhancements: None.\nReferences: None. https://doi.org/10.6028/NIST.SP.800-53r5\nPE-5 ACCESS CONTROL FOR OUTPUT DEVICES\nControl: Control physical access to output from [Assignment: organization-defined output\ndevices] to prevent unauthorized individuals from obtaining the output.\nDiscussion: Controlling physical access to output devices includes placing output devices in\nlocked rooms or other secured areas with keypad or card reader access controls and allowing\naccess to authorized individuals only, placing output devices in locations that can be monitored\nby personnel, installing monitor or screen filters, and using headphones. Examples of output\ndevices include monitors, printers, scanners, audio devices, facsimile machines, and copiers.\nRelated Controls: PE-2, PE-3, PE-4, PE-18.\nControl Enhancements:\n(1) ACCESS CONTROL FOR OUTPUT DEVICES | ACCESS TO OUTPUT BY AUTHORIZED INDIVIDUALS\n[Withdrawn: Incorporated into PE-5.]\n(2) ACCESS CONTROL FOR OUTPUT DEVICES | LINK TO INDIVIDUAL IDENTITY\nLink individual identity to receipt of output from output devices.\nDiscussion: Methods for linking individual identity to the receipt of output from output\ndevices include installing security functionality on facsimile machines, copiers, and printers.\nSuch functionality allows organizations to implement authentication on output devices prior\nto the release of output to individuals.\nCHAPTER THREE PAGE 183"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

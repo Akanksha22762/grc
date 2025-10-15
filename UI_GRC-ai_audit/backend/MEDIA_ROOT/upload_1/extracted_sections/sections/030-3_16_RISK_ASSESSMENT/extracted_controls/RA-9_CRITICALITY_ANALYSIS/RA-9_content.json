@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "RA-9",
+        "control_title": "CRITICALITY ANALYSIS",
+        "start_page": 10,
+        "end_page": 11,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "RA-9",
+            "RA-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "RA-9",
+                "control_title": "CRITICALITY ANALYSIS",
+                "font_size": 11.0,
+                "start_page": 10
+            },
+            {
+                "control_code": "RA-10",
+                "control_title": "THREAT HUNTING",
+                "font_size": "text_extraction",
+                "start_page": 10
+            }
+        ]
+    },
+    "pdf_file": "RA-9_CRITICALITY_ANALYSIS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nincluding privacy threshold analyses. A privacy impact assessment can also serve as notice to the\npublic regarding the organization’s practices with respect to privacy. Although conducting and\npublishing privacy impact assessments may be required by law, organizations may develop such\npolicies in the absence of applicable laws. For federal agencies, privacy impact assessments may\nbe required by [EGOV]; agencies should consult with their senior agency official for privacy and\nlegal counsel on this requirement and be aware of the statutory exceptions and OMB guidance\nrelating to the provision.\nRelated Controls: CM-4, CM-9, CM-13, PT-2, PT-3, PT-5, RA-1, RA-2, RA-3, RA-7.\nControl Enhancements: None.\nReferences: [EGOV], [OMB A-130], [OMB M-03-22].\nRA-9 CRITICALITY ANALYSIS This\nControl: Identify critical system components and functions by performing a criticality analysis for publication\n[Assignment: organization-defined systems, system components, or system services] at\n[Assignment: organization-defined decision points in the system development life cycle].\nDiscussion: Not all system components, functions, or services necessarily require significant\nis\nprotections. For example, criticality analysis is a key tenet of supply chain risk management and available\ninforms the prioritization of protection activities. The identification of critical system components\nand functions considers applicable laws, executive orders, regulations, directives, policies,\nstandards, system functionality requirements, system and component interfaces, and system and free\ncomponent dependencies. Systems engineers conduct a functional decomposition of a system to\nof\nidentify mission-critical functions and components. The functional decomposition includes the\ncharge\nidentification of organizational missions supported by the system, decomposition into the\nspecific functions to perform those missions, and traceability to the hardware, software, and\nfirmware components that implement those functions, including when the functions are shared from:\nby many components within and external to the system.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nThe operational environment of a system or a system component may impact the criticality,\nincluding the connections to and dependencies on cyber-physical systems, devices, system-of-\nsystems, and outsourced IT services. System components that allow unmediated access to critical\nsystem components or functions are considered critical due to the inherent vulnerabilities that\nsuch components create. Component and function criticality are assessed in terms of the impact\nof a component or function failure on the organizational missions that are supported by the\nsystem that contains the components and functions.\nCriticality analysis is performed when an architecture or design is being developed, modified, or\nupgraded. If such analysis is performed early in the system development life cycle, organizations\nmay be able to modify the system design to reduce the critical nature of these components and\nfunctions, such as by adding redundancy or alternate paths into the system design. Criticality\nanalysis can also influence the protection measures required by development contractors. In\naddition to criticality analysis for systems, system components, and system services, criticality\nanalysis of information is an important consideration. Such analysis is conducted as part of\nsecurity categorization in RA-2.\nRelated Controls: CP-2, PL-2, PL-8, PL-11, PM-1, PM-11, RA-2, SA-8, SA-15, SA-20, SR-5.\nControl Enhancements: None.\nReferences: [IR 8179].\nRA-10 THREAT HUNTING\nControl:\nCHAPTER THREE PAGE 247"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\na. Establish and maintain a cyber threat hunting capability to:\n1. Search for indicators of compromise in organizational systems; and\n2. Detect, track, and disrupt threats that evade existing controls; and\nb. Employ the threat hunting capability [Assignment: organization-defined frequency].\nDiscussion: Threat hunting is an active means of cyber defense in contrast to traditional\nprotection measures, such as firewalls, intrusion detection and prevention systems, quarantining\nmalicious code in sandboxes, and Security Information and Event Management technologies and\nsystems. Cyber threat hunting involves proactively searching organizational systems, networks,\nand infrastructure for advanced threats. The objective is to track and disrupt cyber adversaries as\nearly as possible in the attack sequence and to measurably improve the speed and accuracy of\norganizational responses. Indications of compromise include unusual network traffic, unusual file\nThis\nchanges, and the presence of malicious code. Threat hunting teams leverage existing threat\nintelligence and may create new threat intelligence, which is shared with peer organizations, publication\nInformation Sharing and Analysis Organizations (ISAO), Information Sharing and Analysis Centers\n(ISAC), and relevant government departments and agencies.\nRelated Controls: CA-2, CA-7, CA-8, RA-3, RA-5, RA-6, SI-4.\nis\navailable\nControl Enhancements: None.\nReferences: [SP 800-30].\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 248"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\030-3_16_RISK_ASSESSMENT\\3_16_RISK_ASSESSMENT.pdf",
+        "total_pages_extracted": 2
+    }
+}

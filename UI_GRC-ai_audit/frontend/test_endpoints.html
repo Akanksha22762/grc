@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Endpoint Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <h1>API Endpoint Test</h1>
+    <button onclick="testDepartments()">Test Departments</button>
+    <button onclick="testRoles()">Test RBAC Roles</button>
+    <div id="results"></div>
+
+    <script>
+        const API_BASE_URL = 'http://127.0.0.1:8000';
+
+        async function testDepartments() {
+            try {
+                const response = await axios.get(`${API_BASE_URL}/api/departments/`, {
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+                document.getElementById('results').innerHTML = `
+                    <h3>Departments Test - SUCCESS</h3>
+                    <pre>${JSON.stringify(response.data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('results').innerHTML = `
+                    <h3>Departments Test - ERROR</h3>
+                    <pre>${JSON.stringify(error.response?.data || error.message, null, 2)}</pre>
+                `;
+            }
+        }
+
+        async function testRoles() {
+            try {
+                const response = await axios.get(`${API_BASE_URL}/api/rbac/roles/`, {
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+                document.getElementById('results').innerHTML = `
+                    <h3>RBAC Roles Test - SUCCESS</h3>
+                    <pre>${JSON.stringify(response.data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('results').innerHTML = `
+                    <h3>RBAC Roles Test - ERROR</h3>
+                    <pre>${JSON.stringify(error.response?.data || error.message, null, 2)}</pre>
+                `;
+            }
+        }
+    </script>
+</body>
+</html>

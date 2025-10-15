@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "MP-5",
+        "control_title": "MEDIA TRANSPORT",
+        "start_page": 3,
+        "end_page": 3,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "MP-5"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "MP-5",
+                "control_title": "MEDIA TRANSPORT",
+                "font_size": 11.0,
+                "start_page": 3
+            }
+        ]
+    },
+    "pdf_file": "MP-5_MEDIA_TRANSPORT.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\na. Physically control and securely store [Assignment: organization-defined types of digital\nand/or non-digital media] within [Assignment: organization-defined controlled areas]; and\nb. Protect system media types defined in MP-4a until the media are destroyed or sanitized\nusing approved equipment, techniques, and procedures.\nDiscussion: System media includes digital and non-digital media. Digital media includes flash\ndrives, diskettes, magnetic tapes, external or removable hard disk drives (e.g., solid state,\nmagnetic), compact discs, and digital versatile discs. Non-digital media includes paper and\nmicrofilm. Physically controlling stored media includes conducting inventories, ensuring\nprocedures are in place to allow individuals to check out and return media to the library, and\nmaintaining accountability for stored media. Secure storage includes a locked drawer, desk, or\ncabinet or a controlled media library. The type of media storage is commensurate with the\nsecurity category or classification of the information on the media. Controlled areas are spaces\nThis\nthat provide physical and procedural controls to meet the requirements established for\nprotecting information and systems. Fewer controls may be needed for media that contains publication\ninformation determined to be in the public domain, publicly releasable, or have limited adverse\nimpacts on organizations, operations, or individuals if accessed by other than authorized\npersonnel. In these situations, physical access controls provide adequate protection.\nis\nRelated Controls: AC-19, CP-2, CP-6, CP-9, CP-10, MP-2, MP-7, PE-3, PL-2, SC-12, SC-13, SC-28, available\nSC-34, SI-12.\nControl Enhancements:\nfree\n(1) MEDIA STORAGE | CRYPTOGRAPHIC PROTECTION\nof\n[Withdrawn: Incorporated into SC-28(1).] charge\n(2) MEDIA STORAGE | AUTOMATED RESTRICTED ACCESS\nRestrict access to media storage areas and log access attempts and access granted using from:\n[Assignment: organization-defined automated mechanisms].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Automated mechanisms include keypads, biometric readers, or card readers on\nthe external entries to media storage areas.\nRelated Controls: AC-3, AU-2, AU-6, AU-9, AU-12, PE-3.\nReferences: [FIPS 199], [SP 800-56A], [SP 800-56B], [SP 800-56C], [SP 800-57-1], [SP 800-57-2],\n[SP 800-57-3], [SP 800-111].\nMP-5 MEDIA TRANSPORT\nControl:\na. Protect and control [Assignment: organization-defined types of system media] during\ntransport outside of controlled areas using [Assignment: organization-defined controls];\nb. Maintain accountability for system media during transport outside of controlled areas;\nc. Document activities associated with the transport of system media; and\nd. Restrict the activities associated with the transport of system media to authorized\npersonnel.\nDiscussion: System media includes digital and non-digital media. Digital media includes flash\ndrives, diskettes, magnetic tapes, external or removable hard disk drives (e.g., solid state and\nmagnetic), compact discs, and digital versatile discs. Non-digital media includes microfilm and\npaper. Controlled areas are spaces for which organizations provide physical or procedural\ncontrols to meet requirements established for protecting information and systems. Controls to\nprotect media during transport include cryptography and locked containers. Cryptographic\nCHAPTER THREE PAGE 173"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\024-3_10_MEDIA_PROTECTION\\3_10_MEDIA_PROTECTION.pdf",
+        "total_pages_extracted": 1
+    }
+}

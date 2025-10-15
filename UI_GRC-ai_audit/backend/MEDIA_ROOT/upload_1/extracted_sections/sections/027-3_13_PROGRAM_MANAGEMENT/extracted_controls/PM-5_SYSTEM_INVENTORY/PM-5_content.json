@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "PM-5",
+        "control_title": "SYSTEM INVENTORY",
+        "start_page": 4,
+        "end_page": 4,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-5",
+            "PM-6",
+            "PM-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-5",
+                "control_title": "SYSTEM INVENTORY",
+                "font_size": "text_extraction",
+                "start_page": 4
+            },
+            {
+                "control_code": "PM-6",
+                "control_title": "MEASURES OF PERFORMANCE",
+                "font_size": 11.0,
+                "start_page": 4
+            },
+            {
+                "control_code": "PM-7",
+                "control_title": "ENTERPRISE ARCHITECTURE",
+                "font_size": "text_extraction",
+                "start_page": 4
+            }
+        ]
+    },
+    "pdf_file": "PM-5_SYSTEM_INVENTORY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPM-5 SYSTEM INVENTORY\nControl: Develop and update [Assignment: organization-defined frequency] an inventory of\norganizational systems.\nDiscussion: [OMB A-130] provides guidance on developing systems inventories and associated\nreporting requirements. System inventory refers to an organization-wide inventory of systems,\nnot system components as described in CM-8.\nRelated Controls: None.\nControl Enhancements:\n(1) SYSTEM INVENTORY | INVENTORY OF PERSONALLY IDENTIFIABLE INFORMATION\nEstablish, maintain, and update [Assignment: organization-defined frequency] an\nThis\ninventory of all systems, applications, and projects that process personally identifiable\ninformation. publication\nDiscussion: An inventory of systems, applications, and projects that process personally\nidentifiable information supports the mapping of data actions, providing individuals with\nprivacy notices, maintaining accurate personally identifiable information, and limiting the\nis\nprocessing of personally identifiable information when such information is not needed for\navailable\noperational purposes. Organizations may use this inventory to ensure that systems only\nprocess the personally identifiable information for authorized purposes and that this\nprocessing is still relevant and necessary for the purpose specified therein.\nfree\nRelated Controls: AC-3, CM-8, CM-12, CM-13, PL-8, PM-22, PT-3, PT-5, SI-12, SI-18.\nof\nReferences: [OMB A-130], [IR 8062]. charge\nPM-6 MEASURES OF PERFORMANCE\nfrom:\nControl: Develop, monitor, and report on the results of information security and privacy\nmeasures of performance. https://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Measures of performance are outcome-based metrics used by an organization to\nmeasure the effectiveness or efficiency of the information security and privacy programs and the\ncontrols employed in support of the program. To facilitate security and privacy risk management,\norganizations consider aligning measures of performance with the organizational risk tolerance\nas defined in the risk management strategy.\nRelated Controls: CA-7, PM-9.\nControl Enhancements: None.\nReferences: [OMB A-130], [SP 800-37], [SP 800-39], [SP 800-55], [SP 800-137].\nPM-7 ENTERPRISE ARCHITECTURE\nControl: Develop and maintain an enterprise architecture with consideration for information\nsecurity, privacy, and the resulting risk to organizational operations and assets, individuals, other\norganizations, and the Nation.\nDiscussion: The integration of security and privacy requirements and controls into the enterprise\narchitecture helps to ensure that security and privacy considerations are addressed throughout\nthe system development life cycle and are explicitly related to the organization’s mission and\nbusiness processes. The process of security and privacy requirements integration also embeds\ninto the enterprise architecture and the organization’s security and privacy architectures\nconsistent with the organizational risk management strategy. For PM-7, security and privacy\narchitectures are developed at a system-of-systems level, representing all organizational\nCHAPTER THREE PAGE 206"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

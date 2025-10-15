@@ -1,0 +1,81 @@
+PDF Sections Extracted:
+==================================================
+
+Control: CM-1 - POLICY AND PROCEDURES
+Folder: CM-1_POLICY_AND_PROCEDURES/
+PDF File: CM-1_POLICY_AND_PROCEDURES.pdf
+JSON File: CM-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: CM-2 - BASELINE CONFIGURATION
+Folder: CM-2_BASELINE_CONFIGURATION/
+PDF File: CM-2_BASELINE_CONFIGURATION.pdf
+JSON File: CM-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: CM-3 - CONFIGURATION CHANGE CONTROL
+Folder: CM-3_CONFIGURATION_CHANGE_CONTROL/
+PDF File: CM-3_CONFIGURATION_CHANGE_CONTROL.pdf
+JSON File: CM-3_content.json
+Pages: 3-5 (3 pages)
+------------------------------
+Control: CM-4 - IMPACT ANALYSES
+Folder: CM-4_IMPACT_ANALYSES/
+PDF File: CM-4_IMPACT_ANALYSES.pdf
+JSON File: CM-4_content.json
+Pages: 6-6 (1 pages)
+------------------------------
+Control: CM-5 - ACCESS RESTRICTIONS FOR CHANGE
+Folder: CM-5_ACCESS_RESTRICTIONS_FOR_CHANGE/
+PDF File: CM-5_ACCESS_RESTRICTIONS_FOR_CHANGE.pdf
+JSON File: CM-5_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: CM-6 - CONFIGURATION SETTINGS
+Folder: CM-6_CONFIGURATION_SETTINGS/
+PDF File: CM-6_CONFIGURATION_SETTINGS.pdf
+JSON File: CM-6_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: CM-7 - LEAST FUNCTIONALITY
+Folder: CM-7_LEAST_FUNCTIONALITY/
+PDF File: CM-7_LEAST_FUNCTIONALITY.pdf
+JSON File: CM-7_content.json
+Pages: 9-11 (3 pages)
+------------------------------
+Control: CM-8 - SYSTEM COMPONENT INVENTORY
+Folder: CM-8_SYSTEM_COMPONENT_INVENTORY/
+PDF File: CM-8_SYSTEM_COMPONENT_INVENTORY.pdf
+JSON File: CM-8_content.json
+Pages: 12-14 (3 pages)
+------------------------------
+Control: CM-9 - CONFIGURATION MANAGEMENT PLAN
+Folder: CM-9_CONFIGURATION_MANAGEMENT_PLAN/
+PDF File: CM-9_CONFIGURATION_MANAGEMENT_PLAN.pdf
+JSON File: CM-9_content.json
+Pages: 15-15 (1 pages)
+------------------------------
+Control: CM-10 - SOFTWARE USAGE RESTRICTIONS
+Folder: CM-10_SOFTWARE_USAGE_RESTRICTIONS/
+PDF File: CM-10_SOFTWARE_USAGE_RESTRICTIONS.pdf
+JSON File: CM-10_content.json
+Pages: 16-16 (1 pages)
+------------------------------
+Control: CM-11 - USER-INSTALLED SOFTWARE
+Folder: CM-11_USER_INSTALLED_SOFTWARE/
+PDF File: CM-11_USER_INSTALLED_SOFTWARE.pdf
+JSON File: CM-11_content.json
+Pages: 17-17 (1 pages)
+------------------------------
+Control: CM-12 - INFORMATION LOCATION
+Folder: CM-12_INFORMATION_LOCATION/
+PDF File: CM-12_INFORMATION_LOCATION.pdf
+JSON File: CM-12_content.json
+Pages: 18-18 (1 pages)
+------------------------------
+Control: CM-14 - SIGNED COMPONENTS
+Folder: CM-14_SIGNED_COMPONENTS/
+PDF File: CM-14_SIGNED_COMPONENTS.pdf
+JSON File: CM-14_content.json
+Pages: 19-19 (1 pages)
+------------------------------

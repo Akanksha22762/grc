@@ -1,0 +1,23 @@
+{
+  "section_name": "3.2 AWARENESS AND TRAINING",
+  "selected_subsections": [
+    {
+      "name": "AT-2 LITERACY TRAINING AND AWARENESS",
+      "control_id": "AT-2_LITERACY_TRAINING_AND_AWARENESS",
+      "content": "Control folder: AT-2_LITERACY_TRAINING_AND_AWARENESS"
+    }
+  ],
+  "copied_controls": [
+    {
+      "control_id": "AT-2_LITERACY_TRAINING_AND_AWARENESS",
+      "name": "AT-2 LITERACY TRAINING AND AWARENESS",
+      "source_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\main_default\\extracted_sections\\sections\\016-3_2_AWARENESS_AND_TRAINING\\extracted_controls\\AT-2_LITERACY_TRAINING_AND_AWARENESS",
+      "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.2_AWARENESS_AND_TRAINING\\AT-2_LITERACY_TRAINING_AND_AWARENESS"
+    }
+  ],
+  "copied_at": "2025-08-31T01:05:02.329474",
+  "user_id": "1",
+  "task_id": "default_1756582489",
+  "source_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\main_default\\extracted_sections\\sections\\016-3_2_AWARENESS_AND_TRAINING",
+  "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.2_AWARENESS_AND_TRAINING"
+}

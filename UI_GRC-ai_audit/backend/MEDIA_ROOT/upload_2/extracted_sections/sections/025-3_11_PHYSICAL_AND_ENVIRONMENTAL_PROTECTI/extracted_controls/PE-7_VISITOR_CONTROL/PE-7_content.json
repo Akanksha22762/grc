@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "PE-7",
+        "control_title": "VISITOR CONTROL",
+        "start_page": 7,
+        "end_page": 8,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "PE-7",
+            "PE-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-7",
+                "control_title": "VISITOR CONTROL",
+                "font_size": 11.0,
+                "start_page": 7
+            },
+            {
+                "control_code": "PE-8",
+                "control_title": "VISITOR ACCESS RECORDS",
+                "font_size": "text_extraction",
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "PE-7_VISITOR_CONTROL.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nsystems and system monitoring capabilities to provide integrated threat coverage for the\norganization.\nRelated Controls: SI-4.\n(3) MONITORING PHYSICAL ACCESS | VIDEO SURVEILLANCE\n(a) Employ video surveillance of [Assignment: organization-defined operational areas];\n(b) Review video recordings [Assignment: organization-defined frequency]; and\n(c) Retain video recordings for [Assignment: organization-defined time period].\nDiscussion: Video surveillance focuses on recording activity in specified areas for the\npurposes of subsequent review, if circumstances so warrant. Video recordings are typically\nreviewed to detect anomalous events or incidents. Monitoring the surveillance video is not\nrequired, although organizations may choose to do so. There may be legal considerations\nThis\nwhen performing and retaining video surveillance, especially if such surveillance is in a public\nlocation.\npublication\nRelated Controls: None.\n(4) MONITORING PHYSICAL ACCESS | MONITORING PHYSICAL ACCESS TO SYSTEMS\nMonitor physical access to the system in addition to the physical access monitoring of the is\navailable\nfacility at [Assignment: organization-defined physical spaces containing one or more\ncomponents of the system].\nDiscussion: Monitoring physical access to systems provides additional monitoring for those\nfree\nareas within facilities where there is a concentration of system components, including server\nrooms, media storage areas, and communications centers. Physical access monitoring can be of\ncoordinated with intrusion detection systems and system monitoring capabilities to provide charge\ncomprehensive and integrated threat coverage for the organization.\nRelated Controls: None. from:\nReferences: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nPE-7 VISITOR CONTROL\n[Withdrawn: Incorporated into PE-2 and PE-3.]\nPE-8 VISITOR ACCESS RECORDS\nControl:\na. Maintain visitor access records to the facility where the system resides for [Assignment:\norganization-defined time period];\nb. Review visitor access records [Assignment: organization-defined frequency]; and\nc. Report anomalies in visitor access records to [Assignment: organization-defined personnel].\nDiscussion: Visitor access records include the names and organizations of individuals visiting,\nvisitor signatures, forms of identification, dates of access, entry and departure times, purpose of\nvisits, and the names and organizations of individuals visited. Access record reviews determine if\naccess authorizations are current and are still required to support organizational mission and\nbusiness functions. Access records are not required for publicly accessible areas.\nRelated Controls: PE-2, PE-3, PE-6.\nControl Enhancements:\n(1) VISITOR ACCESS RECORDS | AUTOMATED RECORDS MAINTENANCE AND REVIEW\nCHAPTER THREE PAGE 185"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nMaintain and review visitor access records using [Assignment: organization-defined\nautomated mechanisms].\nDiscussion: Visitor access records may be stored and maintained in a database management\nsystem that is accessible by organizational personnel. Automated access to such records\nfacilitates record reviews on a regular basis to determine if access authorizations are current\nand still required to support organizational mission and business functions.\nRelated Controls: None.\n(2) VISITOR ACCESS RECORDS | PHYSICAL ACCESS RECORDS\n[Withdrawn: Incorporated into PE-2.]\n(3) VISITOR ACCESS RECORDS | LIMIT PERSONALLY IDENTIFIABLE INFORMATION ELEMENTS\nLimit personally identifiable information contained in visitor access records to the\nThis\nfollowing elements identified in the privacy risk assessment: [Assignment: organization-\ndefined elements]. publication\nDiscussion: Organizations may have requirements that specify the contents of visitor access\nrecords. Limiting personally identifiable information in visitor access records when such\ninformation is not needed for operational purposes helps reduce the level of privacy risk\nis\ncreated by a system. available\nRelated Controls: RA-3, SA-8.\nReferences: None.\nfree\nPE-9 POWER EQUIPMENT AND CABLING of\ncharge\nControl: Protect power equipment and power cabling for the system from damage and\ndestruction.\nfrom:\nDiscussion: Organizations determine the types of protection necessary for the power equipment\nand cabling employed at different locations that are both internal and external to organizational https://doi.org/10.6028/NIST.SP.800-53r5\nfacilities and environments of operation. Types of power equipment and cabling include internal\ncabling and uninterruptable power sources in offices or data centers, generators and power\ncabling outside of buildings, and power sources for self-contained components such as satellites,\nvehicles, and other deployable systems.\nRelated Controls: PE-4.\nControl Enhancements:\n(1) POWER EQUIPMENT AND CABLING | REDUNDANT CABLING\nEmploy redundant power cabling paths that are physically separated by [Assignment:\norganization-defined distance].\nDiscussion: Physically separate and redundant power cables ensure that power continues to\nflow in the event that one of the cables is cut or otherwise damaged.\nRelated Controls: None.\n(2) POWER EQUIPMENT AND CABLING | AUTOMATIC VOLTAGE CONTROLS\nEmploy automatic voltage controls for [Assignment: organization-defined critical system\ncomponents].\nDiscussion: Automatic voltage controls can monitor and control voltage. Such controls\ninclude voltage regulators, voltage conditioners, and voltage stabilizers.\nRelated Controls: None.\nReferences: None.\nCHAPTER THREE PAGE 186"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 2
+    }
+}

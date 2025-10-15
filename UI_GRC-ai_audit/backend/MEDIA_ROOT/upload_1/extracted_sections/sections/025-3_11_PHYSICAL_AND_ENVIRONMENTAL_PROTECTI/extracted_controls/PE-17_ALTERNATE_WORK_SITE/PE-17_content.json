@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "PE-17",
+        "control_title": "ALTERNATE WORK SITE",
+        "start_page": 13,
+        "end_page": 13,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-17",
+            "PE-18",
+            "PE-19"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-17",
+                "control_title": "ALTERNATE WORK SITE",
+                "font_size": 11.0,
+                "start_page": 13
+            },
+            {
+                "control_code": "PE-18",
+                "control_title": "LOCATION OF SYSTEM COMPONENTS",
+                "font_size": "text_extraction",
+                "start_page": 13
+            },
+            {
+                "control_code": "PE-19",
+                "control_title": "INFORMATION LEAKAGE",
+                "font_size": "text_extraction",
+                "start_page": 13
+            }
+        ]
+    },
+    "pdf_file": "PE-17_ALTERNATE_WORK_SITE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements: None.\nReferences: None.\nPE-17 ALTERNATE WORK SITE\nControl:\na. Determine and document the [Assignment: organization-defined alternate work sites]\nallowed for use by employees;\nb. Employ the following controls at alternate work sites: [Assignment: organization-defined\ncontrols];\nc. Assess the effectiveness of controls at alternate work sites; and\nThis\nd. Provide a means for employees to communicate with information security and privacy\npersonnel in case of incidents. publication\nDiscussion: Alternate work sites include government facilities or the private residences of\nemployees. While distinct from alternative processing sites, alternate work sites can provide\nreadily available alternate locations during contingency operations. Organizations can define\nis\ndifferent sets of controls for specific alternate work sites or types of sites depending on the available\nwork-related activities conducted at the sites. Implementing and assessing the effectiveness of\norganization-defined controls and providing a means to communicate incidents at alternate work\nsites supports the contingency planning activities of organizations. free\nRelated Controls: AC-17, AC-18, CP-7. of\ncharge\nControl Enhancements: None.\nReferences: [SP 800-46].\nfrom:\nPE-18 LOCATION OF SYSTEM COMPONENTS\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl: Position system components within the facility to minimize potential damage from\n[Assignment: organization-defined physical and environmental hazards] and to minimize the\nopportunity for unauthorized access.\nDiscussion: Physical and environmental hazards include floods, fires, tornadoes, earthquakes,\nhurricanes, terrorism, vandalism, an electromagnetic pulse, electrical interference, and other\nforms of incoming electromagnetic radiation. Organizations consider the location of entry points\nwhere unauthorized individuals, while not being granted access, might nonetheless be near\nsystems. Such proximity can increase the risk of unauthorized access to organizational\ncommunications using wireless packet sniffers or microphones, or unauthorized disclosure of\ninformation.\nRelated Controls: CP-2, PE-5, PE-19, PE-20, RA-3.\n(1) LOCATION OF SYSTEM COMPONENTS | FACILITY SITE\n[Withdrawn: Moved to PE-23.]\nReferences: None.\nPE-19 INFORMATION LEAKAGE\nControl: Protect the system from information leakage due to electromagnetic signals\nemanations.\nDiscussion: Information leakage is the intentional or unintentional release of data or information\nto an untrusted environment from electromagnetic signals emanations. The security categories\nCHAPTER THREE PAGE 191"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

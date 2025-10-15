@@ -1,0 +1,23 @@
+{
+  "section_name": "3.3 AUDIT AND ACCOUNTABILITY",
+  "selected_subsections": [
+    {
+      "name": "AU-2 EVENT LOGGING",
+      "control_id": "AU-2_EVENT_LOGGING",
+      "content": "Control folder: AU-2_EVENT_LOGGING"
+    }
+  ],
+  "copied_controls": [
+    {
+      "control_id": "AU-2_EVENT_LOGGING",
+      "name": "AU-2 EVENT LOGGING",
+      "source_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\main_default\\extracted_sections\\sections\\017-3_3_AUDIT_AND_ACCOUNTABILITY\\extracted_controls\\AU-2_EVENT_LOGGING",
+      "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.3_AUDIT_AND_ACCOUNTABILITY\\AU-2_EVENT_LOGGING"
+    }
+  ],
+  "copied_at": "2025-08-31T01:05:02.358690",
+  "user_id": "1",
+  "task_id": "default_1756582489",
+  "source_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\main_default\\extracted_sections\\sections\\017-3_3_AUDIT_AND_ACCOUNTABILITY",
+  "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.3_AUDIT_AND_ACCOUNTABILITY"
+}

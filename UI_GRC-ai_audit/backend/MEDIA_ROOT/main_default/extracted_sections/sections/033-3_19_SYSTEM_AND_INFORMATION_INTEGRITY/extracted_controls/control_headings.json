@@ -1,0 +1,333 @@
+{
+    "control_headings": [
+        {
+            "control_code": "SI-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "SI-2",
+            "control_title": "FLAW REMEDIATION",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "SI-3",
+            "control_title": "MALICIOUS CODE PROTECTION",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "SI-4",
+            "control_title": "SYSTEM MONITORING",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "SI-6",
+            "control_title": "SECURITY AND PRIVACY FUNCTION VERIFICATION",
+            "font_size": "text_extraction",
+            "start_page": 13
+        },
+        {
+            "control_code": "SI-8",
+            "control_title": "SPAM PROTECTION",
+            "font_size": 11.0,
+            "start_page": 17
+        },
+        {
+            "control_code": "SI-9",
+            "control_title": "INFORMATION INPUT RESTRICTIONS",
+            "font_size": 11.0,
+            "start_page": 18
+        },
+        {
+            "control_code": "SI-10",
+            "control_title": "INFORMATION INPUT VALIDATION",
+            "font_size": "text_extraction",
+            "start_page": 18
+        },
+        {
+            "control_code": "SI-11",
+            "control_title": "ERROR HANDLING",
+            "font_size": 11.0,
+            "start_page": 20
+        },
+        {
+            "control_code": "SI-12",
+            "control_title": "INFORMATION MANAGEMENT AND RETENTION",
+            "font_size": "text_extraction",
+            "start_page": 20
+        },
+        {
+            "control_code": "SI-13",
+            "control_title": "PREDICTABLE FAILURE PREVENTION",
+            "font_size": "text_extraction",
+            "start_page": 22
+        },
+        {
+            "control_code": "SI-14",
+            "control_title": "NON-PERSISTENCE",
+            "font_size": "text_extraction",
+            "start_page": 23
+        },
+        {
+            "control_code": "SI-15",
+            "control_title": "INFORMATION OUTPUT FILTERING",
+            "font_size": 11.0,
+            "start_page": 24
+        },
+        {
+            "control_code": "SI-16",
+            "control_title": "MEMORY PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 24
+        },
+        {
+            "control_code": "SI-17",
+            "control_title": "FAIL-SAFE PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 25
+        },
+        {
+            "control_code": "SI-18",
+            "control_title": "PERSONALLY IDENTIFIABLE INFORMATION QUALITY OPERATIONS",
+            "font_size": "text_extraction",
+            "start_page": 25
+        },
+        {
+            "control_code": "SI-19",
+            "control_title": "DE-IDENTIFICATION",
+            "font_size": "text_extraction",
+            "start_page": 27
+        },
+        {
+            "control_code": "SI-20",
+            "control_title": "TAINTING",
+            "font_size": 11.0,
+            "start_page": 29
+        },
+        {
+            "control_code": "SI-21",
+            "control_title": "INFORMATION REFRESH",
+            "font_size": 11.0,
+            "start_page": 30
+        },
+        {
+            "control_code": "SI-22",
+            "control_title": "INFORMATION DIVERSITY",
+            "font_size": "text_extraction",
+            "start_page": 30
+        },
+        {
+            "control_code": "SI-23",
+            "control_title": "INFORMATION FRAGMENTATION",
+            "font_size": "text_extraction",
+            "start_page": 30
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "SI-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "SI-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "SI-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "SI-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-1"
+            ]
+        },
+        {
+            "control_code": "SI-2",
+            "control_title": "FLAW REMEDIATION",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "SI-2_FLAW_REMEDIATION",
+            "pdf_file": "SI-2_FLAW_REMEDIATION.pdf",
+            "json_file": "SI-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-2"
+            ]
+        },
+        {
+            "control_code": "SI-3",
+            "control_title": "MALICIOUS CODE PROTECTION",
+            "start_page": 3,
+            "end_page": 4,
+            "folder_name": "SI-3_MALICIOUS_CODE_PROTECTION",
+            "pdf_file": "SI-3_MALICIOUS_CODE_PROTECTION.pdf",
+            "json_file": "SI-3_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SI-3"
+            ]
+        },
+        {
+            "control_code": "SI-4",
+            "control_title": "SYSTEM MONITORING",
+            "start_page": 5,
+            "end_page": 12,
+            "folder_name": "SI-4_SYSTEM_MONITORING",
+            "pdf_file": "SI-4_SYSTEM_MONITORING.pdf",
+            "json_file": "SI-4_content.json",
+            "total_pages_in_section": 8,
+            "controls_in_section": [
+                "SI-4"
+            ]
+        },
+        {
+            "control_code": "SI-6",
+            "control_title": "SECURITY AND PRIVACY FUNCTION VERIFICATION",
+            "start_page": 13,
+            "end_page": 16,
+            "folder_name": "SI-6_SECURITY_AND_PRIVACY_FUNCTION_VERIFICATION",
+            "pdf_file": "SI-6_SECURITY_AND_PRIVACY_FUNCTION_VERIFICATION.pdf",
+            "json_file": "SI-6_content.json",
+            "total_pages_in_section": 4,
+            "controls_in_section": [
+                "SI-6"
+            ]
+        },
+        {
+            "control_code": "SI-8",
+            "control_title": "SPAM PROTECTION",
+            "start_page": 17,
+            "end_page": 17,
+            "folder_name": "SI-8_SPAM_PROTECTION",
+            "pdf_file": "SI-8_SPAM_PROTECTION.pdf",
+            "json_file": "SI-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-8"
+            ]
+        },
+        {
+            "control_code": "SI-9",
+            "control_title": "INFORMATION INPUT RESTRICTIONS",
+            "start_page": 18,
+            "end_page": 19,
+            "folder_name": "SI-9_INFORMATION_INPUT_RESTRICTIONS",
+            "pdf_file": "SI-9_INFORMATION_INPUT_RESTRICTIONS.pdf",
+            "json_file": "SI-9_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SI-9",
+                "SI-10"
+            ]
+        },
+        {
+            "control_code": "SI-11",
+            "control_title": "ERROR HANDLING",
+            "start_page": 20,
+            "end_page": 21,
+            "folder_name": "SI-11_ERROR_HANDLING",
+            "pdf_file": "SI-11_ERROR_HANDLING.pdf",
+            "json_file": "SI-11_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SI-11",
+                "SI-12"
+            ]
+        },
+        {
+            "control_code": "SI-13",
+            "control_title": "PREDICTABLE FAILURE PREVENTION",
+            "start_page": 22,
+            "end_page": 22,
+            "folder_name": "SI-13_PREDICTABLE_FAILURE_PREVENTION",
+            "pdf_file": "SI-13_PREDICTABLE_FAILURE_PREVENTION.pdf",
+            "json_file": "SI-13_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-13"
+            ]
+        },
+        {
+            "control_code": "SI-14",
+            "control_title": "NON-PERSISTENCE",
+            "start_page": 23,
+            "end_page": 23,
+            "folder_name": "SI-14_NON_PERSISTENCE",
+            "pdf_file": "SI-14_NON_PERSISTENCE.pdf",
+            "json_file": "SI-14_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-14"
+            ]
+        },
+        {
+            "control_code": "SI-15",
+            "control_title": "INFORMATION OUTPUT FILTERING",
+            "start_page": 24,
+            "end_page": 24,
+            "folder_name": "SI-15_INFORMATION_OUTPUT_FILTERING",
+            "pdf_file": "SI-15_INFORMATION_OUTPUT_FILTERING.pdf",
+            "json_file": "SI-15_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-15",
+                "SI-16"
+            ]
+        },
+        {
+            "control_code": "SI-17",
+            "control_title": "FAIL-SAFE PROCEDURES",
+            "start_page": 25,
+            "end_page": 26,
+            "folder_name": "SI-17_FAIL_SAFE_PROCEDURES",
+            "pdf_file": "SI-17_FAIL_SAFE_PROCEDURES.pdf",
+            "json_file": "SI-17_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SI-17",
+                "SI-18"
+            ]
+        },
+        {
+            "control_code": "SI-19",
+            "control_title": "DE-IDENTIFICATION",
+            "start_page": 27,
+            "end_page": 28,
+            "folder_name": "SI-19_DE_IDENTIFICATION",
+            "pdf_file": "SI-19_DE_IDENTIFICATION.pdf",
+            "json_file": "SI-19_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SI-19"
+            ]
+        },
+        {
+            "control_code": "SI-20",
+            "control_title": "TAINTING",
+            "start_page": 29,
+            "end_page": 29,
+            "folder_name": "SI-20_TAINTING",
+            "pdf_file": "SI-20_TAINTING.pdf",
+            "json_file": "SI-20_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SI-20"
+            ]
+        },
+        {
+            "control_code": "SI-21",
+            "control_title": "INFORMATION REFRESH",
+            "start_page": 30,
+            "end_page": 31,
+            "folder_name": "SI-21_INFORMATION_REFRESH",
+            "pdf_file": "SI-21_INFORMATION_REFRESH.pdf",
+            "json_file": "SI-21_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SI-21",
+                "SI-22",
+                "SI-23"
+            ]
+        }
+    ]
+}

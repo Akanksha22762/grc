@@ -1,0 +1,27 @@
+PDF Sections Extracted:
+==================================================
+
+Control: AT-1 - POLICY AND PROCEDURES
+Folder: AT-1_POLICY_AND_PROCEDURES/
+PDF File: AT-1_POLICY_AND_PROCEDURES.pdf
+JSON File: AT-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: AT-2 - LITERACY TRAINING AND AWARENESS
+Folder: AT-2_LITERACY_TRAINING_AND_AWARENESS/
+PDF File: AT-2_LITERACY_TRAINING_AND_AWARENESS.pdf
+JSON File: AT-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: AT-3 - ROLE-BASED TRAINING
+Folder: AT-3_ROLE_BASED_TRAINING/
+PDF File: AT-3_ROLE_BASED_TRAINING.pdf
+JSON File: AT-3_content.json
+Pages: 4-5 (2 pages)
+------------------------------
+Control: AT-4 - TRAINING RECORDS
+Folder: AT-4_TRAINING_RECORDS/
+PDF File: AT-4_TRAINING_RECORDS.pdf
+JSON File: AT-4_content.json
+Pages: 6-6 (1 pages)
+------------------------------

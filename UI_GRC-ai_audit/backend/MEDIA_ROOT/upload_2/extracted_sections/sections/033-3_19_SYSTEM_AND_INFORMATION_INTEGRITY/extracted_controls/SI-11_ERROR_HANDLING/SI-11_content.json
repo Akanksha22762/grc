@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "SI-11",
+        "control_title": "ERROR HANDLING",
+        "start_page": 20,
+        "end_page": 21,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "SI-11",
+            "SI-12"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-11",
+                "control_title": "ERROR HANDLING",
+                "font_size": 11.0,
+                "start_page": 20
+            },
+            {
+                "control_code": "SI-12",
+                "control_title": "INFORMATION MANAGEMENT AND RETENTION",
+                "font_size": "text_extraction",
+                "start_page": 20
+            }
+        ]
+    },
+    "pdf_file": "SI-11_ERROR_HANDLING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nconstruction of invalid input. The invalid inputs are those related to the information inputs\ndefined by the organization in the base control (SI-10).\nRelated Controls: None.\n(5) INFORMATION INPUT VALIDATION | RESTRICT INPUTS TO TRUSTED SOURCES AND APPROVED\nFORMATS\nRestrict the use of information inputs to [Assignment: organization-defined trusted\nsources] and/or [Assignment: organization-defined formats].\nDiscussion: Restricting the use of inputs to trusted sources and in trusted formats applies\nthe concept of authorized or permitted software to information inputs. Specifying known\ntrusted sources for information inputs and acceptable formats for such inputs can reduce\nthe probability of malicious activity. The information inputs are those defined by the\norganization in the base control (SI-10). This\nRelated Controls: AC-3, AC-6.\npublication\n(6) INFORMATION INPUT VALIDATION | INJECTION PREVENTION\nPrevent untrusted data injections.\nDiscussion: Untrusted data injections may be prevented using a parameterized interface or is\noutput escaping (output encoding). Parameterized interfaces separate data from code so available\nthat injections of malicious or unintended data cannot change the semantics of commands\nbeing sent. Output escaping uses specified characters to inform the interpreter’s parser\nwhether data is trusted. Prevention of untrusted data injections are with respect to the free\ninformation inputs defined by the organization in the base control (SI-10).\nof\nRelated Controls: AC-3, AC-6. charge\nReferences: [OMB A-130].\nfrom:\nSI-11 ERROR HANDLING\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl:\na. Generate error messages that provide information necessary for corrective actions without\nrevealing information that could be exploited; and\nb. Reveal error messages only to [Assignment: organization-defined personnel or roles].\nDiscussion: Organizations consider the structure and content of error messages. The extent to\nwhich systems can handle error conditions is guided and informed by organizational policy and\noperational requirements. Exploitable information includes stack traces and implementation\ndetails; erroneous logon attempts with passwords mistakenly entered as the username; mission\nor business information that can be derived from, if not stated explicitly by, the information\nrecorded; and personally identifiable information, such as account numbers, social security\nnumbers, and credit card numbers. Error messages may also provide a covert channel for\ntransmitting information.\nRelated Controls: AU-2, AU-3, SC-31, SI-2, SI-15.\nControl Enhancements: None.\nReferences: None.\nSI-12 INFORMATION MANAGEMENT AND RETENTION\nControl: Manage and retain information within the system and information output from the\nsystem in accordance with applicable laws, executive orders, directives, regulations, policies,\nstandards, guidelines and operational requirements.\nCHAPTER THREE PAGE 351"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: Information management and retention requirements cover the full life cycle of\ninformation, in some cases extending beyond system disposal. Information to be retained may\nalso include policies, procedures, plans, reports, data output from control implementation, and\nother types of administrative information. The National Archives and Records Administration\n(NARA) provides federal policy and guidance on records retention and schedules. If organizations\nhave a records management office, consider coordinating with records management personnel.\nRecords produced from the output of implemented controls that may require management and\nretention include, but are not limited to: All XX-1, AC-6(9), AT-4, AU-12, CA-2, CA-3, CA-5, CA-6,\nCA-7, CA-8, CA-9, CM-2, CM-3, CM-4, CM-6, CM-8, CM-9, CM-12, CM-13, CP-2, IR-6, IR-8, MA-2,\nMA-4, PE-2, PE-8, PE-16, PE-17, PL-2, PL-4, PL-7, PL-8, PM-5, PM-8, PM-9, PM-18, PM-21, PM-27,\nPM-28, PM-30, PM-31, PS-2, PS-6, PS-7, PT-2, PT-3, PT-7, RA-2, RA-3, RA-5, RA-8, SA-4, SA-5, SA-8,\nSA-10, SI-4, SR-2, SR-4, SR-8.\nRelated Controls: All XX-1 Controls, AC-16, AU-5, AU-11, CA-2, CA-3, CA-5, CA-6, CA-7, CA-9, CM- This\n5, CM-9, CP-2, IR-8, MP-2, MP-3, MP-4, MP-6, PL-2, PL-4, PM-4, PM-8, PM-9, PS-2, PS-6, PT-2, PT-\npublication\n3, RA-2, RA-3, SA-5, SA-8, SR-2.\nControl Enhancements:\n(1) INFORMATION MANAGEMENT AND RETENTION | LIMIT PERSONALLY IDENTIFIABLE INFORMATION\nis\nELEMENTS available\nLimit personally identifiable information being processed in the information life cycle to\nthe following elements of personally identifiable information: [Assignment: organization-\ndefined elements of personally identifiable information]. free\nDiscussion: Limiting the use of personally identifiable information throughout the of\ninformation life cycle when the information is not needed for operational purposes helps to charge\nreduce the level of privacy risk created by a system. The information life cycle includes\ninformation creation, collection, use, processing, storage, maintenance, dissemination,\nfrom:\ndisclosure, and disposition. Risk assessments as well as applicable laws, regulations, and\npolicies can provide useful inputs to determining which elements of personally identifiable https://doi.org/10.6028/NIST.SP.800-53r5\ninformation may create risk.\nRelated Controls: PM-25.\n(2) INFORMATION MANAGEMENT AND RETENTION | MINIMIZE PERSONALLY IDENTIFIABLE\nINFORMATION IN TESTING, TRAINING, AND RESEARCH\nUse the following techniques to minimize the use of personally identifiable information for\nresearch, testing, or training: [Assignment: organization-defined techniques].\nDiscussion: Organizations can minimize the risk to an individual’s privacy by employing\ntechniques such as de-identification or synthetic data. Limiting the use of personally\nidentifiable information throughout the information life cycle when the information is not\nneeded for research, testing, or training helps reduce the level of privacy risk created by a\nsystem. Risk assessments as well as applicable laws, regulations, and policies can provide\nuseful inputs to determining the techniques to use and when to use them.\nRelated Controls: PM-22, PM-25, SI-19.\n(3) INFORMATION MANAGEMENT AND RETENTION | INFORMATION DISPOSAL\nUse the following techniques to dispose of, destroy, or erase information following the\nretention period: [Assignment: organization-defined techniques].\nDiscussion: Organizations can minimize both security and privacy risks by disposing of\ninformation when it is no longer needed. The disposal or destruction of information applies\nto originals as well as copies and archived records, including system logs that may contain\npersonally identifiable information.\nCHAPTER THREE PAGE 352"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 2
+    }
+}

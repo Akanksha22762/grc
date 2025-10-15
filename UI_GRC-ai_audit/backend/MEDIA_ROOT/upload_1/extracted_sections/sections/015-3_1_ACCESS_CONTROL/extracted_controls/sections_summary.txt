@@ -1,0 +1,99 @@
+PDF Sections Extracted:
+==================================================
+
+Control: AC-1 - POLICY AND PROCEDURES
+Folder: AC-1_POLICY_AND_PROCEDURES/
+PDF File: AC-1_POLICY_AND_PROCEDURES.pdf
+JSON File: AC-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: AC-2 - ACCOUNT MANAGEMENT
+Folder: AC-2_ACCOUNT_MANAGEMENT/
+PDF File: AC-2_ACCOUNT_MANAGEMENT.pdf
+JSON File: AC-2_content.json
+Pages: 2-10 (9 pages)
+------------------------------
+Control: AC-4 - INFORMATION FLOW ENFORCEMENT
+Folder: AC-4_INFORMATION_FLOW_ENFORCEMENT/
+PDF File: AC-4_INFORMATION_FLOW_ENFORCEMENT.pdf
+JSON File: AC-4_content.json
+Pages: 11-18 (8 pages)
+------------------------------
+Control: AC-5 - SEPARATION OF DUTIES
+Folder: AC-5_SEPARATION_OF_DUTIES/
+PDF File: AC-5_SEPARATION_OF_DUTIES.pdf
+JSON File: AC-5_content.json
+Pages: 19-21 (3 pages)
+------------------------------
+Control: AC-7 - UNSUCCESSFUL LOGON ATTEMPTS
+Folder: AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS/
+PDF File: AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS.pdf
+JSON File: AC-7_content.json
+Pages: 22-22 (1 pages)
+------------------------------
+Control: AC-8 - SYSTEM USE NOTIFICATION
+Folder: AC-8_SYSTEM_USE_NOTIFICATION/
+PDF File: AC-8_SYSTEM_USE_NOTIFICATION.pdf
+JSON File: AC-8_content.json
+Pages: 23-23 (1 pages)
+------------------------------
+Control: AC-9 - PREVIOUS LOGON NOTIFICATION
+Folder: AC-9_PREVIOUS_LOGON_NOTIFICATION/
+PDF File: AC-9_PREVIOUS_LOGON_NOTIFICATION.pdf
+JSON File: AC-9_content.json
+Pages: 24-24 (1 pages)
+------------------------------
+Control: AC-10 - CONCURRENT SESSION CONTROL
+Folder: AC-10_CONCURRENT_SESSION_CONTROL/
+PDF File: AC-10_CONCURRENT_SESSION_CONTROL.pdf
+JSON File: AC-10_content.json
+Pages: 25-25 (1 pages)
+------------------------------
+Control: AC-12 - SESSION TERMINATION
+Folder: AC-12_SESSION_TERMINATION/
+PDF File: AC-12_SESSION_TERMINATION.pdf
+JSON File: AC-12_content.json
+Pages: 26-26 (1 pages)
+------------------------------
+Control: AC-13 - SUPERVISION AND REVIEW — ACCESS CONTROL
+Folder: AC-13_SUPERVISION_AND_REVIEW_ACCESS_CONTROL/
+PDF File: AC-13_SUPERVISION_AND_REVIEW_ACCESS_CONTROL.pdf
+JSON File: AC-13_content.json
+Pages: 27-30 (4 pages)
+------------------------------
+Control: AC-17 - REMOTE ACCESS
+Folder: AC-17_REMOTE_ACCESS/
+PDF File: AC-17_REMOTE_ACCESS.pdf
+JSON File: AC-17_content.json
+Pages: 31-33 (3 pages)
+------------------------------
+Control: AC-19 - ACCESS CONTROL FOR MOBILE DEVICES
+Folder: AC-19_ACCESS_CONTROL_FOR_MOBILE_DEVICES/
+PDF File: AC-19_ACCESS_CONTROL_FOR_MOBILE_DEVICES.pdf
+JSON File: AC-19_content.json
+Pages: 34-35 (2 pages)
+------------------------------
+Control: AC-20 - USE OF EXTERNAL SYSTEMS
+Folder: AC-20_USE_OF_EXTERNAL_SYSTEMS/
+PDF File: AC-20_USE_OF_EXTERNAL_SYSTEMS.pdf
+JSON File: AC-20_content.json
+Pages: 36-37 (2 pages)
+------------------------------
+Control: AC-21 - INFORMATION SHARING
+Folder: AC-21_INFORMATION_SHARING/
+PDF File: AC-21_INFORMATION_SHARING.pdf
+JSON File: AC-21_content.json
+Pages: 38-38 (1 pages)
+------------------------------
+Control: AC-22 - PUBLICLY ACCESSIBLE CONTENT
+Folder: AC-22_PUBLICLY_ACCESSIBLE_CONTENT/
+PDF File: AC-22_PUBLICLY_ACCESSIBLE_CONTENT.pdf
+JSON File: AC-22_content.json
+Pages: 39-40 (2 pages)
+------------------------------
+Control: AC-25 - REFERENCE MONITOR
+Folder: AC-25_REFERENCE_MONITOR/
+PDF File: AC-25_REFERENCE_MONITOR.pdf
+JSON File: AC-25_content.json
+Pages: 41-41 (1 pages)
+------------------------------

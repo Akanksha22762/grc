@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-1",
+        "control_title": "INFORMATION SECURITY PROGRAM PLAN",
+        "start_page": 1,
+        "end_page": 1,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-1"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-1",
+                "control_title": "INFORMATION SECURITY PROGRAM PLAN",
+                "font_size": 11.0,
+                "start_page": 1
+            }
+        ]
+    },
+    "pdf_file": "PM-1_INFORMATION_SECURITY_PROGRAM_PLAN.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n3.13 PROGRAM MANAGEMENT\nPROGRAM MANAGEMENT CONTROLS\n[FISMA], [PRIVACT], and [OMB A-130] require federal agencies to develop, implement, and\nprovide oversight for organization-wide information security and privacy programs to help\nensure the confidentiality, integrity, and availability of federal information processed, stored,\nand transmitted by federal information systems and to protect individual privacy. The program\nmanagement (PM) controls described in this section are implemented at the organization level\nand not directed at individual information systems. The PM controls have been designed to\nfacilitate organizational compliance with applicable federal laws, executive orders, directives,\nThis\npolicies, regulations, and standards. The controls are independent of [FIPS 200] impact levels\nand, therefore, are not associated with the control baselines described in [SP 800-53B]. publication\nOrganizations document program management controls in the information security and privacy\nprogram plans. The organization-wide information security program plan (see PM-1) and privacy\nprogram plan (see PM-18) supplement system security and privacy plans (see PL-2) developed\nis\nfor organizational information systems. Together, the system security and privacy plans for the available\nindividual information systems and the information security and privacy program plans cover\nthe totality of security and privacy controls employed by the organization.\nfree\nof\ncharge\nQuick link to Program Management Summary Table\nfrom:\nPM-1 INFORMATION SECURITY PROGRAM PLAN https://doi.org/10.6028/NIST.SP.800-53r5\nControl:\na. Develop and disseminate an organization-wide information security program plan that:\n1. Provides an overview of the requirements for the security program and a description of\nthe security program management controls and common controls in place or planned\nfor meeting those requirements;\n2. Includes the identification and assignment of roles, responsibilities, management\ncommitment, coordination among organizational entities, and compliance;\n3. Reflects the coordination among organizational entities responsible for information\nsecurity; and\n4. Is approved by a senior official with responsibility and accountability for the risk being\nincurred to organizational operations (including mission, functions, image, and\nreputation), organizational assets, individuals, other organizations, and the Nation;\nb. Review and update the organization-wide information security program plan [Assignment:\norganization-defined frequency] and following [Assignment: organization-defined events];\nand\nc. Protect the information security program plan from unauthorized disclosure and\nmodification.\nDiscussion: An information security program plan is a formal document that provides an\noverview of the security requirements for an organization-wide information security program\nCHAPTER THREE PAGE 203"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

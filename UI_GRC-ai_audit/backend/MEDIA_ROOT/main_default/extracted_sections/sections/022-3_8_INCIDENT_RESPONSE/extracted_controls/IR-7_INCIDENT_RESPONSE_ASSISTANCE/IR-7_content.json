@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "IR-7",
+        "control_title": "INCIDENT RESPONSE ASSISTANCE",
+        "start_page": 10,
+        "end_page": 10,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "IR-7",
+            "IR-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IR-7",
+                "control_title": "INCIDENT RESPONSE ASSISTANCE",
+                "font_size": "text_extraction",
+                "start_page": 10
+            },
+            {
+                "control_code": "IR-8",
+                "control_title": "INCIDENT RESPONSE PLAN",
+                "font_size": 11.0,
+                "start_page": 10
+            }
+        ]
+    },
+    "pdf_file": "IR-7_INCIDENT_RESPONSE_ASSISTANCE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nIR-7 INCIDENT RESPONSE ASSISTANCE\nControl: Provide an incident response support resource, integral to the organizational incident\nresponse capability, that offers advice and assistance to users of the system for the handling and\nreporting of incidents.\nDiscussion: Incident response support resources provided by organizations include help desks,\nassistance groups, automated ticketing systems to open and track incident response tickets, and\naccess to forensics services or consumer redress services, when required.\nRelated Controls: AT-2, AT-3, IR-4, IR-6, IR-8, PM-22, PM-26, SA-9, SI-18.\nControl Enhancements:\n(1) INCIDENT RESPONSE ASSISTANCE | AUTOMATION SUPPORT FOR AVAILABILITY OF INFORMATION AND\nSUPPORT This\nIncrease the availability of incident response information and support using [Assignment: publication\norganization-defined automated mechanisms].\nDiscussion: Automated mechanisms can provide a push or pull capability for users to obtain\nincident response assistance. For example, individuals may have access to a website to query\nis\nthe assistance capability, or the assistance capability can proactively send incident response\navailable\ninformation to users (general distribution or targeted) as part of increasing understanding of\ncurrent response capabilities and support.\nRelated Controls: None. free\n(2) INCIDENT RESPONSE ASSISTANCE | COORDINATION WITH EXTERNAL PROVIDERS of\ncharge\n(a) Establish a direct, cooperative relationship between its incident response capability\nand external providers of system protection capability; and\n(b) Identify organizational incident response team members to the external providers. from:\nDiscussion: External providers of a system protection capability include the Computer\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nNetwork Defense program within the U.S. Department of Defense. External providers help to\nprotect, monitor, analyze, detect, and respond to unauthorized activity within organizational\ninformation systems and networks. It may be beneficial to have agreements in place with\nexternal providers to clarify the roles and responsibilities of each party before an incident\noccurs.\nRelated Controls: None.\nReferences: [OMB A-130], [IR 7559].\nIR-8 INCIDENT RESPONSE PLAN\nControl:\na. Develop an incident response plan that:\n1. Provides the organization with a roadmap for implementing its incident response\ncapability;\n2. Describes the structure and organization of the incident response capability;\n3. Provides a high-level approach for how the incident response capability fits into the\noverall organization;\n4. Meets the unique requirements of the organization, which relate to mission, size,\nstructure, and functions;\n5. Defines reportable incidents;\nCHAPTER THREE PAGE 158"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\022-3_8_INCIDENT_RESPONSE\\3_8_INCIDENT_RESPONSE.pdf",
+        "total_pages_extracted": 1
+    }
+}

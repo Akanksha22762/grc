@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "SC-48",
+        "control_title": "SENSOR RELOCATION",
+        "start_page": 39,
+        "end_page": 39,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-48",
+            "SC-49",
+            "SC-50"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-48",
+                "control_title": "SENSOR RELOCATION",
+                "font_size": "text_extraction",
+                "start_page": 39
+            },
+            {
+                "control_code": "SC-49",
+                "control_title": "HARDWARE-ENFORCED SEPARATION AND POLICY ENFORCEMENT",
+                "font_size": 11.0,
+                "start_page": 39
+            },
+            {
+                "control_code": "SC-50",
+                "control_title": "SOFTWARE-ENFORCED SEPARATION AND POLICY ENFORCEMENT",
+                "font_size": "text_extraction",
+                "start_page": 39
+            }
+        ]
+    },
+    "pdf_file": "SC-48_SENSOR_RELOCATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nSC-48 SENSOR RELOCATION\nControl: Relocate [Assignment: organization-defined sensors and monitoring capabilities] to\n[Assignment: organization-defined locations] under the following conditions or circumstances:\n[Assignment: organization-defined conditions or circumstances].\nDiscussion: Adversaries may take various paths and use different approaches as they move\nlaterally through an organization (including its systems) to reach their target or as they attempt\nto exfiltrate information from the organization. The organization often only has a limited set of\nmonitoring and detection capabilities, and they may be focused on the critical or likely infiltration\nor exfiltration paths. By using communications paths that the organization typically does not\nmonitor, the adversary can increase its chances of achieving its desired goals. By relocating its\nsensors or monitoring capabilities to new locations, the organization can impede the adversary’s\nability to achieve its goals. The relocation of the sensors or monitoring capabilities might be done\nThis\nbased on threat information that the organization has acquired or randomly to confuse the\nadversary and make its lateral transition through the system or organization more challenging. publication\nRelated Controls: AU-2, SC-7, SI-4.\nControl Enhancements:\nis\n(1) SENSOR RELOCATION | DYNAMIC RELOCATION OF SENSORS OR MONITORING CAPABILITIES available\nDynamically relocate [Assignment: organization-defined sensors and monitoring\ncapabilities] to [Assignment: organization-defined locations] under the following\nconditions or circumstances: [Assignment: organization-defined conditions or free\ncircumstances].\nof\nDiscussion: None. charge\nRelated Controls: None.\nfrom:\nReferences: [SP 800-160-2].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nSC-49 HARDWARE-ENFORCED SEPARATION AND POLICY ENFORCEMENT\nControl: Implement hardware-enforced separation and policy enforcement mechanisms\nbetween [Assignment: organization-defined security domains].\nDiscussion: System owners may require additional strength of mechanism and robustness to\nensure domain separation and policy enforcement for specific types of threats and environments\nof operation. Hardware-enforced separation and policy enforcement provide greater strength of\nmechanism than software-enforced separation and policy enforcement.\nRelated Controls: AC-4, SA-8, SC-50.\nControl Enhancements: None.\nReferences: [SP 800-160-1].\nSC-50 SOFTWARE-ENFORCED SEPARATION AND POLICY ENFORCEMENT\nControl: Implement software-enforced separation and policy enforcement mechanisms between\n[Assignment: organization-defined security domains].\nDiscussion: System owners may require additional strength of mechanism to ensure domain\nseparation and policy enforcement for specific types of threats and environments of operation.\nRelated Controls: AC-3, AC-4, SA-8, SC-2, SC-3, SC-49.\nControl Enhancements: None.\nReferences: [SP 800-160-1].\nCHAPTER THREE PAGE 330"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "MA-7",
+        "control_title": "FIELD MAINTENANCE",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "MA-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "MA-7",
+                "control_title": "FIELD MAINTENANCE",
+                "font_size": 11.0,
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "MA-7_FIELD_MAINTENANCE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(3) TIMELY MAINTENANCE | AUTOMATED SUPPORT FOR PREDICTIVE MAINTENANCE\nTransfer predictive maintenance data to a maintenance management system using\n[Assignment: organization-defined automated mechanisms].\nDiscussion: A computerized maintenance management system maintains a database of\ninformation about the maintenance operations of organizations and automates the\nprocessing of equipment condition data to trigger maintenance planning, execution, and\nreporting.\nRelated Controls: None.\nReferences: None.\nMA-7 FIELD MAINTENANCE\nThis\nControl: Restrict or prohibit field maintenance on [Assignment: organization-defined systems or\nsystem components] to [Assignment: organization-defined trusted maintenance facilities].\npublication\nDiscussion: Field maintenance is the type of maintenance conducted on a system or system\ncomponent after the system or component has been deployed to a specific site (i.e., operational\nenvironment). In certain instances, field maintenance (i.e., local maintenance at the site) may not\nis\nbe executed with the same degree of rigor or with the same quality control checks as depot available\nmaintenance. For critical systems designated as such by the organization, it may be necessary to\nrestrict or prohibit field maintenance at the local site and require that such maintenance be\nconducted in trusted facilities with additional controls.\nfree\nRelated Controls: MA-2, MA-4, MA-5.\nof\ncharge\nControl Enhancements: None.\nReferences: None.\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 170"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\023-3_9_MAINTENANCE\\3_9_MAINTENANCE.pdf",
+        "total_pages_extracted": 1
+    }
+}

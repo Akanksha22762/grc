@@ -1,0 +1,69 @@
+PDF Sections Extracted:
+==================================================
+
+Control: AU-1 - POLICY AND PROCEDURES
+Folder: AU-1_POLICY_AND_PROCEDURES/
+PDF File: AU-1_POLICY_AND_PROCEDURES.pdf
+JSON File: AU-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: AU-2 - EVENT LOGGING
+Folder: AU-2_EVENT_LOGGING/
+PDF File: AU-2_EVENT_LOGGING.pdf
+JSON File: AU-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: AU-3 - CONTENT OF AUDIT RECORDS
+Folder: AU-3_CONTENT_OF_AUDIT_RECORDS/
+PDF File: AU-3_CONTENT_OF_AUDIT_RECORDS.pdf
+JSON File: AU-3_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: AU-4 - AUDIT LOG STORAGE CAPACITY
+Folder: AU-4_AUDIT_LOG_STORAGE_CAPACITY/
+PDF File: AU-4_AUDIT_LOG_STORAGE_CAPACITY.pdf
+JSON File: AU-4_content.json
+Pages: 4-7 (4 pages)
+------------------------------
+Control: AU-7 - AUDIT RECORD REDUCTION AND REPORT GENERATION
+Folder: AU-7_AUDIT_RECORD_REDUCTION_AND_REPORT_GENERATION/
+PDF File: AU-7_AUDIT_RECORD_REDUCTION_AND_REPORT_GENERATION.pdf
+JSON File: AU-7_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: AU-8 - TIME STAMPS
+Folder: AU-8_TIME_STAMPS/
+PDF File: AU-8_TIME_STAMPS.pdf
+JSON File: AU-8_content.json
+Pages: 9-9 (1 pages)
+------------------------------
+Control: AU-9 - PROTECTION OF AUDIT INFORMATION
+Folder: AU-9_PROTECTION_OF_AUDIT_INFORMATION/
+PDF File: AU-9_PROTECTION_OF_AUDIT_INFORMATION.pdf
+JSON File: AU-9_content.json
+Pages: 10-11 (2 pages)
+------------------------------
+Control: AU-10 - NON-REPUDIATION
+Folder: AU-10_NON_REPUDIATION/
+PDF File: AU-10_NON_REPUDIATION.pdf
+JSON File: AU-10_content.json
+Pages: 12-12 (1 pages)
+------------------------------
+Control: AU-11 - AUDIT RECORD RETENTION
+Folder: AU-11_AUDIT_RECORD_RETENTION/
+PDF File: AU-11_AUDIT_RECORD_RETENTION.pdf
+JSON File: AU-11_content.json
+Pages: 13-14 (2 pages)
+------------------------------
+Control: AU-13 - MONITORING FOR INFORMATION DISCLOSURE
+Folder: AU-13_MONITORING_FOR_INFORMATION_DISCLOSURE/
+PDF File: AU-13_MONITORING_FOR_INFORMATION_DISCLOSURE.pdf
+JSON File: AU-13_content.json
+Pages: 15-16 (2 pages)
+------------------------------
+Control: AU-15 - ALTERNATE AUDIT LOGGING CAPABILITY
+Folder: AU-15_ALTERNATE_AUDIT_LOGGING_CAPABILITY/
+PDF File: AU-15_ALTERNATE_AUDIT_LOGGING_CAPABILITY.pdf
+JSON File: AU-15_content.json
+Pages: 17-18 (2 pages)
+------------------------------

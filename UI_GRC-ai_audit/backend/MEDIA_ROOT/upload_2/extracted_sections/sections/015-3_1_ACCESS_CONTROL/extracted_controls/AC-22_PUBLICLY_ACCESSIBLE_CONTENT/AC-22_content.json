@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "AC-22",
+        "control_title": "PUBLICLY ACCESSIBLE CONTENT",
+        "start_page": 39,
+        "end_page": 40,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "AC-22",
+            "AC-23"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-22",
+                "control_title": "PUBLICLY ACCESSIBLE CONTENT",
+                "font_size": 11.0,
+                "start_page": 39
+            },
+            {
+                "control_code": "AC-23",
+                "control_title": "DATA MINING PROTECTION",
+                "font_size": "text_extraction",
+                "start_page": 39
+            }
+        ]
+    },
+    "pdf_file": "AC-22_PUBLICLY_ACCESSIBLE_CONTENT.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: None.\nReferences: [OMB A-130], [SP 800-150], [IR 8062].\nAC-22 PUBLICLY ACCESSIBLE CONTENT\nControl:\na. Designate individuals authorized to make information publicly accessible;\nb. Train authorized individuals to ensure that publicly accessible information does not contain\nnonpublic information;\nc. Review the proposed content of information prior to posting onto the publicly accessible\nsystem to ensure that nonpublic information is not included; and\nThis\nd. Review the content on the publicly accessible system for nonpublic information\n[Assignment: organization-defined frequency] and remove such information, if discovered. publication\nDiscussion: In accordance with applicable laws, executive orders, directives, policies, regulations,\nstandards, and guidelines, the public is not authorized to have access to nonpublic information,\nincluding information protected under the [PRIVACT] and proprietary information. Publicly\nis\naccessible content addresses systems that are controlled by the organization and accessible to available\nthe public, typically without identification or authentication. Posting information on non-\norganizational systems (e.g., non-organizational public websites, forums, and social media) is\ncovered by organizational policy. While organizations may have individuals who are responsible free\nfor developing and implementing policies about the information that can be made publicly\nof\naccessible, publicly accessible content addresses the management of the individuals who make\ncharge\nsuch information publicly accessible.\nRelated Controls: AC-3, AT-2, AT-3, AU-13.\nfrom:\nControl Enhancements: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReferences: [PRIVACT].\nAC-23 DATA MINING PROTECTION\nControl: Employ [Assignment: organization-defined data mining prevention and detection\ntechniques] for [Assignment: organization-defined data storage objects] to detect and protect\nagainst unauthorized data mining.\nDiscussion: Data mining is an analytical process that attempts to find correlations or patterns in\nlarge data sets for the purpose of data or knowledge discovery. Data storage objects include\ndatabase records and database fields. Sensitive information can be extracted from data mining\noperations. When information is personally identifiable information, it may lead to unanticipated\nrevelations about individuals and give rise to privacy risks. Prior to performing data mining\nactivities, organizations determine whether such activities are authorized. Organizations may be\nsubject to applicable laws, executive orders, directives, regulations, or policies that address data\nmining requirements. Organizational personnel consult with the senior agency official for privacy\nand legal counsel regarding such requirements.\nData mining prevention and detection techniques include limiting the number and frequency of\ndatabase queries to increase the work factor needed to determine the contents of databases,\nlimiting types of responses provided to database queries, applying differential privacy techniques\nor homomorphic encryption, and notifying personnel when atypical database queries or accesses\noccur. Data mining protection focuses on protecting information from data mining while such\ninformation resides in organizational data stores. In contrast, AU-13 focuses on monitoring for\norganizational information that may have been mined or otherwise obtained from data stores\nCHAPTER THREE PAGE 56"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nand is available as open-source information residing on external sites, such as social networking\nor social media websites.\n[EO 13587] requires the establishment of an insider threat program for deterring, detecting, and\nmitigating insider threats, including the safeguarding of sensitive information from exploitation,\ncompromise, or other unauthorized disclosure. Data mining protection requires organizations to\nidentify appropriate techniques to prevent and detect unnecessary or unauthorized data mining.\nData mining can be used by an insider to collect organizational information for the purpose of\nexfiltration.\nRelated Controls: PM-12, PT-2.\nControl Enhancements: None.\nReferences: [EO 13587].\nThis\nAC-24 ACCESS CONTROL DECISIONS publication\nControl: [Selection: Establish procedures; Implement mechanisms] to ensure [Assignment:\norganization-defined access control decisions] are applied to each access request prior to access\nenforcement.\nis\navailable\nDiscussion: Access control decisions (also known as authorization decisions) occur when\nauthorization information is applied to specific accesses. In contrast, access enforcement occurs\nwhen systems enforce access control decisions. While it is common to have access control\nfree\ndecisions and access enforcement implemented by the same entity, it is not required, and it is\nnot always an optimal implementation choice. For some architectures and distributed systems, of\ndifferent entities may make access control decisions and enforce access. charge\nRelated Controls: AC-2, AC-3.\nfrom:\nControl Enhancements:\n(1) ACCESS CONTROL DECISIONS | TRANSMIT ACCESS AUTHORIZATION INFORMATION https://doi.org/10.6028/NIST.SP.800-53r5\nTransmit [Assignment: organization-defined access authorization information] using\n[Assignment: organization-defined controls] to [Assignment: organization-defined\nsystems] that enforce access control decisions.\nDiscussion: Authorization processes and access control decisions may occur in separate\nparts of systems or in separate systems. In such instances, authorization information is\ntransmitted securely (e.g., using cryptographic mechanisms) so that timely access control\ndecisions can be enforced at the appropriate locations. To support the access control\ndecisions, it may be necessary to transmit as part of the access authorization information\nsupporting security and privacy attributes. This is because in distributed systems, there are\nvarious access control decisions that need to be made, and different entities make these\ndecisions in a serial fashion, each requiring those attributes to make the decisions.\nProtecting access authorization information ensures that such information cannot be\naltered, spoofed, or compromised during transmission.\nRelated Controls: AU-10.\n(2) ACCESS CONTROL DECISIONS | NO USER OR PROCESS IDENTITY\nEnforce access control decisions based on [Assignment: organization-defined security or\nprivacy attributes] that do not include the identity of the user or process acting on behalf\nof the user.\nDiscussion: In certain situations, it is important that access control decisions can be made\nwithout information regarding the identity of the users issuing the requests. These are\ngenerally instances where preserving individual privacy is of paramount importance. In other\nCHAPTER THREE PAGE 57"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 2
+    }
+}

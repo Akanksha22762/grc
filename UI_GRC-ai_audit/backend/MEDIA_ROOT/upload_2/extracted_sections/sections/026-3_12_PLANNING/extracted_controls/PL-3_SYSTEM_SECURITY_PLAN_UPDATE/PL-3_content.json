@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PL-3",
+        "control_title": "SYSTEM SECURITY PLAN UPDATE",
+        "start_page": 3,
+        "end_page": 3,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PL-3"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PL-3",
+                "control_title": "SYSTEM SECURITY PLAN UPDATE",
+                "font_size": 11.0,
+                "start_page": 3
+            }
+        ]
+    },
+    "pdf_file": "PL-3_SYSTEM_SECURITY_PLAN_UPDATE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nrelevant to organizations during the system development life cycle and the relationship between\nrequirements and controls.\nOrganizations may develop a single, integrated security and privacy plan or maintain separate\nplans. Security and privacy plans relate security and privacy requirements to a set of controls and\ncontrol enhancements. The plans describe how the controls and control enhancements meet the\nsecurity and privacy requirements but do not provide detailed, technical descriptions of the\ndesign or implementation of the controls and control enhancements. Security and privacy plans\ncontain sufficient information (including specifications of control parameter values for selection\nand assignment operations explicitly or by reference) to enable a design and implementation\nthat is unambiguously compliant with the intent of the plans and subsequent determinations of\nrisk to organizational operations and assets, individuals, other organizations, and the Nation if\nthe plan is implemented.\nThis\nSecurity and privacy plans need not be single documents. The plans can be a collection of various\ndocuments, including documents that already exist. Effective security and privacy plans make publication\nextensive use of references to policies, procedures, and additional documents, including design\nand implementation specifications where more detailed information can be obtained. The use of\nreferences helps reduce the documentation associated with security and privacy programs and\nmaintains the security- and privacy-related information in other established management and is\navailable\noperational areas, including enterprise architecture, system development life cycle, systems\nengineering, and acquisition. Security and privacy plans need not contain detailed contingency\nplan or incident response plan information but can instead provide—explicitly or by reference—\nfree\nsufficient information to define what needs to be accomplished by those plans.\nof\nSecurity- and privacy-related activities that may require coordination and planning with other\ncharge\nindividuals or groups within the organization include assessments, audits, inspections, hardware\nand software maintenance, acquisition and supply chain risk management, patch management,\nand contingency plan testing. Planning and coordination include emergency and nonemergency from:\n(i.e., planned or non-urgent unplanned) situations. The process defined by organizations to plan\nand coordinate security- and privacy-related activities can also be included in other documents, https://doi.org/10.6028/NIST.SP.800-53r5\nas appropriate.\nRelated Controls: AC-2, AC-6, AC-14, AC-17, AC-20, CA-2, CA-3, CA-7, CM-9, CM-13, CP-2, CP-4,\nIR-4, IR-8, MA-4, MA-5, MP-4, MP-5, PL-7, PL-8, PL-10, PL-11, PM-1, PM-7, PM-8, PM-9, PM-10,\nPM-11, RA-3, RA-8, RA-9, SA-5, SA-17, SA-22, SI-12, SR-2, SR-4.\nControl Enhancements:\n(1) SYSTEM SECURITY AND PRIVACY PLANS | CONCEPT OF OPERATIONS\n[Withdrawn: Incorporated into PL-7.]\n(2) SYSTEM SECURITY AND PRIVACY PLANS | FUNCTIONAL ARCHITECTURE\n[Withdrawn: Incorporated into PL-8.]\n(3) SYSTEM SECURITY AND PRIVACY PLANS | PLAN AND COORDINATE WITH OTHER ORGANIZATIONAL\nENTITIES\n[Withdrawn: Incorporated into PL-2.]\nReferences: [OMB A-130], [SP 800-18], [SP 800-37], [SP 800-160-1], [SP 800-160-2].\nPL-3 SYSTEM SECURITY PLAN UPDATE\n[Withdrawn: Incorporated into PL-2.]\nCHAPTER THREE PAGE 196"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\026-3_12_PLANNING\\3_12_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

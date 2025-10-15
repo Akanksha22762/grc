@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PT-7",
+        "control_title": "SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PT-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PT-7",
+                "control_title": "SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION",
+                "font_size": "text_extraction",
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "PT-7_SPECIFIC_CATEGORIES_OF_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nregulations include the specific name(s) of any system(s) of records that will be exempt, the\nspecific provisions of the [PRIVACT] from which the system(s) of records is to be exempted,\nthe reasons for the exemption, and an explanation for why the exemption is both necessary\nand appropriate.\nRelated Controls: None.\nReferences: [PRIVACT], [OMB A-108].\nPT-7 SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION\nControl: Apply [Assignment: organization-defined processing conditions] for specific categories of\npersonally identifiable information.\nDiscussion: Organizations apply any conditions or protections that may be necessary for specific\ncategories of personally identifiable information. These conditions may be required by laws, This\nexecutive orders, directives, regulations, policies, standards, or guidelines. The requirements may\npublication\nalso come from the results of privacy risk assessments that factor in contextual changes that may\nresult in an organizational determination that a particular category of personally identifiable\ninformation is particularly sensitive or raises particular privacy risks. Organizations consult with\nthe senior agency official for privacy and legal counsel regarding any protections that may be is\nnecessary. available\nRelated Controls: IR-9, PT-2, PT-3, RA-3.\nControl Enhancements: free\n(1) SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION | SOCIAL SECURITY NUMBERS of\ncharge\nWhen a system processes Social Security numbers:\n(a) Eliminate unnecessary collection, maintenance, and use of Social Security numbers,\nfrom:\nand explore alternatives to their use as a personal identifier;\n(b) Do not deny any individual any right, benefit, or privilege provided by law because of https://doi.org/10.6028/NIST.SP.800-53r5\nsuch individual’s refusal to disclose his or her Social Security number; and\n(c) Inform any individual who is asked to disclose his or her Social Security number\nwhether that disclosure is mandatory or voluntary, by what statutory or other\nauthority such number is solicited, and what uses will be made of it.\nDiscussion: Federal law and policy establish specific requirements for organizations’\nprocessing of Social Security numbers. Organizations take steps to eliminate unnecessary\nuses of Social Security numbers and other sensitive information and observe any particular\nrequirements that apply.\nRelated Controls: IA-4.\n(2) SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION | FIRST AMENDMENT\nINFORMATION\nProhibit the processing of information describing how any individual exercises rights\nguaranteed by the First Amendment unless expressly authorized by statute or by the\nindividual or unless pertinent to and within the scope of an authorized law enforcement\nactivity.\nDiscussion: The [PRIVACT] limits agencies’ ability to process information that describes how\nindividuals exercise rights guaranteed by the First Amendment. Organizations consult with\nthe senior agency official for privacy and legal counsel regarding these requirements.\nRelated Controls: None.\nReferences: [PRIVACT], [OMB A-130], [OMB A-108], [NARA CUI].\nCHAPTER THREE PAGE 236"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\029-3_15_PERSONALLY_IDENTIFIABLE_INFORMATION\\3_15_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+        "total_pages_extracted": 1
+    }
+}

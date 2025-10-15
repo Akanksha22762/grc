@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "IA-9",
+        "control_title": "SERVICE IDENTIFICATION AND AUTHENTICATION",
+        "start_page": 15,
+        "end_page": 15,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "IA-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IA-9",
+                "control_title": "SERVICE IDENTIFICATION AND AUTHENTICATION",
+                "font_size": "text_extraction",
+                "start_page": 15
+            }
+        ]
+    },
+    "pdf_file": "IA-9_SERVICE_IDENTIFICATION_AND_AUTHENTICATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(5) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | ACCEPTANCE OF PIV-I\nCREDENTIALS\nAccept and verify federated or PKI credentials that meet [Assignment: organization-\ndefined policy].\nDiscussion: Acceptance of PIV-I credentials can be implemented by PIV, PIV-I, and other\ncommercial or external identity providers. The acceptance and verification of PIV-I-compliant\ncredentials apply to both logical and physical access control systems. The acceptance and\nverification of PIV-I credentials address nonfederal issuers of identity cards that desire to\ninteroperate with United States Government PIV systems and that can be trusted by Federal\nGovernment-relying parties. The X.509 certificate policy for the Federal Bridge Certification\nAuthority (FBCA) addresses PIV-I requirements. The PIV-I card is commensurate with the PIV\ncredentials as defined in cited references. PIV-I credentials are the credentials issued by a\nPIV-I provider whose PIV-I certificate policy maps to the Federal Bridge PIV-I Certificate This\nPolicy. A PIV-I provider is cross-certified with the FBCA (directly or through another PKI\npublication\nbridge) with policies that have been mapped and approved as meeting the requirements of\nthe PIV-I policies defined in the FBCA certificate policy.\nRelated Controls: None.\nis\n(6) IDENTIFICATION AND AUTHENTICATION (NON-ORGANIZATIONAL USERS) | DISASSOCIABILITY available\nImplement the following measures to disassociate user attributes or identifier assertion\nrelationships among individuals, credential service providers, and relying parties:\n[Assignment: organization-defined measures]. free\nDiscussion: Federated identity solutions can create increased privacy risks due to the of\ntracking and profiling of individuals. Using identifier mapping tables or cryptographic charge\ntechniques to blind credential service providers and relying parties from each other or to\nmake identity attributes less visible to transmitting parties can reduce these privacy risks.\nfrom:\nRelated Controls: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReferences: [OMB A-130], [FED PKI], [FIPS 201-2], [SP 800-63-3], [SP 800-79-2], [SP 800-116], [IR\n8062].\nIA-9 SERVICE IDENTIFICATION AND AUTHENTICATION\nControl: Uniquely identify and authenticate [Assignment: organization-defined system services\nand applications] before establishing communications with devices, users, or other services or\napplications.\nDiscussion: Services that may require identification and authentication include web applications\nusing digital certificates or services or applications that query a database. Identification and\nauthentication methods for system services and applications include information or code signing,\nprovenance graphs, and electronic signatures that indicate the sources of services. Decisions\nregarding the validity of identification and authentication claims can be made by services\nseparate from the services acting on those decisions. This can occur in distributed system\narchitectures. In such situations, the identification and authentication decisions (instead of actual\nidentifiers and authentication data) are provided to the services that need to act on those\ndecisions.\nRelated Controls: IA-3, IA-4, IA-5, SC-8.\nControl Enhancements:\n(1) SERVICE IDENTIFICATION AND AUTHENTICATION | INFORMATION EXCHANGE\n[Withdrawn: Incorporated into IA-9.]\nCHAPTER THREE PAGE 145"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\021-3_7_IDENTIFICATION_AND_AUTHENTICATION\\3_7_IDENTIFICATION_AND_AUTHENTICATION.pdf",
+        "total_pages_extracted": 1
+    }
+}

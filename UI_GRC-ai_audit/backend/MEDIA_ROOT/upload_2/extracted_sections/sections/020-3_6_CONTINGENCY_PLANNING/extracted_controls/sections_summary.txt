@@ -1,0 +1,63 @@
+PDF Sections Extracted:
+==================================================
+
+Control: CP-1 - POLICY AND PROCEDURES
+Folder: CP-1_POLICY_AND_PROCEDURES/
+PDF File: CP-1_POLICY_AND_PROCEDURES.pdf
+JSON File: CP-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: CP-2 - CONTINGENCY PLAN
+Folder: CP-2_CONTINGENCY_PLAN/
+PDF File: CP-2_CONTINGENCY_PLAN.pdf
+JSON File: CP-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: CP-3 - CONTINGENCY TRAINING
+Folder: CP-3_CONTINGENCY_TRAINING/
+PDF File: CP-3_CONTINGENCY_TRAINING.pdf
+JSON File: CP-3_content.json
+Pages: 4-4 (1 pages)
+------------------------------
+Control: CP-4 - CONTINGENCY PLAN TESTING
+Folder: CP-4_CONTINGENCY_PLAN_TESTING/
+PDF File: CP-4_CONTINGENCY_PLAN_TESTING.pdf
+JSON File: CP-4_content.json
+Pages: 5-6 (2 pages)
+------------------------------
+Control: CP-5 - CONTINGENCY PLAN UPDATE
+Folder: CP-5_CONTINGENCY_PLAN_UPDATE/
+PDF File: CP-5_CONTINGENCY_PLAN_UPDATE.pdf
+JSON File: CP-5_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: CP-7 - ALTERNATE PROCESSING SITE
+Folder: CP-7_ALTERNATE_PROCESSING_SITE/
+PDF File: CP-7_ALTERNATE_PROCESSING_SITE.pdf
+JSON File: CP-7_content.json
+Pages: 8-9 (2 pages)
+------------------------------
+Control: CP-8 - TELECOMMUNICATIONS SERVICES
+Folder: CP-8_TELECOMMUNICATIONS_SERVICES/
+PDF File: CP-8_TELECOMMUNICATIONS_SERVICES.pdf
+JSON File: CP-8_content.json
+Pages: 10-10 (1 pages)
+------------------------------
+Control: CP-9 - SYSTEM BACKUP
+Folder: CP-9_SYSTEM_BACKUP/
+PDF File: CP-9_SYSTEM_BACKUP.pdf
+JSON File: CP-9_content.json
+Pages: 11-13 (3 pages)
+------------------------------
+Control: CP-10 - SYSTEM RECOVERY AND RECONSTITUTION
+Folder: CP-10_SYSTEM_RECOVERY_AND_RECONSTITUTION/
+PDF File: CP-10_SYSTEM_RECOVERY_AND_RECONSTITUTION.pdf
+JSON File: CP-10_content.json
+Pages: 14-14 (1 pages)
+------------------------------
+Control: CP-11 - ALTERNATE COMMUNICATIONS PROTOCOLS
+Folder: CP-11_ALTERNATE_COMMUNICATIONS_PROTOCOLS/
+PDF File: CP-11_ALTERNATE_COMMUNICATIONS_PROTOCOLS.pdf
+JSON File: CP-11_content.json
+Pages: 15-16 (2 pages)
+------------------------------

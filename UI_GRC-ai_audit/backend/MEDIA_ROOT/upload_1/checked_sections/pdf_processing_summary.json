@@ -1,0 +1,90 @@
+{
+  "user_id": "1",
+  "task_id": "default_1756582489",
+  "processed_at": "2025-08-31T01:05:03.497313",
+  "total_pdfs_found": 8,
+  "successful_extractions": 8,
+  "failed_extractions": [],
+  "processed_results": [
+    {
+      "pdf_file": "AC-10_CONCURRENT_SESSION_CONTROL.pdf",
+      "pdf_path": "3.1_ACCESS_CONTROL\\AC-10_CONCURRENT_SESSION_CONTROL\\AC-10_CONCURRENT_SESSION_CONTROL.pdf",
+      "output_file": "3.1_ACCESS_CONTROL\\AC-10_CONCURRENT_SESSION_CONTROL\\AC-10_CONCURRENT_SESSION_CONTROL_extracted.json",
+      "restructured_file": "3.1_ACCESS_CONTROL\\AC-10_CONCURRENT_SESSION_CONTROL\\AC-10_CONCURRENT_SESSION_CONTROL_restructured.json",
+      "families_count": 1,
+      "total_controls": 2,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AC-5_SEPARATION_OF_DUTIES.pdf",
+      "pdf_path": "3.1_ACCESS_CONTROL\\AC-5_SEPARATION_OF_DUTIES\\AC-5_SEPARATION_OF_DUTIES.pdf",
+      "output_file": "3.1_ACCESS_CONTROL\\AC-5_SEPARATION_OF_DUTIES\\AC-5_SEPARATION_OF_DUTIES_extracted.json",
+      "restructured_file": "3.1_ACCESS_CONTROL\\AC-5_SEPARATION_OF_DUTIES\\AC-5_SEPARATION_OF_DUTIES_restructured.json",
+      "families_count": 1,
+      "total_controls": 2,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS.pdf",
+      "pdf_path": "3.1_ACCESS_CONTROL\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS.pdf",
+      "output_file": "3.1_ACCESS_CONTROL\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS_extracted.json",
+      "restructured_file": "3.1_ACCESS_CONTROL\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS_restructured.json",
+      "families_count": 1,
+      "total_controls": 1,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AT-2_LITERACY_TRAINING_AND_AWARENESS.pdf",
+      "pdf_path": "3.2_AWARENESS_AND_TRAINING\\AT-2_LITERACY_TRAINING_AND_AWARENESS\\AT-2_LITERACY_TRAINING_AND_AWARENESS.pdf",
+      "output_file": "3.2_AWARENESS_AND_TRAINING\\AT-2_LITERACY_TRAINING_AND_AWARENESS\\AT-2_LITERACY_TRAINING_AND_AWARENESS_extracted.json",
+      "restructured_file": "3.2_AWARENESS_AND_TRAINING\\AT-2_LITERACY_TRAINING_AND_AWARENESS\\AT-2_LITERACY_TRAINING_AND_AWARENESS_restructured.json",
+      "families_count": 1,
+      "total_controls": 1,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AT-3_ROLE_BASED_TRAINING.pdf",
+      "pdf_path": "3.2_AWARENESS_AND_TRAINING\\AT-3_ROLE_BASED_TRAINING\\AT-3_ROLE_BASED_TRAINING.pdf",
+      "output_file": "3.2_AWARENESS_AND_TRAINING\\AT-3_ROLE_BASED_TRAINING\\AT-3_ROLE_BASED_TRAINING_extracted.json",
+      "restructured_file": "3.2_AWARENESS_AND_TRAINING\\AT-3_ROLE_BASED_TRAINING\\AT-3_ROLE_BASED_TRAINING_restructured.json",
+      "families_count": 1,
+      "total_controls": 1,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AT-4_TRAINING_RECORDS.pdf",
+      "pdf_path": "3.2_AWARENESS_AND_TRAINING\\AT-4_TRAINING_RECORDS\\AT-4_TRAINING_RECORDS.pdf",
+      "output_file": "3.2_AWARENESS_AND_TRAINING\\AT-4_TRAINING_RECORDS\\AT-4_TRAINING_RECORDS_extracted.json",
+      "restructured_file": "3.2_AWARENESS_AND_TRAINING\\AT-4_TRAINING_RECORDS\\AT-4_TRAINING_RECORDS_restructured.json",
+      "families_count": 1,
+      "total_controls": 2,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AU-1_POLICY_AND_PROCEDURES.pdf",
+      "pdf_path": "3.3_AUDIT_AND_ACCOUNTABILITY\\AU-1_POLICY_AND_PROCEDURES\\AU-1_POLICY_AND_PROCEDURES.pdf",
+      "output_file": "3.3_AUDIT_AND_ACCOUNTABILITY\\AU-1_POLICY_AND_PROCEDURES\\AU-1_POLICY_AND_PROCEDURES_extracted.json",
+      "restructured_file": "3.3_AUDIT_AND_ACCOUNTABILITY\\AU-1_POLICY_AND_PROCEDURES\\AU-1_POLICY_AND_PROCEDURES_restructured.json",
+      "families_count": 1,
+      "total_controls": 1,
+      "extraction_success": true,
+      "restructuring_success": true
+    },
+    {
+      "pdf_file": "AU-2_EVENT_LOGGING.pdf",
+      "pdf_path": "3.3_AUDIT_AND_ACCOUNTABILITY\\AU-2_EVENT_LOGGING\\AU-2_EVENT_LOGGING.pdf",
+      "output_file": "3.3_AUDIT_AND_ACCOUNTABILITY\\AU-2_EVENT_LOGGING\\AU-2_EVENT_LOGGING_extracted.json",
+      "restructured_file": "3.3_AUDIT_AND_ACCOUNTABILITY\\AU-2_EVENT_LOGGING\\AU-2_EVENT_LOGGING_restructured.json",
+      "families_count": 1,
+      "total_controls": 1,
+      "extraction_success": true,
+      "restructuring_success": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-4",
+        "control_title": "INFORMATION IN SHARED SYSTEM RESOURCES",
+        "start_page": 4,
+        "end_page": 4,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-4"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-4",
+                "control_title": "INFORMATION IN SHARED SYSTEM RESOURCES",
+                "font_size": "text_extraction",
+                "start_page": 4
+            }
+        ]
+    },
+    "pdf_file": "SC-4_INFORMATION_IN_SHARED_SYSTEM_RESOURCES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nminimization, and modular decomposition to reduce and manage complexity. This produces\nsoftware modules that are highly cohesive and loosely coupled.\nRelated Controls: None.\n(5) SECURITY FUNCTION ISOLATION | LAYERED STRUCTURES\nImplement security functions as a layered structure minimizing interactions between\nlayers of the design and avoiding any dependence by lower layers on the functionality or\ncorrectness of higher layers.\nDiscussion: The implementation of layered structures with minimized interactions among\nsecurity functions and non-looping layers (i.e., lower-layer functions do not depend on\nhigher-layer functions) enables the isolation of security functions and the management of\ncomplexity.\nRelated Controls: None. This\nReferences: None. publication\nSC-4 INFORMATION IN SHARED SYSTEM RESOURCES\nControl: Prevent unauthorized and unintended information transfer via shared system\nis\nresources. available\nDiscussion: Preventing unauthorized and unintended information transfer via shared system\nresources stops information produced by the actions of prior users or roles (or the actions of\nfree\nprocesses acting on behalf of prior users or roles) from being available to current users or roles\n(or current processes acting on behalf of current users or roles) that obtain access to shared of\nsystem resources after those resources have been released back to the system. Information in charge\nshared system resources also applies to encrypted representations of information. In other\ncontexts, control of information in shared system resources is referred to as object reuse and\nfrom:\nresidual information protection. Information in shared system resources does not address\ninformation remanence, which refers to the residual representation of data that has been https://doi.org/10.6028/NIST.SP.800-53r5\nnominally deleted; covert channels (including storage and timing channels), where shared system\nresources are manipulated to violate information flow restrictions; or components within\nsystems for which there are only single users or roles.\nRelated Controls: AC-3, AC-4, SA-8.\nControl Enhancements:\n(1) INFORMATION IN SHARED SYSTEM RESOURCES | SECURITY LEVELS\n[Withdrawn: Incorporated into SC-4.]\n(2) INFORMATION IN SHARED SYSTEM RESOURCES | MULTILEVEL OR PERIODS PROCESSING\nPrevent unauthorized information transfer via shared resources in accordance with\n[Assignment: organization-defined procedures] when system processing explicitly switches\nbetween different information classification levels or security categories.\nDiscussion: Changes in processing levels can occur during multilevel or periods processing\nwith information at different classification levels or security categories. It can also occur\nduring serial reuse of hardware components at different classification levels. Organization-\ndefined procedures can include approved sanitization processes for electronically stored\ninformation.\nRelated Controls: None.\nReferences: None.\nCHAPTER THREE PAGE 295"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

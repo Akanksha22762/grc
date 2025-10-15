@@ -1,0 +1,51 @@
+PDF Sections Extracted:
+==================================================
+
+Control: PT-1 - POLICY AND PROCEDURES
+Folder: PT-1_POLICY_AND_PROCEDURES/
+PDF File: PT-1_POLICY_AND_PROCEDURES.pdf
+JSON File: PT-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: PT-2 - AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION
+Folder: PT-2_AUTHORITY_TO_PROCESS_PERSONALLY_IDENTIFIABLE_INFORMATION/
+PDF File: PT-2_AUTHORITY_TO_PROCESS_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf
+JSON File: PT-2_content.json
+Pages: 2-2 (1 pages)
+------------------------------
+Control: PT-3 - PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES
+Folder: PT-3_PERSONALLY_IDENTIFIABLE_INFORMATION_PROCESSING_PURPOSES/
+PDF File: PT-3_PERSONALLY_IDENTIFIABLE_INFORMATION_PROCESSING_PURPOSES.pdf
+JSON File: PT-3_content.json
+Pages: 3-3 (1 pages)
+------------------------------
+Control: PT-4 - CONSENT
+Folder: PT-4_CONSENT/
+PDF File: PT-4_CONSENT.pdf
+JSON File: PT-4_content.json
+Pages: 4-4 (1 pages)
+------------------------------
+Control: PT-5 - PRIVACY NOTICE
+Folder: PT-5_PRIVACY_NOTICE/
+PDF File: PT-5_PRIVACY_NOTICE.pdf
+JSON File: PT-5_content.json
+Pages: 5-6 (2 pages)
+------------------------------
+Control: PT-6 - SYSTEM OF RECORDS NOTICE
+Folder: PT-6_SYSTEM_OF_RECORDS_NOTICE/
+PDF File: PT-6_SYSTEM_OF_RECORDS_NOTICE.pdf
+JSON File: PT-6_content.json
+Pages: 7-7 (1 pages)
+------------------------------
+Control: PT-7 - SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION
+Folder: PT-7_SPECIFIC_CATEGORIES_OF_PERSONALLY_IDENTIFIABLE_INFORMATION/
+PDF File: PT-7_SPECIFIC_CATEGORIES_OF_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf
+JSON File: PT-7_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: PT-8 - COMPUTER MATCHING REQUIREMENTS
+Folder: PT-8_COMPUTER_MATCHING_REQUIREMENTS/
+PDF File: PT-8_COMPUTER_MATCHING_REQUIREMENTS.pdf
+JSON File: PT-8_content.json
+Pages: 9-9 (1 pages)
+------------------------------

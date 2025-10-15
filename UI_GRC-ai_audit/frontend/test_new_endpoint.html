@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test New API Endpoint</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <h1>Test New API Endpoint</h1>
+    <div id="result"></div>
+
+    <script>
+        async function testNewEndpoint() {
+            const resultDiv = document.getElementById('result');
+            
+            try {
+                // Test the new user-based endpoint
+                const response = await axios.get('http://localhost:8000/api/get-sections-by-user/1/');
+                
+                resultDiv.innerHTML = `
+                    <h2>✅ Success!</h2>
+                    <p><strong>Status:</strong> ${response.status}</p>
+                    <p><strong>User ID:</strong> ${response.data.userid}</p>
+                    <p><strong>Total Sections:</strong> ${response.data.total_sections}</p>
+                    <h3>Sections:</h3>
+                    <ul>
+                        ${response.data.sections.slice(0, 5).map(section => 
+                            `<li>${section.title}</li>`
+                        ).join('')}
+                        ${response.data.sections.length > 5 ? `<li>... and ${response.data.sections.length - 5} more</li>` : ''}
+                    </ul>
+                `;
+            } catch (error) {
+                resultDiv.innerHTML = `
+                    <h2>❌ Error!</h2>
+                    <p><strong>Status:</strong> ${error.response?.status || 'Unknown'}</p>
+                    <p><strong>Message:</strong> ${error.response?.data?.error || error.message}</p>
+                    <pre>${JSON.stringify(error.response?.data, null, 2)}</pre>
+                `;
+            }
+        }
+
+        // Run the test when page loads
+        testNewEndpoint();
+    </script>
+</body>
+</html>

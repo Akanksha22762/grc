@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SA-23",
+        "control_title": "SPECIALIZATION",
+        "start_page": 43,
+        "end_page": 43,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SA-23"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SA-23",
+                "control_title": "SPECIALIZATION",
+                "font_size": 11.0,
+                "start_page": 43
+            }
+        ]
+    },
+    "pdf_file": "SA-23_SPECIALIZATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nSA-23 SPECIALIZATION\nControl: Employ [Selection (one or more): design; modification; augmentation; reconfiguration]\non [Assignment: organization-defined systems or system components] supporting mission\nessential services or functions to increase the trustworthiness in those systems or components.\nDiscussion: It is often necessary for a system or system component that supports mission-\nessential services or functions to be enhanced to maximize the trustworthiness of the resource.\nSometimes this enhancement is done at the design level. In other instances, it is done post-\ndesign, either through modifications of the system in question or by augmenting the system with\nadditional components. For example, supplemental authentication or non-repudiation functions\nmay be added to the system to enhance the identity of critical resources to other resources that\ndepend on the organization-defined resources.\nRelated Controls: RA-9, SA-8. This\nControl Enhancements: None. publication\nReferences: [SP 800-160-1], [SP 800-160-2].\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 291"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\031-3_17_SYSTEM_AND_SERVICES_ACQUISITION\\3_17_SYSTEM_AND_SERVICES_ACQUISITION.pdf",
+        "total_pages_extracted": 1
+    }
+}

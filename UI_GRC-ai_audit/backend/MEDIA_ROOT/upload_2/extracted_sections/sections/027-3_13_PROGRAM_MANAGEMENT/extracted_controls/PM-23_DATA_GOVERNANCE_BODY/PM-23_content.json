@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PM-23",
+        "control_title": "DATA GOVERNANCE BODY",
+        "start_page": 14,
+        "end_page": 14,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-23",
+            "PM-24"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-23",
+                "control_title": "DATA GOVERNANCE BODY",
+                "font_size": 11.0,
+                "start_page": 14
+            },
+            {
+                "control_code": "PM-24",
+                "control_title": "DATA INTEGRITY BOARD",
+                "font_size": "text_extraction",
+                "start_page": 14
+            }
+        ]
+    },
+    "pdf_file": "PM-23_DATA_GOVERNANCE_BODY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nto record individual objections to the decisions, and a means of requesting reviews of the initial\ndeterminations.\nOrganizations notify individuals or their designated representatives when their personally\nidentifiable information is corrected or deleted to provide transparency and confirm the\ncompleted action. Due to the complexity of data flows and storage, other entities may need to\nbe informed of the correction or deletion. Notice supports the consistent correction and deletion\nof personally identifiable information across the data ecosystem.\nRelated Controls: PM-23, SI-18.\nControl Enhancements: None.\nReferences: [OMB A-130], [OMB M-19-15], [SP 800-188].\nThis\nPM-23 DATA GOVERNANCE BODY\npublication\nControl: Establish a Data Governance Body consisting of [Assignment: organization-defined\nroles] with [Assignment: organization-defined responsibilities].\nDiscussion: A Data Governance Body can help ensure that the organization has coherent policies\nand the ability to balance the utility of data with security and privacy requirements. The Data is\navailable\nGovernance Body establishes policies, procedures, and standards that facilitate data governance\nso that data, including personally identifiable information, is effectively managed and maintained\nin accordance with applicable laws, executive orders, directives, regulations, policies, standards,\nfree\nand guidance. Responsibilities can include developing and implementing guidelines that support\ndata modeling, quality, integrity, and the de-identification needs of personally identifiable of\ninformation across the information life cycle as well as reviewing and approving applications to charge\nrelease data outside of the organization, archiving the applications and the released data, and\nperforming post-release monitoring to ensure that the assumptions made as part of the data\nfrom:\nrelease continue to be valid. Members include the chief information officer, senior agency\ninformation security officer, and senior agency official for privacy. Federal agencies are required\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nto establish a Data Governance Body with specific roles and responsibilities in accordance with\nthe [EVIDACT] and policies set forth under [OMB M-19-23].\nRelated Controls: AT-2, AT-3, PM-19, PM-22, PM-24, PT-7, SI-4, SI-19.\nControl Enhancements: None.\nReferences: [EVIDACT], [OMB A-130], [OMB M-19-23], [SP 800-188].\nPM-24 DATA INTEGRITY BOARD\nControl: Establish a Data Integrity Board to:\na. Review proposals to conduct or participate in a matching program; and\nb. Conduct an annual review of all matching programs in which the agency has participated.\nDiscussion: A Data Integrity Board is the board of senior officials designated by the head of a\nfederal agency and is responsible for, among other things, reviewing the agency’s proposals to\nconduct or participate in a matching program and conducting an annual review of all matching\nprograms in which the agency has participated. As a general matter, a matching program is a\ncomputerized comparison of records from two or more automated [PRIVACT] systems of records\nor an automated system of records and automated records maintained by a non-federal agency\n(or agent thereof). A matching program either pertains to Federal benefit programs or Federal\npersonnel or payroll records. At a minimum, the Data Integrity Board includes the Inspector\nGeneral of the agency, if any, and the senior agency official for privacy.\nRelated Controls: AC-4, PM-19, PM-23, PT-2, PT-8.\nCHAPTER THREE PAGE 216"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

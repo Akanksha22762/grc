@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-21",
+        "control_title": "INFORMATION SHARING",
+        "start_page": 38,
+        "end_page": 38,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-21"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-21",
+                "control_title": "INFORMATION SHARING",
+                "font_size": "text_extraction",
+                "start_page": 38
+            }
+        ]
+    },
+    "pdf_file": "AC-21_INFORMATION_SHARING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nProhibit the use of [Assignment: organization-defined network accessible storage devices]\nin external systems.\nDiscussion: Network-accessible storage devices in external systems include online storage\ndevices in public, hybrid, or community cloud-based systems.\nRelated Controls: None.\n(5) USE OF EXTERNAL SYSTEMS | PORTABLE STORAGE DEVICES — PROHIBITED USE\nProhibit the use of organization-controlled portable storage devices by authorized\nindividuals on external systems.\nDiscussion: Limits on the use of organization-controlled portable storage devices in external\nsystems include a complete prohibition of the use of such devices. Prohibiting such use is\nenforced using technical methods and/or nontechnical (i.e., process-based) methods.\nThis\nRelated Controls: MP-7, PL-4, PS-6, SC-41.\nReferences: [FIPS 199], [SP 800-171], [SP 800-172]. publication\nAC-21 INFORMATION SHARING\nControl: is\navailable\na. Enable authorized users to determine whether access authorizations assigned to a sharing\npartner match the information’s access and use restrictions for [Assignment: organization-\ndefined information sharing circumstances where user discretion is required]; and\nfree\nb. Employ [Assignment: organization-defined automated mechanisms or manual processes] to\nof\nassist users in making information sharing and collaboration decisions. charge\nDiscussion: Information sharing applies to information that may be restricted in some manner\nbased on some formal or administrative determination. Examples of such information include, from:\ncontract-sensitive information, classified information related to special access programs or\ncompartments, privileged information, proprietary information, and personally identifiable https://doi.org/10.6028/NIST.SP.800-53r5\ninformation. Security and privacy risk assessments as well as applicable laws, regulations, and\npolicies can provide useful inputs to these determinations. Depending on the circumstances,\nsharing partners may be defined at the individual, group, or organizational level. Information\nmay be defined by content, type, security category, or special access program or compartment.\nAccess restrictions may include non-disclosure agreements (NDA). Information flow techniques\nand security attributes may be used to provide automated assistance to users making sharing\nand collaboration decisions.\nRelated Controls: AC-3, AC-4, AC-16, PT-2, PT-7, RA-3, SC-15.\nControl Enhancements:\n(1) INFORMATION SHARING | AUTOMATED DECISION SUPPORT\nEmploy [Assignment: organization-defined automated mechanisms] to enforce\ninformation-sharing decisions by authorized users based on access authorizations of\nsharing partners and access restrictions on information to be shared.\nDiscussion: Automated mechanisms are used to enforce information sharing decisions.\nRelated Controls: None.\n(2) INFORMATION SHARING | INFORMATION SEARCH AND RETRIEVAL\nImplement information search and retrieval services that enforce [Assignment:\norganization-defined information sharing restrictions].\nDiscussion: Information search and retrieval services identify information system resources\nrelevant to an information need.\nCHAPTER THREE PAGE 55"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

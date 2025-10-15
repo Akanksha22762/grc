@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "CP-5",
+        "control_title": "CONTINGENCY PLAN UPDATE",
+        "start_page": 7,
+        "end_page": 7,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CP-5",
+            "CP-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CP-5",
+                "control_title": "CONTINGENCY PLAN UPDATE",
+                "font_size": 11.0,
+                "start_page": 7
+            },
+            {
+                "control_code": "CP-6",
+                "control_title": "ALTERNATE STORAGE SITE",
+                "font_size": "text_extraction",
+                "start_page": 7
+            }
+        ]
+    },
+    "pdf_file": "CP-5_CONTINGENCY_PLAN_UPDATE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nactivities for returning systems to fully operational states. Organizations establish a known\nstate for systems that includes system state information for hardware, software programs,\nand data. Preserving system state information facilitates system restart and return to the\noperational mode of organizations with less disruption of mission and business processes.\nRelated Controls: CP-10, SC-24.\n(5) CONTINGENCY PLAN TESTING | SELF-CHALLENGE\nEmploy [Assignment: organization-defined mechanisms] to [Assignment: organization-\ndefined system or system component] to disrupt and adversely affect the system or system\ncomponent.\nDiscussion: Often, the best method of assessing system resilience is to disrupt the system in\nsome manner. The mechanisms used by the organization could disrupt system functions or\nsystem services in many ways, including terminating or disabling critical system components, This\nchanging the configuration of system components, degrading critical functionality (e.g.,\nrestricting network bandwidth), or altering privileges. Automated, on-going, and simulated publication\ncyber-attacks and service disruptions can reveal unexpected functional dependencies and\nhelp the organization determine its ability to ensure resilience in the face of an actual cyber-\nattack.\nis\nRelated Controls: None. available\nReferences: [FIPS 199], [SP 800-34], [SP 800-84], [SP 800-160-2].\nfree\nCP-5 CONTINGENCY PLAN UPDATE\nof\n[Withdrawn: Incorporated into CP-2.]\ncharge\nCP-6 ALTERNATE STORAGE SITE\nfrom:\nControl:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\na. Establish an alternate storage site, including necessary agreements to permit the storage\nand retrieval of system backup information; and\nb. Ensure that the alternate storage site provides controls equivalent to that of the primary\nsite.\nDiscussion: Alternate storage sites are geographically distinct from primary storage sites and\nmaintain duplicate copies of information and data if the primary storage site is not available.\nSimilarly, alternate processing sites provide processing capability if the primary processing site is\nnot available. Geographically distributed architectures that support contingency requirements\nmay be considered alternate storage sites. Items covered by alternate storage site agreements\ninclude environmental conditions at the alternate sites, access rules for systems and facilities,\nphysical and environmental protection requirements, and coordination of delivery and retrieval\nof backup media. Alternate storage sites reflect the requirements in contingency plans so that\norganizations can maintain essential mission and business functions despite compromise, failure,\nor disruption in organizational systems.\nRelated Controls: CP-2, CP-7, CP-8, CP-9, CP-10, MP-4, MP-5, PE-3, SC-36, SI-13.\nControl Enhancements:\n(1) ALTERNATE STORAGE SITE | SEPARATION FROM PRIMARY SITE\nIdentify an alternate storage site that is sufficiently separated from the primary storage\nsite to reduce susceptibility to the same threats.\nDiscussion: Threats that affect alternate storage sites are defined in organizational risk\nassessments and include natural disasters, structural failures, hostile attacks, and errors of\nCHAPTER THREE PAGE 121"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\020-3_6_CONTINGENCY_PLANNING\\3_6_CONTINGENCY_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

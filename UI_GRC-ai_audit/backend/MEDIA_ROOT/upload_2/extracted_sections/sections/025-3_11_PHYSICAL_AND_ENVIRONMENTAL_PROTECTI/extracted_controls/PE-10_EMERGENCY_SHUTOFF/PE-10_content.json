@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PE-10",
+        "control_title": "EMERGENCY SHUTOFF",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-10",
+            "PE-11"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-10",
+                "control_title": "EMERGENCY SHUTOFF",
+                "font_size": "text_extraction",
+                "start_page": 9
+            },
+            {
+                "control_code": "PE-11",
+                "control_title": "EMERGENCY POWER",
+                "font_size": "text_extraction",
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "PE-10_EMERGENCY_SHUTOFF.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPE-10 EMERGENCY SHUTOFF\nControl:\na. Provide the capability of shutting off power to [Assignment: organization-defined system or\nindividual system components] in emergency situations;\nb. Place emergency shutoff switches or devices in [Assignment: organization-defined location\nby system or system component] to facilitate access for authorized personnel; and\nc. Protect emergency power shutoff capability from unauthorized activation.\nDiscussion: Emergency power shutoff primarily applies to organizational facilities that contain\nconcentrations of system resources, including data centers, mainframe computer rooms, server\nrooms, and areas with computer-controlled machinery.\nThis\nRelated Controls: PE-15.\npublication\nControl Enhancements:\n(1) EMERGENCY SHUTOFF | ACCIDENTAL AND UNAUTHORIZED ACTIVATION\n[Withdrawn: Incorporated into PE-10.]\nis\navailable\nReferences: None.\nPE-11 EMERGENCY POWER\nfree\nControl: Provide an uninterruptible power supply to facilitate [Selection (one or more): an\norderly shutdown of the system; transition of the system to long-term alternate power] in the of\ncharge\nevent of a primary power source loss.\nDiscussion: An uninterruptible power supply (UPS) is an electrical system or mechanism that\nfrom:\nprovides emergency power when there is a failure of the main power source. A UPS is typically\nused to protect computers, data centers, telecommunication equipment, or other electrical\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nequipment where an unexpected power disruption could cause injuries, fatalities, serious\nmission or business disruption, or loss of data or information. A UPS differs from an emergency\npower system or backup generator in that the UPS provides near-instantaneous protection from\nunanticipated power interruptions from the main power source by providing energy stored in\nbatteries, supercapacitors, or flywheels. The battery duration of a UPS is relatively short but\nprovides sufficient time to start a standby power source, such as a backup generator, or properly\nshut down the system.\nRelated Controls: AT-3, CP-2, CP-7.\nControl Enhancements:\n(1) EMERGENCY POWER | ALTERNATE POWER SUPPLY — MINIMAL OPERATIONAL CAPABILITY\nProvide an alternate power supply for the system that is activated [Selection: manually;\nautomatically] and that can maintain minimally required operational capability in the\nevent of an extended loss of the primary power source.\nDiscussion: Provision of an alternate power supply with minimal operating capability can be\nsatisfied by accessing a secondary commercial power supply or other external power supply.\nRelated Controls: None.\n(2) EMERGENCY POWER | ALTERNATE POWER SUPPLY — SELF-CONTAINED\nProvide an alternate power supply for the system that is activated [Selection: manually;\nautomatically] and that is:\n(a) Self-contained;\nCHAPTER THREE PAGE 187"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

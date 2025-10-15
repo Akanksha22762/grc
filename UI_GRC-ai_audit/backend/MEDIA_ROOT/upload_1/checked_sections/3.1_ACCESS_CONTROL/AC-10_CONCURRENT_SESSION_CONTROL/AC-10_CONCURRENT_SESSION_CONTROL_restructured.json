@@ -1,0 +1,51 @@
+{
+  "families": [
+    {
+      "family_code": "AC",
+      "family_title": "",
+      "controls": [
+        {
+          "id": "AC-10",
+          "title": "CONCURRENT SESSION CONTROL",
+          "control_text": {
+            "original_text": "Limit the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: organization-defined number].",
+            "sub_sections": {
+              "main": {
+                "text": "Limit the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: organization-defined number].",
+                "order": 1
+              }
+            }
+          },
+          "enhancements": [],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "AC-11",
+          "title": "DEVICE LOCK",
+          "control_text": {
+            "original_text": "a. Prevent further access to the system by [Selection (one or more): initiating a device lock after [Assignment: organization-defined time period] of inactivity; requiring the user to initiate a device lock before leaving the system unattended]; and b. Retain the device lock until the user reestablishes access using established identification and authentication procedures.",
+            "sub_sections": {
+              "A": {
+                "text": "Prevent further access to the system by [Selection (one or more): initiating a device lock after [Assignment: organization-defined time period] of inactivity; requiring the user to initiate a device lock before leaving the system unattended]; and",
+                "order": 1
+              },
+              "B": {
+                "text": "Retain the device lock until the user reestablishes access using established identification and authentication procedures.",
+                "order": 2
+              }
+            }
+          },
+          "enhancements": [
+            {
+              "id": "AC-11(1)",
+              "title": "DEVICE LOCK | PATTERN-HIDING DISPLAYS"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        }
+      ]
+    }
+  ]
+}

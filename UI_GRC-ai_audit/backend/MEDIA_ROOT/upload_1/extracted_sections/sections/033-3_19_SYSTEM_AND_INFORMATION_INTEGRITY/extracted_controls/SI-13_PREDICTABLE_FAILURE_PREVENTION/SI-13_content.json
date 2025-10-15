@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SI-13",
+        "control_title": "PREDICTABLE FAILURE PREVENTION",
+        "start_page": 22,
+        "end_page": 22,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SI-13"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-13",
+                "control_title": "PREDICTABLE FAILURE PREVENTION",
+                "font_size": "text_extraction",
+                "start_page": 22
+            }
+        ]
+    },
+    "pdf_file": "SI-13_PREDICTABLE_FAILURE_PREVENTION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: None.\nReferences: [USC 2901], [OMB A-130].\nSI-13 PREDICTABLE FAILURE PREVENTION\nControl:\na. Determine mean time to failure (MTTF) for the following system components in specific\nenvironments of operation: [Assignment: organization-defined system components]; and\nb. Provide substitute system components and a means to exchange active and standby\ncomponents in accordance with the following criteria: [Assignment: organization-defined\nMTTF substitution criteria].\nDiscussion: While MTTF is primarily a reliability issue, predictable failure prevention is intended This\nto address potential failures of system components that provide security capabilities. Failure\npublication\nrates reflect installation-specific consideration rather than the industry-average. Organizations\ndefine the criteria for the substitution of system components based on the MTTF value with\nconsideration for the potential harm from component failures. The transfer of responsibilities\nbetween active and standby components does not compromise safety, operational readiness, or\nis\nsecurity capabilities. The preservation of system state variables is also critical to help ensure a available\nsuccessful transfer process. Standby components remain available at all times except for\nmaintenance issues or recovery failures in progress.\nfree\nRelated Controls: CP-2, CP-10, CP-13, MA-2, MA-6, SA-8, SC-6.\nof\nControl Enhancements:\ncharge\n(1) PREDICTABLE FAILURE PREVENTION | TRANSFERRING COMPONENT RESPONSIBILITIES\nTake system components out of service by transferring component responsibilities to from:\nsubstitute components no later than [Assignment: organization-defined fraction or\npercentage] of mean time to failure. https://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Transferring primary system component responsibilities to other substitute\ncomponents prior to primary component failure is important to reduce the risk of degraded\nor debilitated mission or business functions. Making such transfers based on a percentage of\nmean time to failure allows organizations to be proactive based on their risk tolerance.\nHowever, the premature replacement of system components can result in the increased cost\nof system operations.\nRelated Controls: None.\n(2) PREDICTABLE FAILURE PREVENTION | TIME LIMIT ON PROCESS EXECUTION WITHOUT SUPERVISION\n[Withdrawn: Incorporated into SI-7(16).]\n(3) PREDICTABLE FAILURE PREVENTION | MANUAL TRANSFER BETWEEN COMPONENTS\nManually initiate transfers between active and standby system components when the use\nof the active component reaches [Assignment: organization-defined percentage] of the\nmean time to failure.\nDiscussion: For example, if the MTTF for a system component is 100 days and the MTTF\npercentage defined by the organization is 90 percent, the manual transfer would occur after\n90 days.\nRelated Controls: None.\n(4) PREDICTABLE FAILURE PREVENTION | STANDBY COMPONENT INSTALLATION AND NOTIFICATION\nIf system component failures are detected:\nCHAPTER THREE PAGE 353"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-8",
+        "control_title": "SYSTEM USE NOTIFICATION",
+        "start_page": 23,
+        "end_page": 23,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-8",
+                "control_title": "SYSTEM USE NOTIFICATION",
+                "font_size": 11.0,
+                "start_page": 23
+            }
+        ]
+    },
+    "pdf_file": "AC-8_SYSTEM_USE_NOTIFICATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ndevice, not to any one account on the device. Successful logons to accounts on mobile\ndevices reset the unsuccessful logon count to zero. Purging or wiping may be unnecessary if\nthe information on the device is protected with sufficiently strong encryption mechanisms.\nRelated Controls: AC-19, MP-5, MP-6.\n(3) UNSUCCESSFUL LOGON ATTEMPTS | BIOMETRIC ATTEMPT LIMITING\nLimit the number of unsuccessful biometric logon attempts to [Assignment: organization-\ndefined number].\nDiscussion: Biometrics are probabilistic in nature. The ability to successfully authenticate\ncan be impacted by many factors, including matching performance and presentation attack\ndetection mechanisms. Organizations select the appropriate number of attempts for users\nbased on organizationally-defined factors.\nRelated Controls: IA-3. This\n(4) UNSUCCESSFUL LOGON ATTEMPTS | USE OF ALTERNATE AUTHENTICATION FACTOR publication\n(a) Allow the use of [Assignment: organization-defined authentication factors] that are\ndifferent from the primary authentication factors after the number of organization-\ndefined consecutive invalid logon attempts have been exceeded; and\nis\n(b) Enforce a limit of [Assignment: organization-defined number] consecutive invalid available\nlogon attempts through use of the alternative factors by a user during a [Assignment:\norganization-defined time period].\nDiscussion: The use of alternate authentication factors supports the objective of availability free\nand allows a user who has inadvertently been locked out to use additional authentication\nof\nfactors to bypass the lockout. charge\nRelated Controls: IA-3.\nReferences: [SP 800-63-3], [SP 800-124]. from:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nAC-8 SYSTEM USE NOTIFICATION\nControl:\na. Display [Assignment: organization-defined system use notification message or banner] to\nusers before granting access to the system that provides privacy and security notices\nconsistent with applicable laws, executive orders, directives, regulations, policies, standards,\nand guidelines and state that:\n1. Users are accessing a U.S. Government system;\n2. System usage may be monitored, recorded, and subject to audit;\n3. Unauthorized use of the system is prohibited and subject to criminal and civil penalties;\nand\n4. Use of the system indicates consent to monitoring and recording;\nb. Retain the notification message or banner on the screen until users acknowledge the usage\nconditions and take explicit actions to log on to or further access the system; and\nc. For publicly accessible systems:\n1. Display system use information [Assignment: organization-defined conditions], before\ngranting further access to the publicly accessible system;\n2. Display references, if any, to monitoring, recording, or auditing that are consistent with\nprivacy accommodations for such systems that generally prohibit those activities; and\nCHAPTER THREE PAGE 40"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

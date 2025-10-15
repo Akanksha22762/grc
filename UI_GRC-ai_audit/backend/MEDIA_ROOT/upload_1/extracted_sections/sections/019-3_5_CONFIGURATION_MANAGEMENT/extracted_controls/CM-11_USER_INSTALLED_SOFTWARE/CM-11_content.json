@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CM-11",
+        "control_title": "USER-INSTALLED SOFTWARE",
+        "start_page": 17,
+        "end_page": 17,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-11"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-11",
+                "control_title": "USER-INSTALLED SOFTWARE",
+                "font_size": "text_extraction",
+                "start_page": 17
+            }
+        ]
+    },
+    "pdf_file": "CM-11_USER_INSTALLED_SOFTWARE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements:\n(1) SOFTWARE USAGE RESTRICTIONS | OPEN-SOURCE SOFTWARE\nEstablish the following restrictions on the use of open-source software: [Assignment:\norganization-defined restrictions].\nDiscussion: Open-source software refers to software that is available in source code form.\nCertain software rights normally reserved for copyright holders are routinely provided under\nsoftware license agreements that permit individuals to study, change, and improve the\nsoftware. From a security perspective, the major advantage of open-source software is that\nit provides organizations with the ability to examine the source code. In some cases, there is\nan online community associated with the software that inspects, tests, updates, and reports\non issues found in software on an ongoing basis. However, remediating vulnerabilities in\nopen-source software may be problematic. There may also be licensing issues associated\nThis\nwith open-source software, including the constraints on derivative use of such software.\nOpen-source software that is available only in binary form may increase the level of risk in publication\nusing such software.\nRelated Controls: SI-7.\nReferences: None. is\navailable\nCM-11 USER-INSTALLED SOFTWARE\nControl:\nfree\na. Establish [Assignment: organization-defined policies] governing the installation of software\nof\nby users; charge\nb. Enforce software installation policies through the following methods: [Assignment:\norganization-defined methods]; and from:\nc. Monitor policy compliance [Assignment: organization-defined frequency].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: If provided the necessary privileges, users can install software in organizational\nsystems. To maintain control over the software installed, organizations identify permitted and\nprohibited actions regarding software installation. Permitted software installations include\nupdates and security patches to existing software and downloading new applications from\norganization-approved “app stores.” Prohibited software installations include software with\nunknown or suspect pedigrees or software that organizations consider potentially malicious.\nPolicies selected for governing user-installed software are organization-developed or provided by\nsome external entity. Policy enforcement methods can include procedural methods and\nautomated methods.\nRelated Controls: AC-3, AU-6, CM-2, CM-3, CM-5, CM-6, CM-7, CM-8, PL-4, SI-4, SI-7.\nControl Enhancements:\n(1) USER-INSTALLED SOFTWARE | ALERTS FOR UNAUTHORIZED INSTALLATIONS\n[Withdrawn: Incorporated into CM-8(3).]\n(2) USER-INSTALLED SOFTWARE | SOFTWARE INSTALLATION WITH PRIVILEGED STATUS\nAllow user installation of software only with explicit privileged status.\nDiscussion: Privileged status can be obtained, for example, by serving in the role of system\nadministrator.\nRelated Controls: AC-5, AC-6.\n(3) USER-INSTALLED SOFTWARE | AUTOMATED ENFORCEMENT AND MONITORING\nCHAPTER THREE PAGE 112"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

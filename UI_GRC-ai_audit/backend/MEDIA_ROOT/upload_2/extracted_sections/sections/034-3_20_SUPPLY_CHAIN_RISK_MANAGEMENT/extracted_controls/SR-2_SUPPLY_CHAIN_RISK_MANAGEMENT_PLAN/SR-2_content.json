@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SR-2",
+        "control_title": "SUPPLY CHAIN RISK MANAGEMENT PLAN",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SR-2"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SR-2",
+                "control_title": "SUPPLY CHAIN RISK MANAGEMENT PLAN",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "SR-2_SUPPLY_CHAIN_RISK_MANAGEMENT_PLAN.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nReferences: [FASC18], [41 CFR 201], [EO 13873], [CNSSD 505], [SP 800-12], [SP 800-30], [SP 800-\n39], [SP 800-100], [SP 800-161].\nSR-2 SUPPLY CHAIN RISK MANAGEMENT PLAN\nControl:\na. Develop a plan for managing supply chain risks associated with the research and\ndevelopment, design, manufacturing, acquisition, delivery, integration, operations and\nmaintenance, and disposal of the following systems, system components or system services:\n[Assignment: organization-defined systems, system components, or system services];\nb. Review and update the supply chain risk management plan [Assignment: organization-\ndefined frequency] or as required, to address threat, organizational or environmental\nchanges; and This\nc. Protect the supply chain risk management plan from unauthorized disclosure and publication\nmodification.\nDiscussion: The dependence on products, systems, and services from external providers, as well\nas the nature of the relationships with those providers, present an increasing level of risk to an\nis\norganization. Threat actions that may increase security or privacy risks include unauthorized available\nproduction, the insertion or use of counterfeits, tampering, theft, insertion of malicious software\nand hardware, and poor manufacturing and development practices in the supply chain. Supply\nchain risks can be endemic or systemic within a system element or component, a system, an free\norganization, a sector, or the Nation. Managing supply chain risk is a complex, multifaceted\nof\nundertaking that requires a coordinated effort across an organization to build trust relationships\ncharge\nand communicate with internal and external stakeholders. Supply chain risk management\n(SCRM) activities include identifying and assessing risks, determining appropriate risk response\nactions, developing SCRM plans to document response actions, and monitoring performance from:\nagainst plans. The SCRM plan (at the system-level) is implementation specific, providing policy\nimplementation, requirements, constraints and implications. It can either be stand-alone, or https://doi.org/10.6028/NIST.SP.800-53r5\nincorporated into system security and privacy plans. The SCRM plan addresses managing,\nimplementation, and monitoring of SCRM controls and the development/sustainment of systems\nacross the SDLC to support mission and business functions.\nBecause supply chains can differ significantly across and within organizations, SCRM plans are\ntailored to the individual program, organizational, and operational contexts. Tailored SCRM plans\nprovide the basis for determining whether a technology, service, system component, or system is\nfit for purpose, and as such, the controls need to be tailored accordingly. Tailored SCRM plans\nhelp organizations focus their resources on the most critical mission and business functions\nbased on mission and business requirements and their risk environment. Supply chain risk\nmanagement plans include an expression of the supply chain risk tolerance for the organization,\nacceptable supply chain risk mitigation strategies or controls, a process for consistently\nevaluating and monitoring supply chain risk, approaches for implementing and communicating\nthe plan, a description of and justification for supply chain risk mitigation measures taken, and\nassociated roles and responsibilities. Finally, supply chain risk management plans address\nrequirements for developing trustworthy, secure, privacy-protective, and resilient system\ncomponents and systems, including the application of the security design principles implemented\nas part of life cycle-based systems security engineering processes (see SA-8).\nRelated Controls: CA-2, CP-4, IR-4, MA-2, MA-6, PE-16, PL-2, PM-9, PM-30, RA-3, RA-7, SA-8, SI-4.\nControl Enhancements:\n(1) SUPPLY CHAIN RISK MANAGEMENT PLAN | ESTABLISH SCRM TEAM\nCHAPTER THREE PAGE 364"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\034-3_20_SUPPLY_CHAIN_RISK_MANAGEMENT\\3_20_SUPPLY_CHAIN_RISK_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

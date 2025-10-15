@@ -1,0 +1,158 @@
+{
+    "control_headings": [
+        {
+            "control_code": "PT-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "PT-2",
+            "control_title": "AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "PT-3",
+            "control_title": "PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "PT-4",
+            "control_title": "CONSENT",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "PT-5",
+            "control_title": "PRIVACY NOTICE",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "PT-6",
+            "control_title": "SYSTEM OF RECORDS NOTICE",
+            "font_size": "text_extraction",
+            "start_page": 7
+        },
+        {
+            "control_code": "PT-7",
+            "control_title": "SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION",
+            "font_size": "text_extraction",
+            "start_page": 8
+        },
+        {
+            "control_code": "PT-8",
+            "control_title": "COMPUTER MATCHING REQUIREMENTS",
+            "font_size": 11.0,
+            "start_page": 9
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "PT-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "PT-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "PT-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "PT-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-1"
+            ]
+        },
+        {
+            "control_code": "PT-2",
+            "control_title": "AUTHORITY TO PROCESS PERSONALLY IDENTIFIABLE INFORMATION",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "PT-2_AUTHORITY_TO_PROCESS_PERSONALLY_IDENTIFIABLE_INFORMATION",
+            "pdf_file": "PT-2_AUTHORITY_TO_PROCESS_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+            "json_file": "PT-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-2"
+            ]
+        },
+        {
+            "control_code": "PT-3",
+            "control_title": "PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "PT-3_PERSONALLY_IDENTIFIABLE_INFORMATION_PROCESSING_PURPOSES",
+            "pdf_file": "PT-3_PERSONALLY_IDENTIFIABLE_INFORMATION_PROCESSING_PURPOSES.pdf",
+            "json_file": "PT-3_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-3"
+            ]
+        },
+        {
+            "control_code": "PT-4",
+            "control_title": "CONSENT",
+            "start_page": 4,
+            "end_page": 4,
+            "folder_name": "PT-4_CONSENT",
+            "pdf_file": "PT-4_CONSENT.pdf",
+            "json_file": "PT-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-4"
+            ]
+        },
+        {
+            "control_code": "PT-5",
+            "control_title": "PRIVACY NOTICE",
+            "start_page": 5,
+            "end_page": 6,
+            "folder_name": "PT-5_PRIVACY_NOTICE",
+            "pdf_file": "PT-5_PRIVACY_NOTICE.pdf",
+            "json_file": "PT-5_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "PT-5"
+            ]
+        },
+        {
+            "control_code": "PT-6",
+            "control_title": "SYSTEM OF RECORDS NOTICE",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "PT-6_SYSTEM_OF_RECORDS_NOTICE",
+            "pdf_file": "PT-6_SYSTEM_OF_RECORDS_NOTICE.pdf",
+            "json_file": "PT-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-6"
+            ]
+        },
+        {
+            "control_code": "PT-7",
+            "control_title": "SPECIFIC CATEGORIES OF PERSONALLY IDENTIFIABLE INFORMATION",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "PT-7_SPECIFIC_CATEGORIES_OF_PERSONALLY_IDENTIFIABLE_INFORMATION",
+            "pdf_file": "PT-7_SPECIFIC_CATEGORIES_OF_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+            "json_file": "PT-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-7"
+            ]
+        },
+        {
+            "control_code": "PT-8",
+            "control_title": "COMPUTER MATCHING REQUIREMENTS",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "PT-8_COMPUTER_MATCHING_REQUIREMENTS",
+            "pdf_file": "PT-8_COMPUTER_MATCHING_REQUIREMENTS.pdf",
+            "json_file": "PT-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PT-8"
+            ]
+        }
+    ]
+}

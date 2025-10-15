@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SI-2",
+        "control_title": "FLAW REMEDIATION",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SI-2"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-2",
+                "control_title": "FLAW REMEDIATION",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "SI-2_FLAW_REMEDIATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nSI-2 FLAW REMEDIATION\nControl:\na. Identify, report, and correct system flaws;\nb. Test software and firmware updates related to flaw remediation for effectiveness and\npotential side effects before installation;\nc. Install security-relevant software and firmware updates within [Assignment: organization-\ndefined time period] of the release of the updates; and\nd. Incorporate flaw remediation into the organizational configuration management process.\nDiscussion: The need to remediate system flaws applies to all types of software and firmware.\nOrganizations identify systems affected by software flaws, including potential vulnerabilities\nThis\nresulting from those flaws, and report this information to designated organizational personnel\nwith information security and privacy responsibilities. Security-relevant updates include patches, publication\nservice packs, and malicious code signatures. Organizations also address flaws discovered during\nassessments, continuous monitoring, incident response activities, and system error handling. By\nincorporating flaw remediation into configuration management processes, required remediation\nactions can be tracked and verified. is\navailable\nOrganization-defined time periods for updating security-relevant software and firmware may\nvary based on a variety of risk factors, including the security category of the system, the criticality\nof the update (i.e., severity of the vulnerability related to the discovered flaw), the organizational free\nrisk tolerance, the mission supported by the system, or the threat environment. Some types of\nof\nflaw remediation may require more testing than other types. Organizations determine the type\ncharge\nof testing needed for the specific type of flaw remediation activity under consideration and the\ntypes of changes that are to be configuration-managed. In some situations, organizations may\ndetermine that the testing of software or firmware updates is not necessary or practical, such as from:\nwhen implementing simple malicious code signature updates. In testing decisions, organizations\nconsider whether security-relevant software or firmware updates are obtained from authorized https://doi.org/10.6028/NIST.SP.800-53r5\nsources with appropriate digital signatures.\nRelated Controls: CA-5, CM-3, CM-4, CM-5, CM-6, CM-8, MA-2, RA-5, SA-8, SA-10, SA-11, SI-3, SI-\n5, SI-7, SI-11.\nControl Enhancements:\n(1) FLAW REMEDIATION | CENTRAL MANAGEMENT\n[Withdrawn: Incorporated into PL-9.]\n(2) FLAW REMEDIATION | AUTOMATED FLAW REMEDIATION STATUS\nDetermine if system components have applicable security-relevant software and firmware\nupdates installed using [Assignment: organization-defined automated mechanisms]\n[Assignment: organization-defined frequency].\nDiscussion: Automated mechanisms can track and determine the status of known flaws for\nsystem components.\nRelated Controls: CA-7, SI-4.\n(3) FLAW REMEDIATION | TIME TO REMEDIATE FLAWS AND BENCHMARKS FOR CORRECTIVE ACTIONS\n(a) Measure the time between flaw identification and flaw remediation; and\n(b) Establish the following benchmarks for taking corrective actions: [Assignment:\norganization-defined benchmarks].\nDiscussion: Organizations determine the time it takes on average to correct system flaws\nafter such flaws have been identified and subsequently establish organizational benchmarks\nCHAPTER THREE PAGE 333"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

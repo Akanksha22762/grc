@@ -1,0 +1,96 @@
+{
+    "control_headings": [
+        {
+            "control_code": "AT-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "AT-2",
+            "control_title": "LITERACY TRAINING AND AWARENESS",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "AT-3",
+            "control_title": "ROLE-BASED TRAINING",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "AT-4",
+            "control_title": "TRAINING RECORDS",
+            "font_size": 11.0,
+            "start_page": 6
+        },
+        {
+            "control_code": "AT-5",
+            "control_title": "CONTACTS WITH SECURITY GROUPS AND ASSOCIATIONS",
+            "font_size": "text_extraction",
+            "start_page": 6
+        },
+        {
+            "control_code": "AT-6",
+            "control_title": "TRAINING FEEDBACK",
+            "font_size": "text_extraction",
+            "start_page": 6
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "AT-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "AT-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "AT-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "AT-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AT-1"
+            ]
+        },
+        {
+            "control_code": "AT-2",
+            "control_title": "LITERACY TRAINING AND AWARENESS",
+            "start_page": 2,
+            "end_page": 3,
+            "folder_name": "AT-2_LITERACY_TRAINING_AND_AWARENESS",
+            "pdf_file": "AT-2_LITERACY_TRAINING_AND_AWARENESS.pdf",
+            "json_file": "AT-2_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AT-2"
+            ]
+        },
+        {
+            "control_code": "AT-3",
+            "control_title": "ROLE-BASED TRAINING",
+            "start_page": 4,
+            "end_page": 5,
+            "folder_name": "AT-3_ROLE_BASED_TRAINING",
+            "pdf_file": "AT-3_ROLE_BASED_TRAINING.pdf",
+            "json_file": "AT-3_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "AT-3"
+            ]
+        },
+        {
+            "control_code": "AT-4",
+            "control_title": "TRAINING RECORDS",
+            "start_page": 6,
+            "end_page": 6,
+            "folder_name": "AT-4_TRAINING_RECORDS",
+            "pdf_file": "AT-4_TRAINING_RECORDS.pdf",
+            "json_file": "AT-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "AT-4",
+                "AT-5",
+                "AT-6"
+            ]
+        }
+    ]
+}

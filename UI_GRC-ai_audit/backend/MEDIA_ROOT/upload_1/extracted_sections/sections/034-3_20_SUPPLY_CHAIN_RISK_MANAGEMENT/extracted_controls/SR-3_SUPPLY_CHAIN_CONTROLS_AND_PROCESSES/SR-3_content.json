@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SR-3",
+        "control_title": "SUPPLY CHAIN CONTROLS AND PROCESSES",
+        "start_page": 3,
+        "end_page": 3,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SR-3"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SR-3",
+                "control_title": "SUPPLY CHAIN CONTROLS AND PROCESSES",
+                "font_size": 11.0,
+                "start_page": 3
+            }
+        ]
+    },
+    "pdf_file": "SR-3_SUPPLY_CHAIN_CONTROLS_AND_PROCESSES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nEstablish a supply chain risk management team consisting of [Assignment: organization-\ndefined personnel, roles, and responsibilities] to lead and support the following SCRM\nactivities: [Assignment: organization-defined supply chain risk management activities].\nDiscussion: To implement supply chain risk management plans, organizations establish a\ncoordinated, team-based approach to identify and assess supply chain risks and manage\nthese risks by using programmatic and technical mitigation techniques. The team approach\nenables organizations to conduct an analysis of their supply chain, communicate with\ninternal and external partners or stakeholders, and gain broad consensus regarding the\nappropriate resources for SCRM. The SCRM team consists of organizational personnel with\ndiverse roles and responsibilities for leading and supporting SCRM activities, including risk\nexecutive, information technology, contracting, information security, privacy, mission or\nbusiness, legal, supply chain and logistics, acquisition, business continuity, and other\nrelevant functions. Members of the SCRM team are involved in various aspects of the SDLC\nThis\nand, collectively, have an awareness of and provide expertise in acquisition processes, legal\npractices, vulnerabilities, threats, and attack vectors, as well as an understanding of the publication\ntechnical aspects and dependencies of systems. The SCRM team can be an extension of the\nsecurity and privacy risk management processes or be included as part of an organizational\nrisk management team.\nis\nRelated Controls: None. available\nReferences: [FASC18], [41 CFR 201], [EO 13873], [CNSSD 505], [SP 800-30], [SP 800-39], [SP-800-\n160-1], [SP 800-161], [SP 800-181], [IR 7622], [IR 8272].\nfree\nSR-3 SUPPLY CHAIN CONTROLS AND PROCESSES of\ncharge\nControl:\na. Establish a process or processes to identify and address weaknesses or deficiencies in the\nfrom:\nsupply chain elements and processes of [Assignment: organization-defined system or system\ncomponent] in coordination with [Assignment: organization-defined supply chain personnel];\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nb. Employ the following controls to protect against supply chain risks to the system, system\ncomponent, or system service and to limit the harm or consequences from supply chain-\nrelated events: [Assignment: organization-defined supply chain controls]; and\nc. Document the selected and implemented supply chain processes and controls in [Selection:\nsecurity and privacy plans; supply chain risk management plan; [Assignment: organization-\ndefined document]].\nDiscussion: Supply chain elements include organizations, entities, or tools employed for the\nresearch and development, design, manufacturing, acquisition, delivery, integration, operations\nand maintenance, and disposal of systems and system components. Supply chain processes\ninclude hardware, software, and firmware development processes; shipping and handling\nprocedures; personnel security and physical security programs; configuration management tools,\ntechniques, and measures to maintain provenance; or other programs, processes, or procedures\nassociated with the development, acquisition, maintenance and disposal of systems and system\ncomponents. Supply chain elements and processes may be provided by organizations, system\nintegrators, or external providers. Weaknesses or deficiencies in supply chain elements or\nprocesses represent potential vulnerabilities that can be exploited by adversaries to cause harm\nto the organization and affect its ability to carry out its core missions or business functions.\nSupply chain personnel are individuals with roles and responsibilities in the supply chain.\nRelated Controls: CA-2, MA-2, MA-6, PE-3, PE-16, PL-8, PM-30, SA-2, SA-3, SA-4, SA-5, SA-8, SA-9,\nSA-10, SA-15, SC-7, SC-29, SC-30, SC-38, SI-7, SR-6, SR-9, SR-11.\nControl Enhancements:\nCHAPTER THREE PAGE 365"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\034-3_20_SUPPLY_CHAIN_RISK_MANAGEMENT\\3_20_SUPPLY_CHAIN_RISK_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

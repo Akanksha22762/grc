@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-12",
+        "control_title": "SESSION TERMINATION",
+        "start_page": 26,
+        "end_page": 26,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-12"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-12",
+                "control_title": "SESSION TERMINATION",
+                "font_size": "text_extraction",
+                "start_page": 26
+            }
+        ]
+    },
+    "pdf_file": "AC-12_SESSION_TERMINATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: The pattern-hiding display can include static or dynamic images, such as\npatterns used with screen savers, photographic images, solid colors, clock, battery life\nindicator, or a blank screen with the caveat that controlled unclassified information is not\ndisplayed.\nRelated Controls: None.\nReferences: None.\nAC-12 SESSION TERMINATION\nControl: Automatically terminate a user session after [Assignment: organization-defined\nconditions or trigger events requiring session disconnect].\nDiscussion: Session termination addresses the termination of user-initiated logical sessions (in\ncontrast to SC-10, which addresses the termination of network connections associated with This\ncommunications sessions (i.e., network disconnect)). A logical session (for local, network, and\npublication\nremote access) is initiated whenever a user (or process acting on behalf of a user) accesses an\norganizational system. Such user sessions can be terminated without terminating network\nsessions. Session termination ends all processes associated with a user’s logical session except\nfor those processes that are specifically created by the user (i.e., session owner) to continue after is\nthe session is terminated. Conditions or trigger events that require automatic termination of the available\nsession include organization-defined periods of user inactivity, targeted responses to certain\ntypes of incidents, or time-of-day restrictions on system use.\nfree\nRelated Controls: MA-4, SC-10, SC-23.\nof\nControl Enhancements: charge\n(1) SESSION TERMINATION | USER-INITIATED LOGOUTS\nProvide a logout capability for user-initiated communications sessions whenever from:\nauthentication is used to gain access to [Assignment: organization-defined information\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nresources].\nDiscussion: Information resources to which users gain access via authentication include local\nworkstations, databases, and password-protected websites or web-based services.\nRelated Controls: None.\n(2) SESSION TERMINATION | TERMINATION MESSAGE\nDisplay an explicit logout message to users indicating the termination of authenticated\ncommunications sessions.\nDiscussion: Logout messages for web access can be displayed after authenticated sessions\nhave been terminated. However, for certain types of sessions, including file transfer protocol\n(FTP) sessions, systems typically send logout messages as final messages prior to terminating\nsessions.\nRelated Controls: None.\n(3) SESSION TERMINATION | TIMEOUT WARNING MESSAGE\nDisplay an explicit message to users indicating that the session will end in [Assignment:\norganization-defined time until end of session].\nDiscussion: To increase usability, notify users of pending session termination and prompt\nusers to continue the session. The pending session termination time period is based on the\nparameters defined in the AC-12 base control.\nRelated Controls: None.\nReferences: None.\nCHAPTER THREE PAGE 43"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

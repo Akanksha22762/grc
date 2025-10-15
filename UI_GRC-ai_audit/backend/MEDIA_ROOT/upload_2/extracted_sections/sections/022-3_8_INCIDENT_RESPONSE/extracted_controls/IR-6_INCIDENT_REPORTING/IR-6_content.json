@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "IR-6",
+        "control_title": "INCIDENT REPORTING",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "IR-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IR-6",
+                "control_title": "INCIDENT REPORTING",
+                "font_size": "text_extraction",
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "IR-6_INCIDENT_REPORTING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nIR-6 INCIDENT REPORTING\nControl:\na. Require personnel to report suspected incidents to the organizational incident response\ncapability within [Assignment: organization-defined time period]; and\nb. Report incident information to [Assignment: organization-defined authorities].\nDiscussion: The types of incidents reported, the content and timeliness of the reports, and the\ndesignated reporting authorities reflect applicable laws, executive orders, directives, regulations,\npolicies, standards, and guidelines. Incident information can inform risk assessments, control\neffectiveness assessments, security requirements for acquisitions, and selection criteria for\ntechnology products.\nRelated Controls: CM-6, CP-2, IR-4, IR-5, IR-8, IR-9. This\nControl Enhancements: publication\n(1) INCIDENT REPORTING | AUTOMATED REPORTING\nReport incidents using [Assignment: organization-defined automated mechanisms].\nDiscussion: The recipients of incident reports are specified in IR-6b. Automated reporting is\navailable\nmechanisms include email, posting on websites (with automatic updates), and automated\nincident response tools and programs.\nRelated Controls: IR-7.\nfree\n(2) INCIDENT REPORTING | VULNERABILITIES RELATED TO INCIDENTS of\nReport system vulnerabilities associated with reported incidents to [Assignment: charge\norganization-defined personnel or roles].\nDiscussion: Reported incidents that uncover system vulnerabilities are analyzed by from:\norganizational personnel including system owners, mission and business owners, senior\nagency information security officers, senior agency officials for privacy, authorizing officials, https://doi.org/10.6028/NIST.SP.800-53r5\nand the risk executive (function). The analysis can serve to prioritize and initiate mitigation\nactions to address the discovered system vulnerability.\nRelated Controls: None.\n(3) INCIDENT REPORTING | SUPPLY CHAIN COORDINATION\nProvide incident information to the provider of the product or service and other\norganizations involved in the supply chain or supply chain governance for systems or\nsystem components related to the incident.\nDiscussion: Organizations involved in supply chain activities include product developers,\nsystem integrators, manufacturers, packagers, assemblers, distributors, vendors, and\nresellers. Entities that provide supply chain governance include the Federal Acquisition\nSecurity Council (FASC). Supply chain incidents include compromises or breaches that involve\ninformation technology products, system components, development processes or personnel,\ndistribution processes, or warehousing facilities. Organizations determine the appropriate\ninformation to share and consider the value gained from informing external organizations\nabout supply chain incidents, including the ability to improve processes or to identify the\nroot cause of an incident.\nRelated Controls: SR-8.\nReferences: [FASC18], [41 CFR 201], [USCERT IR], [SP 800-61].\nCHAPTER THREE PAGE 157"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\022-3_8_INCIDENT_RESPONSE\\3_8_INCIDENT_RESPONSE.pdf",
+        "total_pages_extracted": 1
+    }
+}

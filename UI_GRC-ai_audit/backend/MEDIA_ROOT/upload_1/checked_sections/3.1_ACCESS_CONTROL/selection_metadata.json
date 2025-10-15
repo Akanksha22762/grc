@@ -1,0 +1,23 @@
+{
+  "section_name": "3.1 ACCESS CONTROL",
+  "selected_subsections": [
+    {
+      "name": "AC-7 UNSUCCESSFUL LOGON ATTEMPTS",
+      "control_id": "AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS",
+      "content": "Control folder: AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS"
+    }
+  ],
+  "copied_controls": [
+    {
+      "control_id": "AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS",
+      "name": "AC-7 UNSUCCESSFUL LOGON ATTEMPTS",
+      "source_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\main_default\\extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\extracted_controls\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS",
+      "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.1_ACCESS_CONTROL\\AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS"
+    }
+  ],
+  "copied_at": "2025-08-31T01:05:02.278757",
+  "user_id": "1",
+  "task_id": "default_1756582489",
+  "source_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\main_default\\extracted_sections\\sections\\015-3_1_ACCESS_CONTROL",
+  "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.1_ACCESS_CONTROL"
+}

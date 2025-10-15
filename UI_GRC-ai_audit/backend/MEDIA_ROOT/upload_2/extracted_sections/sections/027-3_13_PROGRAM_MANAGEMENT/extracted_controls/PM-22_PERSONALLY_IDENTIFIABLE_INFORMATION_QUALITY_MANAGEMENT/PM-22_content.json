@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-22",
+        "control_title": "PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT",
+        "start_page": 13,
+        "end_page": 13,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-22"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-22",
+                "control_title": "PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT",
+                "font_size": 11.0,
+                "start_page": 13
+            }
+        ]
+    },
+    "pdf_file": "PM-22_PERSONALLY_IDENTIFIABLE_INFORMATION_QUALITY_MANAGEMENT.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: The purpose of accounting of disclosures is to allow individuals to learn to whom\ntheir personally identifiable information has been disclosed, to provide a basis for subsequently\nadvising recipients of any corrected or disputed personally identifiable information, and to\nprovide an audit trail for subsequent reviews of organizational compliance with conditions for\ndisclosures. For federal agencies, keeping an accounting of disclosures is required by the\n[PRIVACT]; agencies should consult with their senior agency official for privacy and legal counsel\non this requirement and be aware of the statutory exceptions and OMB guidance relating to the\nprovision.\nOrganizations can use any system for keeping notations of disclosures, if it can construct from\nsuch a system, a document listing of all disclosures along with the required information.\nAutomated mechanisms can be used by organizations to determine when personally identifiable\ninformation is disclosed, including commercial services that provide notifications and alerts.\nAccounting of disclosures may also be used to help organizations verify compliance with This\napplicable privacy statutes and policies governing the disclosure or dissemination of information\npublication\nand dissemination restrictions.\nRelated Controls: AC-3, AU-2, PT-2.\nControl Enhancements: None.\nis\navailable\nReferences: [PRIVACT], [OMB A-130].\nPM-22 PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT\nfree\nControl: Develop and document organization-wide policies and procedures for:\nof\na. Reviewing for the accuracy, relevance, timeliness, and completeness of personally charge\nidentifiable information across the information life cycle;\nb. Correcting or deleting inaccurate or outdated personally identifiable information; from:\nc. Disseminating notice of corrected or deleted personally identifiable information to\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nindividuals or other appropriate entities; and\nd. Appeals of adverse decisions on correction or deletion requests.\nDiscussion: Personally identifiable information quality management includes steps that\norganizations take to confirm the accuracy and relevance of personally identifiable information\nthroughout the information life cycle. The information life cycle includes the creation, collection,\nuse, processing, storage, maintenance, dissemination, disclosure, and disposition of personally\nidentifiable information. Organizational policies and procedures for personally identifiable\ninformation quality management are important because inaccurate or outdated personally\nidentifiable information maintained by organizations may cause problems for individuals.\nOrganizations consider the quality of personally identifiable information involved in business\nfunctions where inaccurate information may result in adverse decisions or the denial of benefits\nand services, or the disclosure of the information may cause stigmatization. Correct information,\nin certain circumstances, can cause problems for individuals that outweigh the benefits of\norganizations maintaining the information. Organizations consider creating policies and\nprocedures for the removal of such information.\nThe senior agency official for privacy ensures that practical means and mechanisms exist and are\naccessible for individuals or their authorized representatives to seek the correction or deletion of\npersonally identifiable information. Processes for correcting or deleting data are clearly defined\nand publicly available. Organizations use discretion in determining whether data is to be deleted\nor corrected based on the scope of requests, the changes sought, and the impact of the changes.\nAdditionally, processes include the provision of responses to individuals of decisions to deny\nrequests for correction or deletion. The responses include the reasons for the decisions, a means\nCHAPTER THREE PAGE 215"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

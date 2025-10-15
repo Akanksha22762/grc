@@ -1,0 +1,46 @@
+{
+  "families": [
+    {
+      "family_code": "AT",
+      "family_title": "",
+      "controls": [
+        {
+          "id": "AT-4",
+          "title": "TRAINING RECORDS",
+          "control_text": {
+            "original_text": "a. Document and monitor information security and privacy training activities, including security and privacy awareness training and specific role-based security and privacy training; and b. Retain individual training records for [Assignment: organization-defined time period].",
+            "sub_sections": {
+              "A": {
+                "text": "Document and monitor information security and privacy training activities, including security and privacy awareness training and specific role-based security and privacy training; and",
+                "order": 1
+              },
+              "B": {
+                "text": "Retain individual training records for [Assignment: organization-defined time period].",
+                "order": 2
+              }
+            }
+          },
+          "enhancements": [],
+          "references": [],
+          "related_controls": []
+        },
+        {
+          "id": "AT-6",
+          "title": "TRAINING FEEDBACK",
+          "control_text": {
+            "original_text": "Provide feedback on organizational training results to the following personnel [Assignment: organization-defined frequency]: [Assignment: organization-defined personnel].",
+            "sub_sections": {
+              "main": {
+                "text": "Provide feedback on organizational training results to the following personnel [Assignment: organization-defined frequency]: [Assignment: organization-defined personnel].",
+                "order": 1
+              }
+            }
+          },
+          "enhancements": [],
+          "references": [],
+          "related_controls": []
+        }
+      ]
+    }
+  ]
+}

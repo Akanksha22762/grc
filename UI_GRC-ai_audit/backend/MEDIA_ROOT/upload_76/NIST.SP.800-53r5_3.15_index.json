@@ -1,0 +1,41 @@
+{
+  "source_pdf": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_76\\NIST.SP.800-53r5_3.15.pdf",
+  "extraction_method": "toc_text_with_positions",
+  "items": [
+    {
+      "level": 1,
+      "title": "PAGE",
+      "page_label": "229",
+      "page_number": 229,
+      "source_page": 1
+    },
+    {
+      "level": 1,
+      "title": "PAGE",
+      "page_label": "230",
+      "page_number": 230,
+      "source_page": 2
+    },
+    {
+      "level": 1,
+      "title": "PAGE",
+      "page_label": "231",
+      "page_number": 231,
+      "source_page": 3
+    },
+    {
+      "level": 1,
+      "title": "PAGE",
+      "page_label": "232",
+      "page_number": 232,
+      "source_page": 4
+    },
+    {
+      "level": 1,
+      "title": "PAGE",
+      "page_label": "233",
+      "page_number": 233,
+      "source_page": 5
+    }
+  ]
+}

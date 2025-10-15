@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SR-8",
+        "control_title": "NOTIFICATION AGREEMENTS",
+        "start_page": 9,
+        "end_page": 9,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SR-8",
+            "SR-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SR-8",
+                "control_title": "NOTIFICATION AGREEMENTS",
+                "font_size": 11.0,
+                "start_page": 9
+            },
+            {
+                "control_code": "SR-9",
+                "control_title": "TAMPER RESISTANCE AND DETECTION",
+                "font_size": "text_extraction",
+                "start_page": 9
+            }
+        ]
+    },
+    "pdf_file": "SR-8_NOTIFICATION_AGREEMENTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\norganizations to withhold mission or business information from suppliers and may include the\nuse of intermediaries to hide the end use or users of systems, system components, or system\nservices.\nRelated Controls: SC-38.\nControl Enhancements: None.\nReferences: [EO 13873], [SP 800-30], [ISO 27036], [SP 800-161], [IR 7622].\nSR-8 NOTIFICATION AGREEMENTS\nControl: Establish agreements and procedures with entities involved in the supply chain for the\nsystem, system component, or system service for the [Selection (one or more): notification of\nsupply chain compromises; results of assessments or audits; [Assignment: organization-defined\ninformation]]. This\nDiscussion: The establishment of agreements and procedures facilitates communications among publication\nsupply chain entities. Early notification of compromises and potential compromises in the supply\nchain that can potentially adversely affect or have adversely affected organizational systems or\nsystem components is essential for organizations to effectively respond to such incidents. The\nis\nresults of assessments or audits may include open-source information that contributed to a\navailable\ndecision or result and could be used to help the supply chain entity resolve a concern or improve\nits processes.\nRelated Controls: IR-4, IR-6, IR-8. free\nControl Enhancements: None. of\ncharge\nReferences: [FASC18], [41 CFR 201], [EO 13873], [ISO 27036], [SP 800-30], [SP 800-161], [IR\n7622].\nfrom:\nSR-9 TAMPER RESISTANCE AND DETECTION\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl: Implement a tamper protection program for the system, system component, or system\nservice.\nDiscussion: Anti-tamper technologies, tools, and techniques provide a level of protection for\nsystems, system components, and services against many threats, including reverse engineering,\nmodification, and substitution. Strong identification combined with tamper resistance and/or\ntamper detection is essential to protecting systems and components during distribution and\nwhen in use.\nRelated Controls: PE-3, PM-30, SA-15, SI-4, SI-7, SR-3, SR-4, SR-5, SR-10, SR-11.\nControl Enhancements:\n(1) TAMPER RESISTANCE AND DETECTION | MULTIPLE STAGES OF SYSTEM DEVELOPMENT LIFE CYCLE\nEmploy anti-tamper technologies, tools, and techniques throughout the system\ndevelopment life cycle.\nDiscussion: The system development life cycle includes research and development, design,\nmanufacturing, acquisition, delivery, integration, operations and maintenance, and disposal.\nOrganizations use a combination of hardware and software techniques for tamper resistance\nand detection. Organizations use obfuscation and self-checking to make reverse engineering\nand modifications more difficult, time-consuming, and expensive for adversaries. The\ncustomization of systems and system components can make substitutions easier to detect\nand therefore limit damage.\nRelated Controls: SA-3.\nCHAPTER THREE PAGE 371"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\034-3_20_SUPPLY_CHAIN_RISK_MANAGEMENT\\3_20_SUPPLY_CHAIN_RISK_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,93 @@
+PDF Sections Extracted:
+==================================================
+
+Control: SA-1 - POLICY AND PROCEDURES
+Folder: SA-1_POLICY_AND_PROCEDURES/
+PDF File: SA-1_POLICY_AND_PROCEDURES.pdf
+JSON File: SA-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: SA-2 - ALLOCATION OF RESOURCES
+Folder: SA-2_ALLOCATION_OF_RESOURCES/
+PDF File: SA-2_ALLOCATION_OF_RESOURCES.pdf
+JSON File: SA-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: SA-4 - ACQUISITION PROCESS
+Folder: SA-4_ACQUISITION_PROCESS/
+PDF File: SA-4_ACQUISITION_PROCESS.pdf
+JSON File: SA-4_content.json
+Pages: 4-7 (4 pages)
+------------------------------
+Control: SA-5 - SYSTEM DOCUMENTATION
+Folder: SA-5_SYSTEM_DOCUMENTATION/
+PDF File: SA-5_SYSTEM_DOCUMENTATION.pdf
+JSON File: SA-5_content.json
+Pages: 8-8 (1 pages)
+------------------------------
+Control: SA-6 - SOFTWARE USAGE RESTRICTIONS
+Folder: SA-6_SOFTWARE_USAGE_RESTRICTIONS/
+PDF File: SA-6_SOFTWARE_USAGE_RESTRICTIONS.pdf
+JSON File: SA-6_content.json
+Pages: 9-22 (14 pages)
+------------------------------
+Control: SA-9 - EXTERNAL SYSTEM SERVICES
+Folder: SA-9_EXTERNAL_SYSTEM_SERVICES/
+PDF File: SA-9_EXTERNAL_SYSTEM_SERVICES.pdf
+JSON File: SA-9_content.json
+Pages: 23-24 (2 pages)
+------------------------------
+Control: SA-10 - DEVELOPER CONFIGURATION MANAGEMENT
+Folder: SA-10_DEVELOPER_CONFIGURATION_MANAGEMENT/
+PDF File: SA-10_DEVELOPER_CONFIGURATION_MANAGEMENT.pdf
+JSON File: SA-10_content.json
+Pages: 25-27 (3 pages)
+------------------------------
+Control: SA-11 - DEVELOPER TESTING AND EVALUATION
+Folder: SA-11_DEVELOPER_TESTING_AND_EVALUATION/
+PDF File: SA-11_DEVELOPER_TESTING_AND_EVALUATION.pdf
+JSON File: SA-11_content.json
+Pages: 28-31 (4 pages)
+------------------------------
+Control: SA-12 - SUPPLY CHAIN PROTECTION
+Folder: SA-12_SUPPLY_CHAIN_PROTECTION/
+PDF File: SA-12_SUPPLY_CHAIN_PROTECTION.pdf
+JSON File: SA-12_content.json
+Pages: 32-32 (1 pages)
+------------------------------
+Control: SA-14 - CRITICALITY ANALYSIS
+Folder: SA-14_CRITICALITY_ANALYSIS/
+PDF File: SA-14_CRITICALITY_ANALYSIS.pdf
+JSON File: SA-14_content.json
+Pages: 33-35 (3 pages)
+------------------------------
+Control: SA-16 - DEVELOPER-PROVIDED TRAINING
+Folder: SA-16_DEVELOPER_PROVIDED_TRAINING/
+PDF File: SA-16_DEVELOPER_PROVIDED_TRAINING.pdf
+JSON File: SA-16_content.json
+Pages: 36-39 (4 pages)
+------------------------------
+Control: SA-18 - TAMPER RESISTANCE AND DETECTION
+Folder: SA-18_TAMPER_RESISTANCE_AND_DETECTION/
+PDF File: SA-18_TAMPER_RESISTANCE_AND_DETECTION.pdf
+JSON File: SA-18_content.json
+Pages: 40-40 (1 pages)
+------------------------------
+Control: SA-19 - COMPONENT AUTHENTICITY
+Folder: SA-19_COMPONENT_AUTHENTICITY/
+PDF File: SA-19_COMPONENT_AUTHENTICITY.pdf
+JSON File: SA-19_content.json
+Pages: 41-41 (1 pages)
+------------------------------
+Control: SA-22 - UNSUPPORTED SYSTEM COMPONENTS
+Folder: SA-22_UNSUPPORTED_SYSTEM_COMPONENTS/
+PDF File: SA-22_UNSUPPORTED_SYSTEM_COMPONENTS.pdf
+JSON File: SA-22_content.json
+Pages: 42-42 (1 pages)
+------------------------------
+Control: SA-23 - SPECIALIZATION
+Folder: SA-23_SPECIALIZATION/
+PDF File: SA-23_SPECIALIZATION.pdf
+JSON File: SA-23_content.json
+Pages: 43-43 (1 pages)
+------------------------------

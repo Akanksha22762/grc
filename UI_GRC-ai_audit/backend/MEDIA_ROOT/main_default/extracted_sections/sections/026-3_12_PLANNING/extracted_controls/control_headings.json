@@ -1,0 +1,167 @@
+{
+    "control_headings": [
+        {
+            "control_code": "PL-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "PL-2",
+            "control_title": "SYSTEM SECURITY AND PRIVACY PLANS",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "PL-3",
+            "control_title": "SYSTEM SECURITY PLAN UPDATE",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "PL-4",
+            "control_title": "RULES OF BEHAVIOR",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "PL-5",
+            "control_title": "PRIVACY IMPACT ASSESSMENT",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "PL-6",
+            "control_title": "SECURITY-RELATED ACTIVITY PLANNING",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "PL-7",
+            "control_title": "CONCEPT OF OPERATIONS",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "PL-8",
+            "control_title": "SECURITY AND PRIVACY ARCHITECTURES",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "PL-9",
+            "control_title": "CENTRAL MANAGEMENT",
+            "font_size": 11.0,
+            "start_page": 7
+        },
+        {
+            "control_code": "PL-10",
+            "control_title": "BASELINE SELECTION",
+            "font_size": "text_extraction",
+            "start_page": 8
+        },
+        {
+            "control_code": "PL-11",
+            "control_title": "BASELINE TAILORING",
+            "font_size": 11.0,
+            "start_page": 8
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "PL-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "PL-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "PL-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "PL-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PL-1"
+            ]
+        },
+        {
+            "control_code": "PL-2",
+            "control_title": "SYSTEM SECURITY AND PRIVACY PLANS",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "PL-2_SYSTEM_SECURITY_AND_PRIVACY_PLANS",
+            "pdf_file": "PL-2_SYSTEM_SECURITY_AND_PRIVACY_PLANS.pdf",
+            "json_file": "PL-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PL-2"
+            ]
+        },
+        {
+            "control_code": "PL-3",
+            "control_title": "SYSTEM SECURITY PLAN UPDATE",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "PL-3_SYSTEM_SECURITY_PLAN_UPDATE",
+            "pdf_file": "PL-3_SYSTEM_SECURITY_PLAN_UPDATE.pdf",
+            "json_file": "PL-3_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PL-3"
+            ]
+        },
+        {
+            "control_code": "PL-4",
+            "control_title": "RULES OF BEHAVIOR",
+            "start_page": 4,
+            "end_page": 4,
+            "folder_name": "PL-4_RULES_OF_BEHAVIOR",
+            "pdf_file": "PL-4_RULES_OF_BEHAVIOR.pdf",
+            "json_file": "PL-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PL-4"
+            ]
+        },
+        {
+            "control_code": "PL-5",
+            "control_title": "PRIVACY IMPACT ASSESSMENT",
+            "start_page": 5,
+            "end_page": 6,
+            "folder_name": "PL-5_PRIVACY_IMPACT_ASSESSMENT",
+            "pdf_file": "PL-5_PRIVACY_IMPACT_ASSESSMENT.pdf",
+            "json_file": "PL-5_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "PL-5",
+                "PL-6",
+                "PL-7",
+                "PL-8"
+            ]
+        },
+        {
+            "control_code": "PL-9",
+            "control_title": "CENTRAL MANAGEMENT",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "PL-9_CENTRAL_MANAGEMENT",
+            "pdf_file": "PL-9_CENTRAL_MANAGEMENT.pdf",
+            "json_file": "PL-9_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PL-9"
+            ]
+        },
+        {
+            "control_code": "PL-10",
+            "control_title": "BASELINE SELECTION",
+            "start_page": 8,
+            "end_page": 9,
+            "folder_name": "PL-10_BASELINE_SELECTION",
+            "pdf_file": "PL-10_BASELINE_SELECTION.pdf",
+            "json_file": "PL-10_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "PL-10",
+                "PL-11"
+            ]
+        }
+    ]
+}

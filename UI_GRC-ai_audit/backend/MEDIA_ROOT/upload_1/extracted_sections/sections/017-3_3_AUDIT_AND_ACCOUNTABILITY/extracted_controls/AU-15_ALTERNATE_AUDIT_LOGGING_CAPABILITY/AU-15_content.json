@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "AU-15",
+        "control_title": "ALTERNATE AUDIT LOGGING CAPABILITY",
+        "start_page": 17,
+        "end_page": 18,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "AU-15",
+            "AU-16"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AU-15",
+                "control_title": "ALTERNATE AUDIT LOGGING CAPABILITY",
+                "font_size": 11.0,
+                "start_page": 17
+            },
+            {
+                "control_code": "AU-16",
+                "control_title": "CROSS-ORGANIZATIONAL AUDIT LOGGING",
+                "font_size": "text_extraction",
+                "start_page": 17
+            }
+        ]
+    },
+    "pdf_file": "AU-15_ALTERNATE_AUDIT_LOGGING_CAPABILITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: AC-17.\nReferences: None.\nAU-15 ALTERNATE AUDIT LOGGING CAPABILITY\n[Withdrawn: Moved to AU-5(5).]\nAU-16 CROSS-ORGANIZATIONAL AUDIT LOGGING\nControl: Employ [Assignment: organization-defined methods] for coordinating [Assignment:\norganization-defined audit information] among external organizations when audit information is\ntransmitted across organizational boundaries.\nDiscussion: When organizations use systems or services of external organizations, the audit\nThis\nlogging capability necessitates a coordinated, cross-organization approach. For example,\nmaintaining the identity of individuals who request specific services across organizational publication\nboundaries may often be difficult, and doing so may prove to have significant performance and\nprivacy ramifications. Therefore, it is often the case that cross-organizational audit logging simply\ncaptures the identity of individuals who issue requests at the initial system, and subsequent\nsystems record that the requests originated from authorized individuals. Organizations consider is\navailable\nincluding processes for coordinating audit information requirements and protection of audit\ninformation in information exchange agreements.\nRelated Controls: AU-3, AU-6, AU-7, CA-3, PT-7. free\nControl Enhancements: of\ncharge\n(1) CROSS-ORGANIZATIONAL AUDIT LOGGING | IDENTITY PRESERVATION\nPreserve the identity of individuals in cross-organizational audit trails.\nfrom:\nDiscussion: Identity preservation is applied when there is a need to be able to trace actions\nthat are performed across organizational boundaries to a specific individual. https://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: IA-2, IA-4, IA-5, IA-8.\n(2) CROSS-ORGANIZATIONAL AUDIT LOGGING | SHARING OF AUDIT INFORMATION\nProvide cross-organizational audit information to [Assignment: organization-defined\norganizations] based on [Assignment: organization-defined cross-organizational sharing\nagreements].\nDiscussion: Due to the distributed nature of the audit information, cross-organization\nsharing of audit information may be essential for effective analysis of the auditing being\nperformed. For example, the audit records of one organization may not provide sufficient\ninformation to determine the appropriate or inappropriate use of organizational information\nresources by individuals in other organizations. In some instances, only individuals’ home\norganizations have the appropriate knowledge to make such determinations, thus requiring\nthe sharing of audit information among organizations.\nRelated Controls: IR-4, SI-4.\n(3) CROSS-ORGANIZATIONAL AUDITING | DISASSOCIABILITY\nImplement [Assignment: organization-defined measures] to disassociate individuals from\naudit information transmitted across organizational boundaries.\nDiscussion: Preserving identities in audit trails could have privacy ramifications, such as\nenabling the tracking and profiling of individuals, but may not be operationally necessary.\nThese risks could be further amplified when transmitting information across organizational\nboundaries. Implementing privacy-enhancing cryptographic techniques can disassociate\nindividuals from audit information and reduce privacy risk while maintaining accountability.\nCHAPTER THREE PAGE 81"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: None.\nReferences: None.\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 82"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\017-3_3_AUDIT_AND_ACCOUNTABILITY\\3_3_AUDIT_AND_ACCOUNTABILITY.pdf",
+        "total_pages_extracted": 2
+    }
+}

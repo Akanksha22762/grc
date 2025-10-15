@@ -1,0 +1,29 @@
+{
+  "user_id": "1",
+  "task_id": "default_1756582489",
+  "copied_at": "2025-08-31T01:05:02.362826",
+  "total_sections": 3,
+  "successful_copies": 3,
+  "failed_copies": 0,
+  "copied_sections": [
+    {
+      "section_name": "3.1 ACCESS CONTROL",
+      "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.1_ACCESS_CONTROL",
+      "subsections_count": 1,
+      "copied_controls_count": 1
+    },
+    {
+      "section_name": "3.2 AWARENESS AND TRAINING",
+      "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.2_AWARENESS_AND_TRAINING",
+      "subsections_count": 1,
+      "copied_controls_count": 1
+    },
+    {
+      "section_name": "3.3 AUDIT AND ACCOUNTABILITY",
+      "destination_path": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1\\checked_sections\\3.3_AUDIT_AND_ACCOUNTABILITY",
+      "subsections_count": 1,
+      "copied_controls_count": 1
+    }
+  ],
+  "failed_sections": []
+}

@@ -1,0 +1,153 @@
+{
+    "control_headings": [
+        {
+            "control_code": "PS-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "PS-2",
+            "control_title": "POSITION RISK DESIGNATION",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "PS-3",
+            "control_title": "PERSONNEL SCREENING",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "PS-4",
+            "control_title": "PERSONNEL TERMINATION",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "PS-5",
+            "control_title": "PERSONNEL TRANSFER",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "PS-6",
+            "control_title": "ACCESS AGREEMENTS",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "PS-7",
+            "control_title": "EXTERNAL PERSONNEL SECURITY",
+            "font_size": 11.0,
+            "start_page": 6
+        },
+        {
+            "control_code": "PS-8",
+            "control_title": "PERSONNEL SANCTIONS",
+            "font_size": "text_extraction",
+            "start_page": 6
+        },
+        {
+            "control_code": "PS-9",
+            "control_title": "POSITION DESCRIPTIONS",
+            "font_size": 11.0,
+            "start_page": 7
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "PS-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "PS-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "PS-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "PS-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-1"
+            ]
+        },
+        {
+            "control_code": "PS-2",
+            "control_title": "POSITION RISK DESIGNATION",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "PS-2_POSITION_RISK_DESIGNATION",
+            "pdf_file": "PS-2_POSITION_RISK_DESIGNATION.pdf",
+            "json_file": "PS-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-2",
+                "PS-3"
+            ]
+        },
+        {
+            "control_code": "PS-4",
+            "control_title": "PERSONNEL TERMINATION",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "PS-4_PERSONNEL_TERMINATION",
+            "pdf_file": "PS-4_PERSONNEL_TERMINATION.pdf",
+            "json_file": "PS-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-4"
+            ]
+        },
+        {
+            "control_code": "PS-5",
+            "control_title": "PERSONNEL TRANSFER",
+            "start_page": 4,
+            "end_page": 4,
+            "folder_name": "PS-5_PERSONNEL_TRANSFER",
+            "pdf_file": "PS-5_PERSONNEL_TRANSFER.pdf",
+            "json_file": "PS-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-5"
+            ]
+        },
+        {
+            "control_code": "PS-6",
+            "control_title": "ACCESS AGREEMENTS",
+            "start_page": 5,
+            "end_page": 5,
+            "folder_name": "PS-6_ACCESS_AGREEMENTS",
+            "pdf_file": "PS-6_ACCESS_AGREEMENTS.pdf",
+            "json_file": "PS-6_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-6"
+            ]
+        },
+        {
+            "control_code": "PS-7",
+            "control_title": "EXTERNAL PERSONNEL SECURITY",
+            "start_page": 6,
+            "end_page": 6,
+            "folder_name": "PS-7_EXTERNAL_PERSONNEL_SECURITY",
+            "pdf_file": "PS-7_EXTERNAL_PERSONNEL_SECURITY.pdf",
+            "json_file": "PS-7_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-7",
+                "PS-8"
+            ]
+        },
+        {
+            "control_code": "PS-9",
+            "control_title": "POSITION DESCRIPTIONS",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "PS-9_POSITION_DESCRIPTIONS",
+            "pdf_file": "PS-9_POSITION_DESCRIPTIONS.pdf",
+            "json_file": "PS-9_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PS-9"
+            ]
+        }
+    ]
+}

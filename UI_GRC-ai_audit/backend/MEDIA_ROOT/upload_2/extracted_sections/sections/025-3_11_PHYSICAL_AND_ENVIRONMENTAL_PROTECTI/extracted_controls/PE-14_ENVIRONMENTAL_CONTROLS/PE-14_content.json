@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PE-14",
+        "control_title": "ENVIRONMENTAL CONTROLS",
+        "start_page": 11,
+        "end_page": 11,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PE-14"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PE-14",
+                "control_title": "ENVIRONMENTAL CONTROLS",
+                "font_size": "text_extraction",
+                "start_page": 11
+            }
+        ]
+    },
+    "pdf_file": "PE-14_ENVIRONMENTAL_CONTROLS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ninformation within the facility). Notification mechanisms may require independent energy\nsources to ensure that the notification capability is not adversely affected by the fire.\nRelated Controls: None.\n(2) FIRE PROTECTION | SUPPRESSION SYSTEMS — AUTOMATIC ACTIVATION AND NOTIFICATION\n(a) Employ fire suppression systems that activate automatically and notify [Assignment:\norganization-defined personnel or roles] and [Assignment: organization-defined\nemergency responders]; and\n(b) Employ an automatic fire suppression capability when the facility is not staffed on a\ncontinuous basis.\nDiscussion: Organizations can identify specific personnel, roles, and emergency responders\nif individuals on the notification list need to have appropriate access authorizations and/or\nclearances (e.g., to enter to facilities where access is restricted due to the impact level or This\nclassification of information within the facility). Notification mechanisms may require\npublication\nindependent energy sources to ensure that the notification capability is not adversely\naffected by the fire.\nRelated Controls: None.\nis\n(3) FIRE PROTECTION | AUTOMATIC FIRE SUPPRESSION available\n[Withdrawn: Incorporated into PE-13(2).]\n(4) FIRE PROTECTION | INSPECTIONS\nfree\nEnsure that the facility undergoes [Assignment: organization-defined frequency] fire\nof\nprotection inspections by authorized and qualified inspectors and identified deficiencies\ncharge\nare resolved within [Assignment: organization-defined time period].\nDiscussion: Authorized and qualified personnel within the jurisdiction of the organization\nfrom:\ninclude state, county, and city fire inspectors and fire marshals. Organizations provide\nescorts during inspections in situations where the systems that reside within the facilities\nhttps://doi.org/10.6028/NIST.SP.800-53r5\ncontain sensitive information.\nRelated Controls: None.\nReferences: None.\nPE-14 ENVIRONMENTAL CONTROLS\nControl:\na. Maintain [Selection (one or more): temperature; humidity; pressure; radiation; [Assignment:\norganization-defined environmental control]] levels within the facility where the system\nresides at [Assignment: organization-defined acceptable levels]; and\nb. Monitor environmental control levels [Assignment: organization-defined frequency].\nDiscussion: The provision of environmental controls applies primarily to organizational facilities\nthat contain concentrations of system resources (e.g., data centers, mainframe computer rooms,\nand server rooms). Insufficient environmental controls, especially in very harsh environments,\ncan have a significant adverse impact on the availability of systems and system components that\nare needed to support organizational mission and business functions.\nRelated Controls: AT-3, CP-2.\nControl Enhancements:\n(1) ENVIRONMENTAL CONTROLS | AUTOMATIC CONTROLS\nCHAPTER THREE PAGE 189"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\025-3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI\\3_11_PHYSICAL_AND_ENVIRONMENTAL_PROTECTI.pdf",
+        "total_pages_extracted": 1
+    }
+}

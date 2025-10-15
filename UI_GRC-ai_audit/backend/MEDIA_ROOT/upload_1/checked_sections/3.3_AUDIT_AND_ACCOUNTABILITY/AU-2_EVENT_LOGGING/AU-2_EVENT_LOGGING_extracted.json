@@ -1,0 +1,39 @@
+{
+  "families": [
+    {
+      "family_code": "AU",
+      "family_title": "",
+      "controls": [
+        {
+          "id": "AU-2",
+          "title": "EVENT LOGGING",
+          "control_text": "a. Identify the types of events that the system is capable of logging in support of the audit function: [Assignment: organization-defined event types that the system is capable of logging]; b. Coordinate the event logging function with other organizational entities requiring audit- related information to guide and inform the selection criteria for events to be logged; c. Specify the following event types for logging within the system: [Assignment: organization- defined event types (subset of the event types defined in AU-2a.) along with the frequency of (or situation requiring) logging for each identified event type]; d. Provide a rationale for why the event types selected for logging are deemed to be adequate to support after-the-fact investigations of incidents; and e. Review and update the event types selected for logging [Assignment: organization-defined frequency].",
+          "enhancements": [],
+          "references": [],
+          "related_controls": [
+            "AU-12",
+            "CM-3",
+            "CM-5",
+            "CM-6",
+            "CM-13",
+            "IA-3",
+            "MA-4",
+            "MP-4",
+            "PE-3",
+            "PM-21",
+            "PT-2",
+            "PT-7",
+            "RA-8",
+            "SA-8",
+            "SC-18",
+            "SI-3",
+            "SI-4",
+            "SI-7",
+            "SI-10",
+            "SI-11"
+          ]
+        }
+      ]
+    }
+  ]
+}

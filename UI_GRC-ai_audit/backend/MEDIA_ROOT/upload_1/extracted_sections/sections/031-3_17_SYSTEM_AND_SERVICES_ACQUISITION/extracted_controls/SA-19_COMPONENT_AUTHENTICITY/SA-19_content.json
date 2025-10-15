@@ -1,0 +1,46 @@
+{
+    "control_info": {
+        "control_code": "SA-19",
+        "control_title": "COMPONENT AUTHENTICITY",
+        "start_page": 41,
+        "end_page": 41,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SA-19",
+            "SA-20",
+            "SA-21"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SA-19",
+                "control_title": "COMPONENT AUTHENTICITY",
+                "font_size": "text_extraction",
+                "start_page": 41
+            },
+            {
+                "control_code": "SA-20",
+                "control_title": "CUSTOMIZED DEVELOPMENT OF CRITICAL COMPONENTS",
+                "font_size": 11.0,
+                "start_page": 41
+            },
+            {
+                "control_code": "SA-21",
+                "control_title": "DEVELOPER SCREENING",
+                "font_size": "text_extraction",
+                "start_page": 41
+            }
+        ]
+    },
+    "pdf_file": "SA-19_COMPONENT_AUTHENTICITY.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(2) TAMPER RESISTANCE AND DETECTION | INSPECTION OF SYSTEMS OR COMPONENTS\n[Withdrawn: Moved to SR-10.]\nSA-19 COMPONENT AUTHENTICITY\n[Withdrawn: Moved to SR-11.]\nControl Enhancements:\n(1) COMPONENT AUTHENTICITY | ANTI-COUNTERFEIT TRAINING\n[Withdrawn: Moved to SR-11(1).]\n(2) COMPONENT AUTHENTICITY | CONFIGURATION CONTROL FOR COMPONENT SERVICE AND REPAIR\n[Withdrawn: Moved to SR-11(2).]\nThis\n(3) COMPONENT AUTHENTICITY | COMPONENT DISPOSAL\npublication\n[Withdrawn: Moved to SR-12.]\n(4) COMPONENT AUTHENTICITY | ANTI-COUNTERFEIT SCANNING\n[Withdrawn: Moved to SR-11(3).] is\navailable\nSA-20 CUSTOMIZED DEVELOPMENT OF CRITICAL COMPONENTS\nControl: Reimplement or custom develop the following critical system components:\nfree\n[Assignment: organization-defined critical system components].\nof\nDiscussion: Organizations determine that certain system components likely cannot be trusted charge\ndue to specific threats to and vulnerabilities in those components for which there are no viable\nsecurity controls to adequately mitigate risk. Reimplementation or custom development of such\nfrom:\ncomponents may satisfy requirements for higher assurance and is carried out by initiating\nchanges to system components (including hardware, software, and firmware) such that the\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nstandard attacks by adversaries are less likely to succeed. In situations where no alternative\nsourcing is available and organizations choose not to reimplement or custom develop critical\nsystem components, additional controls can be employed. Controls include enhanced auditing,\nrestrictions on source code and system utility access, and protection from deletion of system and\napplication files.\nRelated Controls: CP-2, RA-9, SA-8.\nControl Enhancements: None.\nReferences: [SP 800-160-1].\nSA-21 DEVELOPER SCREENING\nControl: Require that the developer of [Assignment: organization-defined system, system\ncomponent, or system service]:\na. Has appropriate access authorizations as determined by assigned [Assignment: organization-\ndefined official government duties]; and\nb. Satisfies the following additional personnel screening criteria: [Assignment: organization-\ndefined additional personnel screening criteria].\nDiscussion: Developer screening is directed at external developers. Internal developer screening\nis addressed by PS-3. Because the system, system component, or system service may be used in\ncritical activities essential to the national or economic security interests of the United States,\norganizations have a strong interest in ensuring that developers are trustworthy. The degree of\nCHAPTER THREE PAGE 289"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\031-3_17_SYSTEM_AND_SERVICES_ACQUISITION\\3_17_SYSTEM_AND_SERVICES_ACQUISITION.pdf",
+        "total_pages_extracted": 1
+    }
+}

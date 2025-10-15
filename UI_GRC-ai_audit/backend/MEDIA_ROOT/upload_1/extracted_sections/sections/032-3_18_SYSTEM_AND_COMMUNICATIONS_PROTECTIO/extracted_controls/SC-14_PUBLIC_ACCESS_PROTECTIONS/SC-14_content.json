@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-14",
+        "control_title": "PUBLIC ACCESS PROTECTIONS",
+        "start_page": 18,
+        "end_page": 18,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-14",
+            "SC-15"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-14",
+                "control_title": "PUBLIC ACCESS PROTECTIONS",
+                "font_size": 11.0,
+                "start_page": 18
+            },
+            {
+                "control_code": "SC-15",
+                "control_title": "COLLABORATIVE COMPUTING DEVICES AND APPLICATIONS",
+                "font_size": "text_extraction",
+                "start_page": 18
+            }
+        ]
+    },
+    "pdf_file": "SC-14_PUBLIC_ACCESS_PROTECTIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nb. Implement the following types of cryptography required for each specified cryptographic\nuse: [Assignment: organization-defined types of cryptography for each specified\ncryptographic use].\nDiscussion: Cryptography can be employed to support a variety of security solutions, including\nthe protection of classified information and controlled unclassified information, the provision\nand implementation of digital signatures, and the enforcement of information separation when\nauthorized individuals have the necessary clearances but lack the necessary formal access\napprovals. Cryptography can also be used to support random number and hash generation.\nGenerally applicable cryptographic standards include FIPS-validated cryptography and NSA-\napproved cryptography. For example, organizations that need to protect classified information\nmay specify the use of NSA-approved cryptography. Organizations that need to provision and\nimplement digital signatures may specify the use of FIPS-validated cryptography. Cryptography is\nimplemented in accordance with applicable laws, executive orders, directives, regulations, This\npolicies, standards, and guidelines.\npublication\nRelated Controls: AC-2, AC-3, AC-7, AC-17, AC-18, AC-19, AU-9, AU-10, CM-11, CP-9, IA-3, IA-5,\nIA-7, MA-4, MP-2, MP-4, MP-5, SA-4, SA-8, SA-9, SC-8, SC-12, SC-20, SC-23, SC-28, SC-40, SI-3, SI-\n7.\nis\nControl Enhancements: None. available\n(1) CRYPTOGRAPHIC PROTECTION | FIPS-VALIDATED CRYPTOGRAPHY\n[Withdrawn: Incorporated into SC-13.]\nfree\n(2) CRYPTOGRAPHIC PROTECTION | NSA-APPROVED CRYPTOGRAPHY\nof\n[Withdrawn: Incorporated into SC-13.] charge\n(3) CRYPTOGRAPHIC PROTECTION | INDIVIDUALS WITHOUT FORMAL ACCESS APPROVALS\nfrom:\n[Withdrawn: Incorporated into SC-13.]\n(4) CRYPTOGRAPHIC PROTECTION | DIGITAL SIGNATURES https://doi.org/10.6028/NIST.SP.800-53r5\n[Withdrawn: Incorporated into SC-13.]\nReferences: [FIPS 140-3].\nSC-14 PUBLIC ACCESS PROTECTIONS\n[Withdrawn: Incorporated into AC-2, AC-3, AC-5, AC-6, SI-3, SI-4, SI-5, SI-7, and SI-10.]\nSC-15 COLLABORATIVE COMPUTING DEVICES AND APPLICATIONS\nControl:\na. Prohibit remote activation of collaborative computing devices and applications with the\nfollowing exceptions: [Assignment: organization-defined exceptions where remote activation\nis to be allowed]; and\nb. Provide an explicit indication of use to users physically present at the devices.\nDiscussion: Collaborative computing devices and applications include remote meeting devices\nand applications, networked white boards, cameras, and microphones. The explicit indication of\nuse includes signals to users when collaborative computing devices and applications are\nactivated.\nRelated Controls: AC-21, SC-42.\nControl Enhancements:\nCHAPTER THREE PAGE 309"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

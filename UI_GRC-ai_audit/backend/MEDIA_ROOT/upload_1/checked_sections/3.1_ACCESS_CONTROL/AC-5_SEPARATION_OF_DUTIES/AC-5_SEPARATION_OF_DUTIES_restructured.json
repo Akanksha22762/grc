@@ -1,0 +1,55 @@
+{
+  "families": [
+    {
+      "family_code": "AC",
+      "family_title": "",
+      "controls": [
+        {
+          "id": "AC-5",
+          "title": "SEPARATION OF DUTIES",
+          "control_text": {
+            "original_text": "a. Identify and document [Assignment: organization-defined duties of individuals requiring separation]; and b. Define system access authorizations to support separation of duties.",
+            "sub_sections": {
+              "A": {
+                "text": "Identify and document [Assignment: organization-defined duties of individuals requiring separation]; and",
+                "order": 1
+              },
+              "B": {
+                "text": "Define system access authorizations to support separation of duties.",
+                "order": 2
+              }
+            }
+          },
+          "enhancements": [],
+          "references": [],
+          "related_controls": [
+            "PS-2",
+            "SA-8",
+            "SA-17"
+          ]
+        },
+        {
+          "id": "AC-6",
+          "title": "LEAST PRIVILEGE",
+          "control_text": {
+            "original_text": "Employ the principle of least privilege, allowing only authorized accesses for users (or processes acting on behalf of users) that are necessary to accomplish assigned organizational tasks.",
+            "sub_sections": {
+              "main": {
+                "text": "Employ the principle of least privilege, allowing only authorized accesses for users (or processes acting on behalf of users) that are necessary to accomplish assigned organizational tasks.",
+                "order": 1
+              }
+            }
+          },
+          "enhancements": [
+            {
+              "id": "AC-6(1)",
+              "title": "LEAST PRIVILEGE | AUTHORIZE ACCESS TO SECURITY FUNCTIONS"
+            }
+          ],
+          "references": [],
+          "related_controls": []
+        }
+      ]
+    }
+  ]
+}

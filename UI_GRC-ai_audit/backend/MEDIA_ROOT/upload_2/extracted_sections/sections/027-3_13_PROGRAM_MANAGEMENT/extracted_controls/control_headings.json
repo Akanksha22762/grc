@@ -1,0 +1,430 @@
+{
+    "control_headings": [
+        {
+            "control_code": "PM-1",
+            "control_title": "INFORMATION SECURITY PROGRAM PLAN",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "PM-2",
+            "control_title": "INFORMATION SECURITY PROGRAM LEADERSHIP ROLE",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "PM-3",
+            "control_title": "INFORMATION SECURITY AND PRIVACY RESOURCES",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "PM-4",
+            "control_title": "PLAN OF ACTION AND MILESTONES PROCESS",
+            "font_size": 11.0,
+            "start_page": 3
+        },
+        {
+            "control_code": "PM-5",
+            "control_title": "SYSTEM INVENTORY",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "PM-6",
+            "control_title": "MEASURES OF PERFORMANCE",
+            "font_size": 11.0,
+            "start_page": 4
+        },
+        {
+            "control_code": "PM-7",
+            "control_title": "ENTERPRISE ARCHITECTURE",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "PM-8",
+            "control_title": "CRITICAL INFRASTRUCTURE PLAN",
+            "font_size": 11.0,
+            "start_page": 5
+        },
+        {
+            "control_code": "PM-9",
+            "control_title": "RISK MANAGEMENT STRATEGY",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "PM-10",
+            "control_title": "AUTHORIZATION PROCESS",
+            "font_size": 11.0,
+            "start_page": 6
+        },
+        {
+            "control_code": "PM-11",
+            "control_title": "MISSION AND BUSINESS PROCESS DEFINITION",
+            "font_size": "text_extraction",
+            "start_page": 6
+        },
+        {
+            "control_code": "PM-12",
+            "control_title": "INSIDER THREAT PROGRAM",
+            "font_size": 11.0,
+            "start_page": 7
+        },
+        {
+            "control_code": "PM-13",
+            "control_title": "SECURITY AND PRIVACY WORKFORCE",
+            "font_size": 11.0,
+            "start_page": 8
+        },
+        {
+            "control_code": "PM-15",
+            "control_title": "SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS",
+            "font_size": 11.0,
+            "start_page": 9
+        },
+        {
+            "control_code": "PM-17",
+            "control_title": "PROTECTING CONTROLLED UNCLASSIFIED INFORMATION ON EXTERNAL SYSTEMS",
+            "font_size": 11.0,
+            "start_page": 10
+        },
+        {
+            "control_code": "PM-18",
+            "control_title": "PRIVACY PROGRAM PLAN",
+            "font_size": "text_extraction",
+            "start_page": 10
+        },
+        {
+            "control_code": "PM-19",
+            "control_title": "PRIVACY PROGRAM LEADERSHIP ROLE",
+            "font_size": 11.0,
+            "start_page": 11
+        },
+        {
+            "control_code": "PM-20",
+            "control_title": "DISSEMINATION OF PRIVACY PROGRAM INFORMATION",
+            "font_size": "text_extraction",
+            "start_page": 11
+        },
+        {
+            "control_code": "PM-21",
+            "control_title": "ACCOUNTING OF DISCLOSURES",
+            "font_size": 11.0,
+            "start_page": 12
+        },
+        {
+            "control_code": "PM-22",
+            "control_title": "PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT",
+            "font_size": 11.0,
+            "start_page": 13
+        },
+        {
+            "control_code": "PM-23",
+            "control_title": "DATA GOVERNANCE BODY",
+            "font_size": 11.0,
+            "start_page": 14
+        },
+        {
+            "control_code": "PM-24",
+            "control_title": "DATA INTEGRITY BOARD",
+            "font_size": "text_extraction",
+            "start_page": 14
+        },
+        {
+            "control_code": "PM-26",
+            "control_title": "COMPLAINT MANAGEMENT",
+            "font_size": "text_extraction",
+            "start_page": 15
+        },
+        {
+            "control_code": "PM-27",
+            "control_title": "PRIVACY REPORTING",
+            "font_size": 11.0,
+            "start_page": 16
+        },
+        {
+            "control_code": "PM-28",
+            "control_title": "RISK FRAMING",
+            "font_size": "text_extraction",
+            "start_page": 16
+        },
+        {
+            "control_code": "PM-29",
+            "control_title": "RISK MANAGEMENT PROGRAM LEADERSHIP ROLES",
+            "font_size": 11.0,
+            "start_page": 17
+        },
+        {
+            "control_code": "PM-31",
+            "control_title": "CONTINUOUS MONITORING STRATEGY",
+            "font_size": 11.0,
+            "start_page": 18
+        },
+        {
+            "control_code": "PM-32",
+            "control_title": "PURPOSING",
+            "font_size": 11.0,
+            "start_page": 19
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "PM-1",
+            "control_title": "INFORMATION SECURITY PROGRAM PLAN",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "PM-1_INFORMATION_SECURITY_PROGRAM_PLAN",
+            "pdf_file": "PM-1_INFORMATION_SECURITY_PROGRAM_PLAN.pdf",
+            "json_file": "PM-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-1"
+            ]
+        },
+        {
+            "control_code": "PM-2",
+            "control_title": "INFORMATION SECURITY PROGRAM LEADERSHIP ROLE",
+            "start_page": 2,
+            "end_page": 2,
+            "folder_name": "PM-2_INFORMATION_SECURITY_PROGRAM_LEADERSHIP_ROLE",
+            "pdf_file": "PM-2_INFORMATION_SECURITY_PROGRAM_LEADERSHIP_ROLE.pdf",
+            "json_file": "PM-2_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-2",
+                "PM-3"
+            ]
+        },
+        {
+            "control_code": "PM-4",
+            "control_title": "PLAN OF ACTION AND MILESTONES PROCESS",
+            "start_page": 3,
+            "end_page": 3,
+            "folder_name": "PM-4_PLAN_OF_ACTION_AND_MILESTONES_PROCESS",
+            "pdf_file": "PM-4_PLAN_OF_ACTION_AND_MILESTONES_PROCESS.pdf",
+            "json_file": "PM-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-4"
+            ]
+        },
+        {
+            "control_code": "PM-5",
+            "control_title": "SYSTEM INVENTORY",
+            "start_page": 4,
+            "end_page": 4,
+            "folder_name": "PM-5_SYSTEM_INVENTORY",
+            "pdf_file": "PM-5_SYSTEM_INVENTORY.pdf",
+            "json_file": "PM-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-5",
+                "PM-6",
+                "PM-7"
+            ]
+        },
+        {
+            "control_code": "PM-8",
+            "control_title": "CRITICAL INFRASTRUCTURE PLAN",
+            "start_page": 5,
+            "end_page": 5,
+            "folder_name": "PM-8_CRITICAL_INFRASTRUCTURE_PLAN",
+            "pdf_file": "PM-8_CRITICAL_INFRASTRUCTURE_PLAN.pdf",
+            "json_file": "PM-8_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-8",
+                "PM-9"
+            ]
+        },
+        {
+            "control_code": "PM-10",
+            "control_title": "AUTHORIZATION PROCESS",
+            "start_page": 6,
+            "end_page": 6,
+            "folder_name": "PM-10_AUTHORIZATION_PROCESS",
+            "pdf_file": "PM-10_AUTHORIZATION_PROCESS.pdf",
+            "json_file": "PM-10_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-10",
+                "PM-11"
+            ]
+        },
+        {
+            "control_code": "PM-12",
+            "control_title": "INSIDER THREAT PROGRAM",
+            "start_page": 7,
+            "end_page": 7,
+            "folder_name": "PM-12_INSIDER_THREAT_PROGRAM",
+            "pdf_file": "PM-12_INSIDER_THREAT_PROGRAM.pdf",
+            "json_file": "PM-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-12"
+            ]
+        },
+        {
+            "control_code": "PM-13",
+            "control_title": "SECURITY AND PRIVACY WORKFORCE",
+            "start_page": 8,
+            "end_page": 8,
+            "folder_name": "PM-13_SECURITY_AND_PRIVACY_WORKFORCE",
+            "pdf_file": "PM-13_SECURITY_AND_PRIVACY_WORKFORCE.pdf",
+            "json_file": "PM-13_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-13"
+            ]
+        },
+        {
+            "control_code": "PM-15",
+            "control_title": "SECURITY AND PRIVACY GROUPS AND ASSOCIATIONS",
+            "start_page": 9,
+            "end_page": 9,
+            "folder_name": "PM-15_SECURITY_AND_PRIVACY_GROUPS_AND_ASSOCIATIONS",
+            "pdf_file": "PM-15_SECURITY_AND_PRIVACY_GROUPS_AND_ASSOCIATIONS.pdf",
+            "json_file": "PM-15_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-15"
+            ]
+        },
+        {
+            "control_code": "PM-17",
+            "control_title": "PROTECTING CONTROLLED UNCLASSIFIED INFORMATION ON EXTERNAL SYSTEMS",
+            "start_page": 10,
+            "end_page": 10,
+            "folder_name": "PM-17_PROTECTING_CONTROLLED_UNCLASSIFIED_INFORMATION_ON_EXTERNAL_SYSTEMS",
+            "pdf_file": "PM-17_PROTECTING_CONTROLLED_UNCLASSIFIED_INFORMATION_ON_EXTERNAL_SYSTEMS.pdf",
+            "json_file": "PM-17_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-17",
+                "PM-18"
+            ]
+        },
+        {
+            "control_code": "PM-19",
+            "control_title": "PRIVACY PROGRAM LEADERSHIP ROLE",
+            "start_page": 11,
+            "end_page": 11,
+            "folder_name": "PM-19_PRIVACY_PROGRAM_LEADERSHIP_ROLE",
+            "pdf_file": "PM-19_PRIVACY_PROGRAM_LEADERSHIP_ROLE.pdf",
+            "json_file": "PM-19_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-19",
+                "PM-20"
+            ]
+        },
+        {
+            "control_code": "PM-21",
+            "control_title": "ACCOUNTING OF DISCLOSURES",
+            "start_page": 12,
+            "end_page": 12,
+            "folder_name": "PM-21_ACCOUNTING_OF_DISCLOSURES",
+            "pdf_file": "PM-21_ACCOUNTING_OF_DISCLOSURES.pdf",
+            "json_file": "PM-21_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-21"
+            ]
+        },
+        {
+            "control_code": "PM-22",
+            "control_title": "PERSONALLY IDENTIFIABLE INFORMATION QUALITY MANAGEMENT",
+            "start_page": 13,
+            "end_page": 13,
+            "folder_name": "PM-22_PERSONALLY_IDENTIFIABLE_INFORMATION_QUALITY_MANAGEMENT",
+            "pdf_file": "PM-22_PERSONALLY_IDENTIFIABLE_INFORMATION_QUALITY_MANAGEMENT.pdf",
+            "json_file": "PM-22_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-22"
+            ]
+        },
+        {
+            "control_code": "PM-23",
+            "control_title": "DATA GOVERNANCE BODY",
+            "start_page": 14,
+            "end_page": 14,
+            "folder_name": "PM-23_DATA_GOVERNANCE_BODY",
+            "pdf_file": "PM-23_DATA_GOVERNANCE_BODY.pdf",
+            "json_file": "PM-23_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-23",
+                "PM-24"
+            ]
+        },
+        {
+            "control_code": "PM-26",
+            "control_title": "COMPLAINT MANAGEMENT",
+            "start_page": 15,
+            "end_page": 15,
+            "folder_name": "PM-26_COMPLAINT_MANAGEMENT",
+            "pdf_file": "PM-26_COMPLAINT_MANAGEMENT.pdf",
+            "json_file": "PM-26_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-26"
+            ]
+        },
+        {
+            "control_code": "PM-27",
+            "control_title": "PRIVACY REPORTING",
+            "start_page": 16,
+            "end_page": 16,
+            "folder_name": "PM-27_PRIVACY_REPORTING",
+            "pdf_file": "PM-27_PRIVACY_REPORTING.pdf",
+            "json_file": "PM-27_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-27",
+                "PM-28"
+            ]
+        },
+        {
+            "control_code": "PM-29",
+            "control_title": "RISK MANAGEMENT PROGRAM LEADERSHIP ROLES",
+            "start_page": 17,
+            "end_page": 17,
+            "folder_name": "PM-29_RISK_MANAGEMENT_PROGRAM_LEADERSHIP_ROLES",
+            "pdf_file": "PM-29_RISK_MANAGEMENT_PROGRAM_LEADERSHIP_ROLES.pdf",
+            "json_file": "PM-29_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-29"
+            ]
+        },
+        {
+            "control_code": "PM-31",
+            "control_title": "CONTINUOUS MONITORING STRATEGY",
+            "start_page": 18,
+            "end_page": 18,
+            "folder_name": "PM-31_CONTINUOUS_MONITORING_STRATEGY",
+            "pdf_file": "PM-31_CONTINUOUS_MONITORING_STRATEGY.pdf",
+            "json_file": "PM-31_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-31"
+            ]
+        },
+        {
+            "control_code": "PM-32",
+            "control_title": "PURPOSING",
+            "start_page": 19,
+            "end_page": 19,
+            "folder_name": "PM-32_PURPOSING",
+            "pdf_file": "PM-32_PURPOSING.pdf",
+            "json_file": "PM-32_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "PM-32"
+            ]
+        }
+    ]
+}

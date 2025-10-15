@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-7",
+        "control_title": "UNSUCCESSFUL LOGON ATTEMPTS",
+        "start_page": 22,
+        "end_page": 22,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-7"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-7",
+                "control_title": "UNSUCCESSFUL LOGON ATTEMPTS",
+                "font_size": "text_extraction",
+                "start_page": 22
+            }
+        ]
+    },
+    "pdf_file": "AC-7_UNSUCCESSFUL_LOGON_ATTEMPTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nprevention mechanisms or malicious code protection mechanisms. Preventing non-\nprivileged users from executing privileged functions is enforced by AC-3.\nRelated Controls: None.\nReferences: None.\nAC-7 UNSUCCESSFUL LOGON ATTEMPTS\nControl:\na. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon\nattempts by a user during a [Assignment: organization-defined time period]; and\nb. Automatically [Selection (one or more): lock the account or node for an [Assignment:\norganization-defined time period]; lock the account or node until released by an\nThis\nadministrator; delay next logon prompt per [Assignment: organization-defined delay\nalgorithm]; notify system administrator; take other [Assignment: organization-defined publication\naction]] when the maximum number of unsuccessful attempts is exceeded.\nDiscussion: The need to limit unsuccessful logon attempts and take subsequent action when the\nmaximum number of attempts is exceeded applies regardless of whether the logon occurs via a is\nlocal or network connection. Due to the potential for denial of service, automatic lockouts available\ninitiated by systems are usually temporary and automatically release after a predetermined,\norganization-defined time period. If a delay algorithm is selected, organizations may employ\ndifferent algorithms for different components of the system based on the capabilities of those free\ncomponents. Responses to unsuccessful logon attempts may be implemented at the operating\nof\nsystem and the application levels. Organization-defined actions that may be taken when the charge\nnumber of allowed consecutive invalid logon attempts is exceeded include prompting the user to\nanswer a secret question in addition to the username and password, invoking a lockdown mode\nfrom:\nwith limited user capabilities (instead of full lockout), allowing users to only logon from specified\nInternet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nuser profiles such as location, time of day, IP address, device, or Media Access Control (MAC)\naddress. If automatic system lockout or execution of a delay algorithm is not implemented in\nsupport of the availability objective, organizations consider a combination of other actions to\nhelp prevent brute force attacks. In addition to the above, organizations can prompt users to\nrespond to a secret question before the number of allowed unsuccessful logon attempts is\nexceeded. Automatically unlocking an account after a specified period of time is generally not\npermitted. However, exceptions may be required based on operational mission or need.\nRelated Controls: AC-2, AC-9, AU-2, AU-6, IA-5.\nControl Enhancements:\n(1) UNSUCCESSFUL LOGON ATTEMPTS | AUTOMATIC ACCOUNT LOCK\n[Withdrawn: Incorporated into AC-7.]\n(2) UNSUCCESSFUL LOGON ATTEMPTS | PURGE OR WIPE MOBILE DEVICE\nPurge or wipe information from [Assignment: organization-defined mobile devices] based\non [Assignment: organization-defined purging or wiping requirements and techniques]\nafter [Assignment: organization-defined number] consecutive, unsuccessful device logon\nattempts.\nDiscussion: A mobile device is a computing device that has a small form factor such that it\ncan be carried by a single individual; is designed to operate without a physical connection;\npossesses local, non-removable or removable data storage; and includes a self-contained\npower source. Purging or wiping the device applies only to mobile devices for which the\norganization-defined number of unsuccessful logons occurs. The logon is to the mobile\nCHAPTER THREE PAGE 39"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

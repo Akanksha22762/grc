@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PL-4",
+        "control_title": "RULES OF BEHAVIOR",
+        "start_page": 4,
+        "end_page": 4,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PL-4"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PL-4",
+                "control_title": "RULES OF BEHAVIOR",
+                "font_size": "text_extraction",
+                "start_page": 4
+            }
+        ]
+    },
+    "pdf_file": "PL-4_RULES_OF_BEHAVIOR.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPL-4 RULES OF BEHAVIOR\nControl:\na. Establish and provide to individuals requiring access to the system, the rules that describe\ntheir responsibilities and expected behavior for information and system usage, security, and\nprivacy;\nb. Receive a documented acknowledgment from such individuals, indicating that they have\nread, understand, and agree to abide by the rules of behavior, before authorizing access to\ninformation and the system;\nc. Review and update the rules of behavior [Assignment: organization-defined frequency]; and\nd. Require individuals who have acknowledged a previous version of the rules of behavior to\nread and re-acknowledge [Selection (one or more): [Assignment: organization-defined This\nfrequency]; when the rules are revised or updated].\npublication\nDiscussion: Rules of behavior represent a type of access agreement for organizational users.\nOther types of access agreements include nondisclosure agreements, conflict-of-interest\nagreements, and acceptable use agreements (see PS-6). Organizations consider rules of behavior\nbased on individual user roles and responsibilities and differentiate between rules that apply to is\navailable\nprivileged users and rules that apply to general users. Establishing rules of behavior for some\ntypes of non-organizational users, including individuals who receive information from federal\nsystems, is often not feasible given the large number of such users and the limited nature of their\nfree\ninteractions with the systems. Rules of behavior for organizational and non-organizational users\ncan also be established in AC-8. The related controls section provides a list of controls that are of\nrelevant to organizational rules of behavior. PL-4b, the documented acknowledgment portion of charge\nthe control, may be satisfied by the literacy training and awareness and role-based training\nprograms conducted by organizations if such training includes rules of behavior. Documented\nfrom:\nacknowledgements for rules of behavior include electronic or physical signatures and electronic\nagreement check boxes or radio buttons.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: AC-2, AC-6, AC-8, AC-9, AC-17, AC-18, AC-19, AC-20, AT-2, AT-3, CM-11, IA-2,\nIA-4, IA-5, MP-7, PS-6, PS-8, SA-5, SI-12.\nControl Enhancements:\n(1) RULES OF BEHAVIOR | SOCIAL MEDIA AND EXTERNAL SITE/APPLICATION USAGE RESTRICTIONS\nInclude in the rules of behavior, restrictions on:\n(a) Use of social media, social networking sites, and external sites/applications;\n(b) Posting organizational information on public websites; and\n(c) Use of organization-provided identifiers (e.g., email addresses) and authentication\nsecrets (e.g., passwords) for creating accounts on external sites/applications.\nDiscussion: Social media, social networking, and external site/application usage restrictions\naddress rules of behavior related to the use of social media, social networking, and external\nsites when organizational personnel are using such sites for official duties or in the conduct\nof official business, when organizational information is involved in social media and social\nnetworking transactions, and when personnel access social media and networking sites from\norganizational systems. Organizations also address specific rules that prevent unauthorized\nentities from obtaining non-public organizational information from social media and\nnetworking sites either directly or through inference. Non-public information includes\npersonally identifiable information and system account information.\nRelated Controls: AC-22, AU-13.\nReferences: [OMB A-130], [SP 800-18].\nCHAPTER THREE PAGE 197"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\026-3_12_PLANNING\\3_12_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

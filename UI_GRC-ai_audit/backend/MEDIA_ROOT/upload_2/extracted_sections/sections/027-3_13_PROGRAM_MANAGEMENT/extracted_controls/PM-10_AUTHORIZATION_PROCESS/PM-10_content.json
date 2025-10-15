@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PM-10",
+        "control_title": "AUTHORIZATION PROCESS",
+        "start_page": 6,
+        "end_page": 6,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-10",
+            "PM-11"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-10",
+                "control_title": "AUTHORIZATION PROCESS",
+                "font_size": 11.0,
+                "start_page": 6
+            },
+            {
+                "control_code": "PM-11",
+                "control_title": "MISSION AND BUSINESS PROCESS DEFINITION",
+                "font_size": "text_extraction",
+                "start_page": 6
+            }
+        ]
+    },
+    "pdf_file": "PM-10_AUTHORIZATION_PROCESS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: An organization-wide risk management strategy includes an expression of the\nsecurity and privacy risk tolerance for the organization, security and privacy risk mitigation\nstrategies, acceptable risk assessment methodologies, a process for evaluating security and\nprivacy risk across the organization with respect to the organization’s risk tolerance, and\napproaches for monitoring risk over time. The senior accountable official for risk management\n(agency head or designated official) aligns information security management processes with\nstrategic, operational, and budgetary planning processes. The risk executive function, led by the\nsenior accountable official for risk management, can facilitate consistent application of the risk\nmanagement strategy organization-wide. The risk management strategy can be informed by\nsecurity and privacy risk-related inputs from other sources, both internal and external to the\norganization, to ensure that the strategy is broad-based and comprehensive. The supply chain\nrisk management strategy described in PM-30 can also provide useful inputs to the organization-\nwide risk management strategy.\nThis\nRelated Controls: AC-1, AU-1, AT-1, CA-1, CA-2, CA-5, CA-6, CA-7, CM-1, CP-1, IA-1, IR-1, MA-1,\npublication\nMP-1, PE-1, PL-1, PL-2, PM-2, PM-8, PM-18, PM-28, PM-30, PS-1, PT-1, PT-2, PT-3, RA-1, RA-3,\nRA-9, SA-1, SA-4, SC-1, SC-38, SI-1, SI-12, SR-1, SR-2.\nControl Enhancements: None.\nis\nReferences: [OMB A-130], [SP 800-30], [SP 800-37], [SP 800-39], [SP 800-161], [IR 8023]. available\nPM-10 AUTHORIZATION PROCESS\nfree\nControl:\nof\na. Manage the security and privacy state of organizational systems and the environments in\ncharge\nwhich those systems operate through authorization processes;\nb. Designate individuals to fulfill specific roles and responsibilities within the organizational risk\nfrom:\nmanagement process; and\nc. Integrate the authorization processes into an organization-wide risk management program. https://doi.org/10.6028/NIST.SP.800-53r5\nDiscussion: Authorization processes for organizational systems and environments of operation\nrequire the implementation of an organization-wide risk management process and associated\nsecurity and privacy standards and guidelines. Specific roles for risk management processes\ninclude a risk executive (function) and designated authorizing officials for each organizational\nsystem and common control provider. The authorization processes for the organization are\nintegrated with continuous monitoring processes to facilitate ongoing understanding and\nacceptance of security and privacy risks to organizational operations, organizational assets,\nindividuals, other organizations, and the Nation.\nRelated Controls: CA-6, CA-7, PL-2.\nControl Enhancements: None.\nReferences: [SP 800-37], [SP 800-39], [SP 800-181].\nPM-11 MISSION AND BUSINESS PROCESS DEFINITION\nControl:\na. Define organizational mission and business processes with consideration for information\nsecurity and privacy and the resulting risk to organizational operations, organizational assets,\nindividuals, other organizations, and the Nation; and\nb. Determine information protection and personally identifiable information processing needs\narising from the defined mission and business processes; and\nCHAPTER THREE PAGE 208"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

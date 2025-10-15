@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CM-2",
+        "control_title": "BASELINE CONFIGURATION",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-2"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-2",
+                "control_title": "BASELINE CONFIGURATION",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "CM-2_BASELINE_CONFIGURATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nCM-2 BASELINE CONFIGURATION\nControl:\na. Develop, document, and maintain under configuration control, a current baseline\nconfiguration of the system; and\nb. Review and update the baseline configuration of the system:\n1. [Assignment: organization-defined frequency];\n2. When required due to [Assignment: organization-defined circumstances]; and\n3. When system components are installed or upgraded.\nDiscussion: Baseline configurations for systems and system components include connectivity,\noperational, and communications aspects of systems. Baseline configurations are documented, This\nformally reviewed, and agreed-upon specifications for systems or configuration items within\npublication\nthose systems. Baseline configurations serve as a basis for future builds, releases, or changes to\nsystems and include security and privacy control implementations, operational procedures,\ninformation about system components, network topology, and logical placement of components\nin the system architecture. Maintaining baseline configurations requires creating new baselines\nis\nas organizational systems change over time. Baseline configurations of systems reflect the available\ncurrent enterprise architecture.\nRelated Controls: AC-19, AU-6, CA-9, CM-1, CM-3, CM-5, CM-6, CM-8, CM-9, CP-9, CP-10, CP-12,\nfree\nMA-2, PL-8, PM-5, SA-8, SA-10, SA-15, SC-18.\nof\nControl Enhancements:\ncharge\n(1) BASELINE CONFIGURATION | REVIEWS AND UPDATES\n[Withdrawn: Incorporated into CM-2.] from:\n(2) BASELINE CONFIGURATION | AUTOMATION SUPPORT FOR ACCURACY AND CURRENCY\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nMaintain the currency, completeness, accuracy, and availability of the baseline\nconfiguration of the system using [Assignment: organization-defined automated\nmechanisms].\nDiscussion: Automated mechanisms that help organizations maintain consistent baseline\nconfigurations for systems include configuration management tools, hardware, software,\nfirmware inventory tools, and network management tools. Automated tools can be used at\nthe organization level, mission and business process level, or system level on workstations,\nservers, notebook computers, network components, or mobile devices. Tools can be used to\ntrack version numbers on operating systems, applications, types of software installed, and\ncurrent patch levels. Automation support for accuracy and currency can be satisfied by the\nimplementation of CM-8(2) for organizations that combine system component inventory and\nbaseline configuration activities.\nRelated Controls: CM-7, IA-3, RA-5.\n(3) BASELINE CONFIGURATION | RETENTION OF PREVIOUS CONFIGURATIONS\nRetain [Assignment: organization-defined number] of previous versions of baseline\nconfigurations of the system to support rollback.\nDiscussion: Retaining previous versions of baseline configurations to support rollback\ninclude hardware, software, firmware, configuration files, configuration records, and\nassociated documentation.\nRelated Controls: None.\n(4) BASELINE CONFIGURATION | UNAUTHORIZED SOFTWARE\nCHAPTER THREE PAGE 97"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\upload_default",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

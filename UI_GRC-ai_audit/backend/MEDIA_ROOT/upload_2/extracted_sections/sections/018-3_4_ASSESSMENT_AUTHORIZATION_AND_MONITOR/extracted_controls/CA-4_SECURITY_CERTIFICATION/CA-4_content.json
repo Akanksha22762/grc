@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "CA-4",
+        "control_title": "SECURITY CERTIFICATION",
+        "start_page": 6,
+        "end_page": 6,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CA-4",
+            "CA-5"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CA-4",
+                "control_title": "SECURITY CERTIFICATION",
+                "font_size": 11.0,
+                "start_page": 6
+            },
+            {
+                "control_code": "CA-5",
+                "control_title": "PLAN OF ACTION AND MILESTONES",
+                "font_size": "text_extraction",
+                "start_page": 6
+            }
+        ]
+    },
+    "pdf_file": "CA-4_SECURITY_CERTIFICATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n[Withdrawn: Moved to SC-7(5).]\n(6) INFORMATION EXCHANGE | TRANSFER AUTHORIZATIONS\nVerify that individuals or systems transferring data between interconnecting systems have\nthe requisite authorizations (i.e., write permissions or privileges) prior to accepting such\ndata.\nDiscussion: To prevent unauthorized individuals and systems from making information\ntransfers to protected systems, the protected system verifies—via independent means—\nwhether the individual or system attempting to transfer information is authorized to do so.\nVerification of the authorization to transfer information also applies to control plane traffic\n(e.g., routing and DNS) and services (e.g., authenticated SMTP relays).\nRelated Controls: AC-2, AC-3, AC-4.\nThis\n(7) INFORMATION EXCHANGE |TRANSITIVE INFORMATION EXCHANGES\n(a) Identify transitive (downstream) information exchanges with other systems through publication\nthe systems identified in CA-3a; and\n(b) Take measures to ensure that transitive (downstream) information exchanges cease\nwhen the controls on identified transitive (downstream) systems cannot be verified or\nis\nvalidated. available\nDiscussion: Transitive or “downstream” information exchanges are information exchanges\nbetween the system or systems with which the organizational system exchanges information\nand other systems. For mission-essential systems, services, and applications, including high free\nvalue assets, it is necessary to identify such information exchanges. The transparency of the\nof\ncontrols or protection measures in place in such downstream systems connected directly or\ncharge\nindirectly to organizational systems is essential to understanding the security and privacy\nrisks resulting from those information exchanges. Organizational systems can inherit risk\nfrom downstream systems through transitive connections and information exchanges, which from:\ncan make the organizational systems more susceptible to threats, hazards, and adverse\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nimpacts.\nRelated Controls: SC-7.\nReferences: [OMB A-130], [FIPS 199], [SP 800-47].\nCA-4 SECURITY CERTIFICATION\n[Withdrawn: Incorporated into CA-2.]\nCA-5 PLAN OF ACTION AND MILESTONES\nControl:\na. Develop a plan of action and milestones for the system to document the planned\nremediation actions of the organization to correct weaknesses or deficiencies noted during\nthe assessment of the controls and to reduce or eliminate known vulnerabilities in the\nsystem; and\nb. Update existing plan of action and milestones [Assignment: organization-defined frequency]\nbased on the findings from control assessments, independent audits or reviews, and\ncontinuous monitoring activities.\nDiscussion: Plans of action and milestones are useful for any type of organization to track\nplanned remedial actions. Plans of action and milestones are required in authorization packages\nand subject to federal reporting requirements established by OMB.\nRelated Controls: CA-2, CA-7, PM-4, PM-9, RA-7, SI-2, SI-12.\nCHAPTER THREE PAGE 88"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\018-3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR\\3_4_ASSESSMENT_AUTHORIZATION_AND_MONITOR.pdf",
+        "total_pages_extracted": 1
+    }
+}

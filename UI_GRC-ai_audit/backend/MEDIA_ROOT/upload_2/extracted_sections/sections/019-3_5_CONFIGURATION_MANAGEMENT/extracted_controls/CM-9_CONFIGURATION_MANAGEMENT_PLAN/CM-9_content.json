@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CM-9",
+        "control_title": "CONFIGURATION MANAGEMENT PLAN",
+        "start_page": 15,
+        "end_page": 15,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CM-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CM-9",
+                "control_title": "CONFIGURATION MANAGEMENT PLAN",
+                "font_size": 11.0,
+                "start_page": 15
+            }
+        ]
+    },
+    "pdf_file": "CM-9_CONFIGURATION_MANAGEMENT_PLAN.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nDiscussion: Organizations may implement centralized system component inventories that\ninclude components from all organizational systems. Centralized repositories of component\ninventories provide opportunities for efficiencies in accounting for organizational hardware,\nsoftware, and firmware assets. Such repositories may also help organizations rapidly identify\nthe location and responsible individuals of components that have been compromised,\nbreached, or are otherwise in need of mitigation actions. Organizations ensure that the\nresulting centralized inventories include system-specific information required for proper\ncomponent accountability.\nRelated Controls: None.\n(8) SYSTEM COMPONENT INVENTORY | AUTOMATED LOCATION TRACKING\nSupport the tracking of system components by geographic location using [Assignment:\norganization-defined automated mechanisms].\nThis\nDiscussion: The use of automated mechanisms to track the location of system components\ncan increase the accuracy of component inventories. Such capability may help organizations publication\nrapidly identify the location and responsible individuals of system components that have\nbeen compromised, breached, or are otherwise in need of mitigation actions. The use of\ntracking mechanisms can be coordinated with senior agency officials for privacy if there are\nis\nimplications that affect individual privacy.\navailable\nRelated Controls: None.\n(9) SYSTEM COMPONENT INVENTORY | ASSIGNMENT OF COMPONENTS TO SYSTEMS\nfree\n(a) Assign system components to a system; and\nof\n(b) Receive an acknowledgement from [Assignment: organization-defined personnel or\ncharge\nroles] of this assignment.\nDiscussion: System components that are not assigned to a system may be unmanaged, lack\nfrom:\nthe required protection, and become an organizational vulnerability.\nRelated Controls: None. https://doi.org/10.6028/NIST.SP.800-53r5\nReferences: [OMB A-130], [SP 800-57-1], [SP 800-57-2], [SP 800-57-3], [SP 800-128], [IR 8011-2],\n[IR 8011-3].\nCM-9 CONFIGURATION MANAGEMENT PLAN\nControl: Develop, document, and implement a configuration management plan for the system\nthat:\na. Addresses roles, responsibilities, and configuration management processes and procedures;\nb. Establishes a process for identifying configuration items throughout the system\ndevelopment life cycle and for managing the configuration of the configuration items;\nc. Defines the configuration items for the system and places the configuration items under\nconfiguration management;\nd. Is reviewed and approved by [Assignment: organization-defined personnel or roles]; and\ne. Protects the configuration management plan from unauthorized disclosure and\nmodification.\nDiscussion: Configuration management activities occur throughout the system development life\ncycle. As such, there are developmental configuration management activities (e.g., the control of\ncode and software libraries) and operational configuration management activities (e.g., control\nof installed components and how the components are configured). Configuration management\nplans satisfy the requirements in configuration management policies while being tailored to\nCHAPTER THREE PAGE 110"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\019-3_5_CONFIGURATION_MANAGEMENT\\3_5_CONFIGURATION_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

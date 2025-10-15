@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-32",
+        "control_title": "SYSTEM PARTITIONING",
+        "start_page": 29,
+        "end_page": 29,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-32"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-32",
+                "control_title": "SYSTEM PARTITIONING",
+                "font_size": 11.0,
+                "start_page": 29
+            }
+        ]
+    },
+    "pdf_file": "SC-32_SYSTEM_PARTITIONING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\na. Perform a covert channel analysis to identify those aspects of communications within the\nsystem that are potential avenues for covert [Selection (one or more): storage; timing]\nchannels; and\nb. Estimate the maximum bandwidth of those channels.\nDiscussion: Developers are in the best position to identify potential areas within systems that\nmight lead to covert channels. Covert channel analysis is a meaningful activity when there is the\npotential for unauthorized information flows across security domains, such as in the case of\nsystems that contain export-controlled information and have connections to external networks\n(i.e., networks that are not controlled by organizations). Covert channel analysis is also useful for\nmultilevel secure systems, multiple security level systems, and cross-domain systems.\nRelated Controls: AC-3, AC-4, SA-8, SI-11.\nThis\nControl Enhancements:\npublication\n(1) COVERT CHANNEL ANALYSIS | TEST COVERT CHANNELS FOR EXPLOITABILITY\nTest a subset of the identified covert channels to determine the channels that are\nexploitable.\nDiscussion: None. is\navailable\nRelated Controls: None.\n(2) COVERT CHANNEL ANALYSIS | MAXIMUM BANDWIDTH\nfree\nReduce the maximum bandwidth for identified covert [Selection (one or more): storage;\ntiming] channels to [Assignment: organization-defined values]. of\ncharge\nDiscussion: The complete elimination of covert channels, especially covert timing channels,\nis usually not possible without significant performance impacts.\nRelated Controls: None. from:\n(3) COVERT CHANNEL ANALYSIS | MEASURE BANDWIDTH IN OPERATIONAL ENVIRONMENTS https://doi.org/10.6028/NIST.SP.800-53r5\nMeasure the bandwidth of [Assignment: organization-defined subset of identified covert\nchannels] in the operational environment of the system.\nDiscussion: Measuring covert channel bandwidth in specified operational environments\nhelps organizations determine how much information can be covertly leaked before such\nleakage adversely affects mission or business functions. Covert channel bandwidth may be\nsignificantly different when measured in settings that are independent of the specific\nenvironments of operation, including laboratories or system development environments.\nRelated Controls: None.\nReferences: None.\nSC-32 SYSTEM PARTITIONING\nControl: Partition the system into [Assignment: organization-defined system components]\nresiding in separate [Selection: physical; logical] domains or environments based on [Assignment:\norganization-defined circumstances for physical or logical separation of components].\nDiscussion: System partitioning is part of a defense-in-depth protection strategy. Organizations\ndetermine the degree of physical separation of system components. Physical separation options\ninclude physically distinct components in separate racks in the same room, critical components in\nseparate rooms, and geographical separation of critical components. Security categorization can\nguide the selection of candidates for domain partitioning. Managed interfaces restrict or prohibit\nnetwork access and information flow among partitioned system components.\nRelated Controls: AC-4, AC-6, SA-8, SC-2, SC-3, SC-7, SC-36.\nCHAPTER THREE PAGE 320"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

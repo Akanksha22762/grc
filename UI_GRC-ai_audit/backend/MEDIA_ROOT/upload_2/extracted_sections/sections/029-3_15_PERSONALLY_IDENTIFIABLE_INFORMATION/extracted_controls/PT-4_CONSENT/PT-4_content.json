@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PT-4",
+        "control_title": "CONSENT",
+        "start_page": 4,
+        "end_page": 4,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PT-4"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PT-4",
+                "control_title": "CONSENT",
+                "font_size": "text_extraction",
+                "start_page": 4
+            }
+        ]
+    },
+    "pdf_file": "PT-4_CONSENT.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nControl Enhancements:\n(1) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES | DATA TAGGING\nAttach data tags containing the following purposes to [Assignment: organization-defined\nelements of personally identifiable information]: [Assignment: organization-defined\nprocessing purposes].\nDiscussion: Data tags support the tracking of processing purposes by conveying the\npurposes along with the relevant elements of personally identifiable information throughout\nthe system. By conveying the processing purposes in a data tag along with the personally\nidentifiable information as the information transits a system, a system owner or operator\ncan identify whether a change in processing would be compatible with the identified and\ndocumented purposes. Data tags may also support the use of automated tools.\nRelated Controls: CA-6, CM-12, PM-5, PM-22, SC-16, SC-43, SI-10, SI-15, SI-19. This\n(2) PERSONALLY IDENTIFIABLE INFORMATION PROCESSING PURPOSES | AUTOMATION publication\nTrack processing purposes of personally identifiable information using [Assignment:\norganization-defined automated mechanisms].\nDiscussion: Automated mechanisms augment tracking of the processing purposes.\nis\nRelated Controls: CA-6, CM-12, PM-5, PM-22, SC-16, SC-43, SI-10, SI-15, SI-19. available\nReferences: [PRIVACT], [OMB A-130], [IR 8112].\nfree\nPT-4 CONSENT\nof\nControl: Implement [Assignment: organization-defined tools or mechanisms] for individuals to\ncharge\nconsent to the processing of their personally identifiable information prior to its collection that\nfacilitate individuals’ informed decision-making.\nfrom:\nDiscussion: Consent allows individuals to participate in making decisions about the processing of\ntheir information and transfers some of the risk that arises from the processing of personally https://doi.org/10.6028/NIST.SP.800-53r5\nidentifiable information from the organization to an individual. Consent may be required by\napplicable laws, executive orders, directives, regulations, policies, standards, or guidelines.\nOtherwise, when selecting consent as a control, organizations consider whether individuals can\nbe reasonably expected to understand and accept the privacy risks that arise from their\nauthorization. Organizations consider whether other controls may more effectively mitigate\nprivacy risk either alone or in conjunction with consent. Organizations also consider any\ndemographic or contextual factors that may influence the understanding or behavior of\nindividuals with respect to the processing carried out by the system or organization. When\nsoliciting consent from individuals, organizations consider the appropriate mechanism for\nobtaining consent, including the type of consent (e.g., opt-in, opt-out), how to properly\nauthenticate and identity proof individuals and how to obtain consent through electronic means.\nIn addition, organizations consider providing a mechanism for individuals to revoke consent once\nit has been provided, as appropriate. Finally, organizations consider usability factors to help\nindividuals understand the risks being accepted when providing consent, including the use of\nplain language and avoiding technical jargon.\nRelated Controls: AC-16, PT-2, PT-5.\nControl Enhancements:\n(1) CONSENT | TAILORED CONSENT\nProvide [Assignment: organization-defined mechanisms] to allow individuals to tailor\nprocessing permissions to selected elements of personally identifiable information.\nCHAPTER THREE PAGE 232"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\029-3_15_PERSONALLY_IDENTIFIABLE_INFORMATION\\3_15_PERSONALLY_IDENTIFIABLE_INFORMATION.pdf",
+        "total_pages_extracted": 1
+    }
+}

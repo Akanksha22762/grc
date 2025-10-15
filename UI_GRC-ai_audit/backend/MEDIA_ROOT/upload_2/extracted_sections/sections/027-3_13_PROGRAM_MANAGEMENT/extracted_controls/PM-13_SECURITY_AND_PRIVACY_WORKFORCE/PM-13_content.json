@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-13",
+        "control_title": "SECURITY AND PRIVACY WORKFORCE",
+        "start_page": 8,
+        "end_page": 8,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-13"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-13",
+                "control_title": "SECURITY AND PRIVACY WORKFORCE",
+                "font_size": 11.0,
+                "start_page": 8
+            }
+        ]
+    },
+    "pdf_file": "PM-13_SECURITY_AND_PRIVACY_WORKFORCE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nparticipation of a legal team, including consultation with the senior agency official for privacy,\nensures that monitoring activities are performed in accordance with applicable laws, executive\norders, directives, regulations, policies, standards, and guidelines.\nRelated Controls: AC-6, AT-2, AU-6, AU-7, AU-10, AU-12, AU-13, CA-7, IA-4, IR-4, MP-7, PE-2, PM-\n16, PS-3, PS-4, PS-5, PS-7, PS-8, SC-7, SC-38, SI-4, PM-14.\nControl Enhancements: None.\nReferences: [EO 13587], [NITP12], [ODNI NITP].\nPM-13 SECURITY AND PRIVACY WORKFORCE\nControl: Establish a security and privacy workforce development and improvement program.\nDiscussion: Security and privacy workforce development and improvement programs include This\ndefining the knowledge, skills, and abilities needed to perform security and privacy duties and\npublication\ntasks; developing role-based training programs for individuals assigned security and privacy roles\nand responsibilities; and providing standards and guidelines for measuring and building individual\nqualifications for incumbents and applicants for security- and privacy-related positions. Such\nworkforce development and improvement programs can also include security and privacy career\nis\npaths to encourage security and privacy professionals to advance in the field and fill positions available\nwith greater responsibility. The programs encourage organizations to fill security- and privacy-\nrelated positions with qualified personnel. Security and privacy workforce development and\nimprovement programs are complementary to organizational security awareness and training free\nprograms and focus on developing and institutionalizing the core security and privacy capabilities\nof\nof personnel needed to protect organizational operations, assets, and individuals.\ncharge\nRelated Controls: AT-2, AT-3.\nControl Enhancements: None. from:\nReferences: [OMB A-130], [SP 800-181].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nPM-14 TESTING, TRAINING, AND MONITORING\nControl:\na. Implement a process for ensuring that organizational plans for conducting security and\nprivacy testing, training, and monitoring activities associated with organizational systems:\n1. Are developed and maintained; and\n2. Continue to be executed; and\nb. Review testing, training, and monitoring plans for consistency with the organizational risk\nmanagement strategy and organization-wide priorities for risk response actions.\nDiscussion: A process for organization-wide security and privacy testing, training, and monitoring\nhelps ensure that organizations provide oversight for testing, training, and monitoring activities\nand that those activities are coordinated. With the growing importance of continuous monitoring\nprograms, the implementation of information security and privacy across the three levels of the\nrisk management hierarchy and the widespread use of common controls, organizations\ncoordinate and consolidate the testing and monitoring activities that are routinely conducted as\npart of ongoing assessments supporting a variety of controls. Security and privacy training\nactivities, while focused on individual systems and specific roles, require coordination across all\norganizational elements. Testing, training, and monitoring plans and activities are informed by\ncurrent threat and vulnerability assessments.\nRelated Controls: AT-2, AT-3, CA-7, CP-4, IR-3, PM-12, SI-4.\nCHAPTER THREE PAGE 210"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-44",
+        "control_title": "DETONATION CHAMBERS",
+        "start_page": 37,
+        "end_page": 37,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-44",
+            "SC-45"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-44",
+                "control_title": "DETONATION CHAMBERS",
+                "font_size": 11.0,
+                "start_page": 37
+            },
+            {
+                "control_code": "SC-45",
+                "control_title": "SYSTEM TIME SYNCHRONIZATION",
+                "font_size": "text_extraction",
+                "start_page": 37
+            }
+        ]
+    },
+    "pdf_file": "SC-44_DETONATION_CHAMBERS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nb. Authorize, monitor, and control the use of such components within the system.\nDiscussion: Usage restrictions apply to all system components including but not limited to\nmobile code, mobile devices, wireless access, and wired and wireless peripheral components\n(e.g., copiers, printers, scanners, optical devices, and other similar technologies). The usage\nrestrictions and implementation guidelines are based on the potential for system components to\ncause damage to the system and help to ensure that only authorized system use occurs.\nRelated Controls: AC-18, AC-19, CM-6, SC-7, SC-18.\nControl Enhancements: None.\nReferences: [OMB A-130], [SP 800-124].\nSC-44 DETONATION CHAMBERS\nThis\nControl: Employ a detonation chamber capability within [Assignment: organization-defined\npublication\nsystem, system component, or location].\nDiscussion: Detonation chambers, also known as dynamic execution environments, allow\norganizations to open email attachments, execute untrusted or suspicious applications, and\nexecute Universal Resource Locator requests in the safety of an isolated environment or a is\navailable\nvirtualized sandbox. Protected and isolated execution environments provide a means of\ndetermining whether the associated attachments or applications contain malicious code. While\nrelated to the concept of deception nets, the employment of detonation chambers is not\nfree\nintended to maintain a long-term environment in which adversaries can operate and their\nactions can be observed. Rather, detonation chambers are intended to quickly identify malicious of\ncode and either reduce the likelihood that the code is propagated to user environments of charge\noperation or prevent such propagation completely.\nRelated Controls: SC-7, SC-18, SC-25, SC-26, SC-30, SC-35, SC-39, SI-3, SI-7. from:\nControl Enhancements: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nReferences: [SP 800-177].\nSC-45 SYSTEM TIME SYNCHRONIZATION\nControl: Synchronize system clocks within and between systems and system components.\nDiscussion: Time synchronization of system clocks is essential for the correct execution of many\nsystem services, including identification and authentication processes that involve certificates\nand time-of-day restrictions as part of access control. Denial of service or failure to deny expired\ncredentials may result without properly synchronized clocks within and between systems and\nsystem components. Time is commonly expressed in Coordinated Universal Time (UTC), a\nmodern continuation of Greenwich Mean Time (GMT), or local time with an offset from UTC. The\ngranularity of time measurements refers to the degree of synchronization between system clocks\nand reference clocks, such as clocks synchronizing within hundreds of milliseconds or tens of\nmilliseconds. Organizations may define different time granularities for system components. Time\nservice can be critical to other security capabilities—such as access control and identification and\nauthentication—depending on the nature of the mechanisms used to support the capabilities.\nRelated Controls: AC-3, AU-8, IA-2, IA-8.\nControl Enhancements:\n(1) SYSTEM TIME SYNCHRONIZATION | SYNCHRONIZATION WITH AUTHORITATIVE TIME SOURCE\n(a) Compare the internal system clocks [Assignment: organization-defined frequency]\nwith [Assignment: organization-defined authoritative time source]; and\nCHAPTER THREE PAGE 328"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

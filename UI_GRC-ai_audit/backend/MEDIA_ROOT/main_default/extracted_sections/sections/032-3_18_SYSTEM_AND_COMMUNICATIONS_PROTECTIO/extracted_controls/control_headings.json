@@ -1,0 +1,662 @@
+{
+    "control_headings": [
+        {
+            "control_code": "SC-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "font_size": 11.0,
+            "start_page": 1
+        },
+        {
+            "control_code": "SC-2",
+            "control_title": "SEPARATION OF SYSTEM AND USER FUNCTIONALITY",
+            "font_size": "text_extraction",
+            "start_page": 2
+        },
+        {
+            "control_code": "SC-3",
+            "control_title": "SECURITY FUNCTION ISOLATION",
+            "font_size": 11.0,
+            "start_page": 2
+        },
+        {
+            "control_code": "SC-4",
+            "control_title": "INFORMATION IN SHARED SYSTEM RESOURCES",
+            "font_size": "text_extraction",
+            "start_page": 4
+        },
+        {
+            "control_code": "SC-5",
+            "control_title": "DENIAL-OF-SERVICE PROTECTION",
+            "font_size": "text_extraction",
+            "start_page": 5
+        },
+        {
+            "control_code": "SC-6",
+            "control_title": "RESOURCE AVAILABILITY",
+            "font_size": 11.0,
+            "start_page": 6
+        },
+        {
+            "control_code": "SC-8",
+            "control_title": "TRANSMISSION CONFIDENTIALITY AND INTEGRITY",
+            "font_size": 11.0,
+            "start_page": 13
+        },
+        {
+            "control_code": "SC-9",
+            "control_title": "TRANSMISSION CONFIDENTIALITY",
+            "font_size": 11.0,
+            "start_page": 15
+        },
+        {
+            "control_code": "SC-10",
+            "control_title": "NETWORK DISCONNECT",
+            "font_size": "text_extraction",
+            "start_page": 15
+        },
+        {
+            "control_code": "SC-11",
+            "control_title": "TRUSTED PATH",
+            "font_size": "text_extraction",
+            "start_page": 15
+        },
+        {
+            "control_code": "SC-12",
+            "control_title": "CRYPTOGRAPHIC KEY ESTABLISHMENT AND MANAGEMENT",
+            "font_size": 11.0,
+            "start_page": 16
+        },
+        {
+            "control_code": "SC-13",
+            "control_title": "CRYPTOGRAPHIC PROTECTION",
+            "font_size": 11.0,
+            "start_page": 17
+        },
+        {
+            "control_code": "SC-14",
+            "control_title": "PUBLIC ACCESS PROTECTIONS",
+            "font_size": 11.0,
+            "start_page": 18
+        },
+        {
+            "control_code": "SC-15",
+            "control_title": "COLLABORATIVE COMPUTING DEVICES AND APPLICATIONS",
+            "font_size": "text_extraction",
+            "start_page": 18
+        },
+        {
+            "control_code": "SC-16",
+            "control_title": "TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES",
+            "font_size": 11.0,
+            "start_page": 19
+        },
+        {
+            "control_code": "SC-17",
+            "control_title": "PUBLIC KEY INFRASTRUCTURE CERTIFICATES",
+            "font_size": 11.0,
+            "start_page": 20
+        },
+        {
+            "control_code": "SC-18",
+            "control_title": "MOBILE CODE",
+            "font_size": "text_extraction",
+            "start_page": 20
+        },
+        {
+            "control_code": "SC-19",
+            "control_title": "VOICE OVER INTERNET PROTOCOL",
+            "font_size": 11.0,
+            "start_page": 22
+        },
+        {
+            "control_code": "SC-23",
+            "control_title": "SESSION AUTHENTICITY",
+            "font_size": "text_extraction",
+            "start_page": 23
+        },
+        {
+            "control_code": "SC-24",
+            "control_title": "FAIL IN KNOWN STATE",
+            "font_size": 11.0,
+            "start_page": 24
+        },
+        {
+            "control_code": "SC-25",
+            "control_title": "THIN NODES",
+            "font_size": "text_extraction",
+            "start_page": 24
+        },
+        {
+            "control_code": "SC-26",
+            "control_title": "DECOYS",
+            "font_size": "text_extraction",
+            "start_page": 25
+        },
+        {
+            "control_code": "SC-27",
+            "control_title": "PLATFORM-INDEPENDENT APPLICATIONS",
+            "font_size": 11.0,
+            "start_page": 25
+        },
+        {
+            "control_code": "SC-28",
+            "control_title": "PROTECTION OF INFORMATION AT REST",
+            "font_size": "text_extraction",
+            "start_page": 25
+        },
+        {
+            "control_code": "SC-29",
+            "control_title": "HETEROGENEITY",
+            "font_size": 11.0,
+            "start_page": 26
+        },
+        {
+            "control_code": "SC-31",
+            "control_title": "COVERT CHANNEL ANALYSIS",
+            "font_size": 11.0,
+            "start_page": 28
+        },
+        {
+            "control_code": "SC-32",
+            "control_title": "SYSTEM PARTITIONING",
+            "font_size": 11.0,
+            "start_page": 29
+        },
+        {
+            "control_code": "SC-33",
+            "control_title": "TRANSMISSION PREPARATION INTEGRITY",
+            "font_size": 11.0,
+            "start_page": 30
+        },
+        {
+            "control_code": "SC-34",
+            "control_title": "NON-MODIFIABLE EXECUTABLE PROGRAMS",
+            "font_size": "text_extraction",
+            "start_page": 30
+        },
+        {
+            "control_code": "SC-35",
+            "control_title": "EXTERNAL MALICIOUS CODE IDENTIFICATION",
+            "font_size": 11.0,
+            "start_page": 31
+        },
+        {
+            "control_code": "SC-36",
+            "control_title": "DISTRIBUTED PROCESSING AND STORAGE",
+            "font_size": "text_extraction",
+            "start_page": 31
+        },
+        {
+            "control_code": "SC-37",
+            "control_title": "OUT-OF-BAND CHANNELS",
+            "font_size": 11.0,
+            "start_page": 32
+        },
+        {
+            "control_code": "SC-38",
+            "control_title": "OPERATIONS SECURITY",
+            "font_size": "text_extraction",
+            "start_page": 32
+        },
+        {
+            "control_code": "SC-40",
+            "control_title": "WIRELESS LINK PROTECTION",
+            "font_size": 11.0,
+            "start_page": 33
+        },
+        {
+            "control_code": "SC-42",
+            "control_title": "SENSOR CAPABILITY AND DATA",
+            "font_size": "text_extraction",
+            "start_page": 35
+        },
+        {
+            "control_code": "SC-43",
+            "control_title": "USAGE RESTRICTIONS",
+            "font_size": 11.0,
+            "start_page": 36
+        },
+        {
+            "control_code": "SC-44",
+            "control_title": "DETONATION CHAMBERS",
+            "font_size": 11.0,
+            "start_page": 37
+        },
+        {
+            "control_code": "SC-45",
+            "control_title": "SYSTEM TIME SYNCHRONIZATION",
+            "font_size": "text_extraction",
+            "start_page": 37
+        },
+        {
+            "control_code": "SC-46",
+            "control_title": "CROSS DOMAIN POLICY ENFORCEMENT",
+            "font_size": 11.0,
+            "start_page": 38
+        },
+        {
+            "control_code": "SC-47",
+            "control_title": "ALTERNATE COMMUNICATIONS PATHS",
+            "font_size": "text_extraction",
+            "start_page": 38
+        },
+        {
+            "control_code": "SC-48",
+            "control_title": "SENSOR RELOCATION",
+            "font_size": "text_extraction",
+            "start_page": 39
+        },
+        {
+            "control_code": "SC-49",
+            "control_title": "HARDWARE-ENFORCED SEPARATION AND POLICY ENFORCEMENT",
+            "font_size": 11.0,
+            "start_page": 39
+        },
+        {
+            "control_code": "SC-50",
+            "control_title": "SOFTWARE-ENFORCED SEPARATION AND POLICY ENFORCEMENT",
+            "font_size": "text_extraction",
+            "start_page": 39
+        },
+        {
+            "control_code": "SC-51",
+            "control_title": "HARDWARE-BASED PROTECTION",
+            "font_size": 11.0,
+            "start_page": 40
+        }
+    ],
+    "control_sections": [
+        {
+            "control_code": "SC-1",
+            "control_title": "POLICY AND PROCEDURES",
+            "start_page": 1,
+            "end_page": 1,
+            "folder_name": "SC-1_POLICY_AND_PROCEDURES",
+            "pdf_file": "SC-1_POLICY_AND_PROCEDURES.pdf",
+            "json_file": "SC-1_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-1"
+            ]
+        },
+        {
+            "control_code": "SC-2",
+            "control_title": "SEPARATION OF SYSTEM AND USER FUNCTIONALITY",
+            "start_page": 2,
+            "end_page": 3,
+            "folder_name": "SC-2_SEPARATION_OF_SYSTEM_AND_USER_FUNCTIONALITY",
+            "pdf_file": "SC-2_SEPARATION_OF_SYSTEM_AND_USER_FUNCTIONALITY.pdf",
+            "json_file": "SC-2_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SC-2",
+                "SC-3"
+            ]
+        },
+        {
+            "control_code": "SC-4",
+            "control_title": "INFORMATION IN SHARED SYSTEM RESOURCES",
+            "start_page": 4,
+            "end_page": 4,
+            "folder_name": "SC-4_INFORMATION_IN_SHARED_SYSTEM_RESOURCES",
+            "pdf_file": "SC-4_INFORMATION_IN_SHARED_SYSTEM_RESOURCES.pdf",
+            "json_file": "SC-4_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-4"
+            ]
+        },
+        {
+            "control_code": "SC-5",
+            "control_title": "DENIAL-OF-SERVICE PROTECTION",
+            "start_page": 5,
+            "end_page": 5,
+            "folder_name": "SC-5_DENIAL_OF_SERVICE_PROTECTION",
+            "pdf_file": "SC-5_DENIAL_OF_SERVICE_PROTECTION.pdf",
+            "json_file": "SC-5_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-5"
+            ]
+        },
+        {
+            "control_code": "SC-6",
+            "control_title": "RESOURCE AVAILABILITY",
+            "start_page": 6,
+            "end_page": 12,
+            "folder_name": "SC-6_RESOURCE_AVAILABILITY",
+            "pdf_file": "SC-6_RESOURCE_AVAILABILITY.pdf",
+            "json_file": "SC-6_content.json",
+            "total_pages_in_section": 7,
+            "controls_in_section": [
+                "SC-6"
+            ]
+        },
+        {
+            "control_code": "SC-8",
+            "control_title": "TRANSMISSION CONFIDENTIALITY AND INTEGRITY",
+            "start_page": 13,
+            "end_page": 14,
+            "folder_name": "SC-8_TRANSMISSION_CONFIDENTIALITY_AND_INTEGRITY",
+            "pdf_file": "SC-8_TRANSMISSION_CONFIDENTIALITY_AND_INTEGRITY.pdf",
+            "json_file": "SC-8_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SC-8"
+            ]
+        },
+        {
+            "control_code": "SC-9",
+            "control_title": "TRANSMISSION CONFIDENTIALITY",
+            "start_page": 15,
+            "end_page": 15,
+            "folder_name": "SC-9_TRANSMISSION_CONFIDENTIALITY",
+            "pdf_file": "SC-9_TRANSMISSION_CONFIDENTIALITY.pdf",
+            "json_file": "SC-9_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-9",
+                "SC-10",
+                "SC-11"
+            ]
+        },
+        {
+            "control_code": "SC-12",
+            "control_title": "CRYPTOGRAPHIC KEY ESTABLISHMENT AND MANAGEMENT",
+            "start_page": 16,
+            "end_page": 16,
+            "folder_name": "SC-12_CRYPTOGRAPHIC_KEY_ESTABLISHMENT_AND_MANAGEMENT",
+            "pdf_file": "SC-12_CRYPTOGRAPHIC_KEY_ESTABLISHMENT_AND_MANAGEMENT.pdf",
+            "json_file": "SC-12_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-12"
+            ]
+        },
+        {
+            "control_code": "SC-13",
+            "control_title": "CRYPTOGRAPHIC PROTECTION",
+            "start_page": 17,
+            "end_page": 17,
+            "folder_name": "SC-13_CRYPTOGRAPHIC_PROTECTION",
+            "pdf_file": "SC-13_CRYPTOGRAPHIC_PROTECTION.pdf",
+            "json_file": "SC-13_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-13"
+            ]
+        },
+        {
+            "control_code": "SC-14",
+            "control_title": "PUBLIC ACCESS PROTECTIONS",
+            "start_page": 18,
+            "end_page": 18,
+            "folder_name": "SC-14_PUBLIC_ACCESS_PROTECTIONS",
+            "pdf_file": "SC-14_PUBLIC_ACCESS_PROTECTIONS.pdf",
+            "json_file": "SC-14_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-14",
+                "SC-15"
+            ]
+        },
+        {
+            "control_code": "SC-16",
+            "control_title": "TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES",
+            "start_page": 19,
+            "end_page": 19,
+            "folder_name": "SC-16_TRANSMISSION_OF_SECURITY_AND_PRIVACY_ATTRIBUTES",
+            "pdf_file": "SC-16_TRANSMISSION_OF_SECURITY_AND_PRIVACY_ATTRIBUTES.pdf",
+            "json_file": "SC-16_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-16"
+            ]
+        },
+        {
+            "control_code": "SC-17",
+            "control_title": "PUBLIC KEY INFRASTRUCTURE CERTIFICATES",
+            "start_page": 20,
+            "end_page": 21,
+            "folder_name": "SC-17_PUBLIC_KEY_INFRASTRUCTURE_CERTIFICATES",
+            "pdf_file": "SC-17_PUBLIC_KEY_INFRASTRUCTURE_CERTIFICATES.pdf",
+            "json_file": "SC-17_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SC-17",
+                "SC-18"
+            ]
+        },
+        {
+            "control_code": "SC-19",
+            "control_title": "VOICE OVER INTERNET PROTOCOL",
+            "start_page": 22,
+            "end_page": 22,
+            "folder_name": "SC-19_VOICE_OVER_INTERNET_PROTOCOL",
+            "pdf_file": "SC-19_VOICE_OVER_INTERNET_PROTOCOL.pdf",
+            "json_file": "SC-19_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-19"
+            ]
+        },
+        {
+            "control_code": "SC-23",
+            "control_title": "SESSION AUTHENTICITY",
+            "start_page": 23,
+            "end_page": 23,
+            "folder_name": "SC-23_SESSION_AUTHENTICITY",
+            "pdf_file": "SC-23_SESSION_AUTHENTICITY.pdf",
+            "json_file": "SC-23_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-23"
+            ]
+        },
+        {
+            "control_code": "SC-24",
+            "control_title": "FAIL IN KNOWN STATE",
+            "start_page": 24,
+            "end_page": 24,
+            "folder_name": "SC-24_FAIL_IN_KNOWN_STATE",
+            "pdf_file": "SC-24_FAIL_IN_KNOWN_STATE.pdf",
+            "json_file": "SC-24_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-24",
+                "SC-25"
+            ]
+        },
+        {
+            "control_code": "SC-26",
+            "control_title": "DECOYS",
+            "start_page": 25,
+            "end_page": 25,
+            "folder_name": "SC-26_DECOYS",
+            "pdf_file": "SC-26_DECOYS.pdf",
+            "json_file": "SC-26_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-26",
+                "SC-27",
+                "SC-28"
+            ]
+        },
+        {
+            "control_code": "SC-29",
+            "control_title": "HETEROGENEITY",
+            "start_page": 26,
+            "end_page": 27,
+            "folder_name": "SC-29_HETEROGENEITY",
+            "pdf_file": "SC-29_HETEROGENEITY.pdf",
+            "json_file": "SC-29_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SC-29"
+            ]
+        },
+        {
+            "control_code": "SC-31",
+            "control_title": "COVERT CHANNEL ANALYSIS",
+            "start_page": 28,
+            "end_page": 28,
+            "folder_name": "SC-31_COVERT_CHANNEL_ANALYSIS",
+            "pdf_file": "SC-31_COVERT_CHANNEL_ANALYSIS.pdf",
+            "json_file": "SC-31_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-31"
+            ]
+        },
+        {
+            "control_code": "SC-32",
+            "control_title": "SYSTEM PARTITIONING",
+            "start_page": 29,
+            "end_page": 29,
+            "folder_name": "SC-32_SYSTEM_PARTITIONING",
+            "pdf_file": "SC-32_SYSTEM_PARTITIONING.pdf",
+            "json_file": "SC-32_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-32"
+            ]
+        },
+        {
+            "control_code": "SC-33",
+            "control_title": "TRANSMISSION PREPARATION INTEGRITY",
+            "start_page": 30,
+            "end_page": 30,
+            "folder_name": "SC-33_TRANSMISSION_PREPARATION_INTEGRITY",
+            "pdf_file": "SC-33_TRANSMISSION_PREPARATION_INTEGRITY.pdf",
+            "json_file": "SC-33_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-33",
+                "SC-34"
+            ]
+        },
+        {
+            "control_code": "SC-35",
+            "control_title": "EXTERNAL MALICIOUS CODE IDENTIFICATION",
+            "start_page": 31,
+            "end_page": 31,
+            "folder_name": "SC-35_EXTERNAL_MALICIOUS_CODE_IDENTIFICATION",
+            "pdf_file": "SC-35_EXTERNAL_MALICIOUS_CODE_IDENTIFICATION.pdf",
+            "json_file": "SC-35_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-35",
+                "SC-36"
+            ]
+        },
+        {
+            "control_code": "SC-37",
+            "control_title": "OUT-OF-BAND CHANNELS",
+            "start_page": 32,
+            "end_page": 32,
+            "folder_name": "SC-37_OUT_OF_BAND_CHANNELS",
+            "pdf_file": "SC-37_OUT_OF_BAND_CHANNELS.pdf",
+            "json_file": "SC-37_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-37",
+                "SC-38"
+            ]
+        },
+        {
+            "control_code": "SC-40",
+            "control_title": "WIRELESS LINK PROTECTION",
+            "start_page": 33,
+            "end_page": 34,
+            "folder_name": "SC-40_WIRELESS_LINK_PROTECTION",
+            "pdf_file": "SC-40_WIRELESS_LINK_PROTECTION.pdf",
+            "json_file": "SC-40_content.json",
+            "total_pages_in_section": 2,
+            "controls_in_section": [
+                "SC-40"
+            ]
+        },
+        {
+            "control_code": "SC-42",
+            "control_title": "SENSOR CAPABILITY AND DATA",
+            "start_page": 35,
+            "end_page": 35,
+            "folder_name": "SC-42_SENSOR_CAPABILITY_AND_DATA",
+            "pdf_file": "SC-42_SENSOR_CAPABILITY_AND_DATA.pdf",
+            "json_file": "SC-42_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-42"
+            ]
+        },
+        {
+            "control_code": "SC-43",
+            "control_title": "USAGE RESTRICTIONS",
+            "start_page": 36,
+            "end_page": 36,
+            "folder_name": "SC-43_USAGE_RESTRICTIONS",
+            "pdf_file": "SC-43_USAGE_RESTRICTIONS.pdf",
+            "json_file": "SC-43_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-43"
+            ]
+        },
+        {
+            "control_code": "SC-44",
+            "control_title": "DETONATION CHAMBERS",
+            "start_page": 37,
+            "end_page": 37,
+            "folder_name": "SC-44_DETONATION_CHAMBERS",
+            "pdf_file": "SC-44_DETONATION_CHAMBERS.pdf",
+            "json_file": "SC-44_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-44",
+                "SC-45"
+            ]
+        },
+        {
+            "control_code": "SC-46",
+            "control_title": "CROSS DOMAIN POLICY ENFORCEMENT",
+            "start_page": 38,
+            "end_page": 38,
+            "folder_name": "SC-46_CROSS_DOMAIN_POLICY_ENFORCEMENT",
+            "pdf_file": "SC-46_CROSS_DOMAIN_POLICY_ENFORCEMENT.pdf",
+            "json_file": "SC-46_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-46",
+                "SC-47"
+            ]
+        },
+        {
+            "control_code": "SC-48",
+            "control_title": "SENSOR RELOCATION",
+            "start_page": 39,
+            "end_page": 39,
+            "folder_name": "SC-48_SENSOR_RELOCATION",
+            "pdf_file": "SC-48_SENSOR_RELOCATION.pdf",
+            "json_file": "SC-48_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-48",
+                "SC-49",
+                "SC-50"
+            ]
+        },
+        {
+            "control_code": "SC-51",
+            "control_title": "HARDWARE-BASED PROTECTION",
+            "start_page": 40,
+            "end_page": 40,
+            "folder_name": "SC-51_HARDWARE_BASED_PROTECTION",
+            "pdf_file": "SC-51_HARDWARE_BASED_PROTECTION.pdf",
+            "json_file": "SC-51_content.json",
+            "total_pages_in_section": 1,
+            "controls_in_section": [
+                "SC-51"
+            ]
+        }
+    ]
+}

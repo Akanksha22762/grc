@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "PS-2",
+        "control_title": "POSITION RISK DESIGNATION",
+        "start_page": 2,
+        "end_page": 2,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-2",
+            "PS-3"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-2",
+                "control_title": "POSITION RISK DESIGNATION",
+                "font_size": 11.0,
+                "start_page": 2
+            },
+            {
+                "control_code": "PS-3",
+                "control_title": "PERSONNEL SCREENING",
+                "font_size": "text_extraction",
+                "start_page": 2
+            }
+        ]
+    },
+    "pdf_file": "PS-2_POSITION_RISK_DESIGNATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPS-2 POSITION RISK DESIGNATION\nControl:\na. Assign a risk designation to all organizational positions;\nb. Establish screening criteria for individuals filling those positions; and\nc. Review and update position risk designations [Assignment: organization-defined frequency].\nDiscussion: Position risk designations reflect Office of Personnel Management (OPM) policy and\nguidance. Proper position designation is the foundation of an effective and consistent suitability\nand personnel security program. The Position Designation System (PDS) assesses the duties and\nresponsibilities of a position to determine the degree of potential damage to the efficiency or\nintegrity of the service due to misconduct of an incumbent of a position and establishes the risk\nlevel of that position. The PDS assessment also determines if the duties and responsibilities of This\nthe position present the potential for position incumbents to bring about a material adverse\npublication\neffect on national security and the degree of that potential effect, which establishes the\nsensitivity level of a position. The results of the assessment determine what level of investigation\nis conducted for a position. Risk designations can guide and inform the types of authorizations\nthat individuals receive when accessing organizational information and information systems.\nis\nPosition screening criteria include explicit information security role appointment requirements. available\nParts 1400 and 731 of Title 5, Code of Federal Regulations, establish the requirements for\norganizations to evaluate relevant covered positions for a position sensitivity and position risk\ndesignation commensurate with the duties and responsibilities of those positions. free\nRelated Controls: AC-5, AT-3, PE-2, PE-3, PL-2, PS-3, PS-6, SA-5, SA-21, SI-12. of\ncharge\nControl Enhancements: None.\nReferences: [5 CFR 731], [SP 800-181].\nfrom:\nPS-3 PERSONNEL SCREENING\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl:\na. Screen individuals prior to authorizing access to the system; and\nb. Rescreen individuals in accordance with [Assignment: organization-defined conditions\nrequiring rescreening and, where rescreening is so indicated, the frequency of rescreening].\nDiscussion: Personnel screening and rescreening activities reflect applicable laws, executive\norders, directives, regulations, policies, standards, guidelines, and specific criteria established for\nthe risk designations of assigned positions. Examples of personnel screening include background\ninvestigations and agency checks. Organizations may define different rescreening conditions and\nfrequencies for personnel accessing systems based on types of information processed, stored, or\ntransmitted by the systems.\nRelated Controls: AC-2, IA-4, MA-5, PE-2, PM-12, PS-2, PS-6, PS-7, SA-21.\nControl Enhancements:\n(1) PERSONNEL SCREENING | CLASSIFIED INFORMATION\nVerify that individuals accessing a system processing, storing, or transmitting classified\ninformation are cleared and indoctrinated to the highest classification level of the\ninformation to which they have access on the system.\nDiscussion: Classified information is the most sensitive information that the Federal\nGovernment processes, stores, or transmits. It is imperative that individuals have the\nrequisite security clearances and system access authorizations prior to gaining access to such\nCHAPTER THREE PAGE 223"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PS-6",
+        "control_title": "ACCESS AGREEMENTS",
+        "start_page": 5,
+        "end_page": 5,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PS-6"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PS-6",
+                "control_title": "ACCESS AGREEMENTS",
+                "font_size": "text_extraction",
+                "start_page": 5
+            }
+        ]
+    },
+    "pdf_file": "PS-6_ACCESS_AGREEMENTS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\norganizations include returning old and issuing new keys, identification cards, and building\npasses; closing system accounts and establishing new accounts; changing system access\nauthorizations (i.e., privileges); and providing for access to official records to which individuals\nhad access at previous work locations and in previous system accounts.\nRelated Controls: AC-2, IA-4, PE-2, PM-12, PS-4, PS-7.\nControl Enhancements: None.\nReferences: None.\nPS-6 ACCESS AGREEMENTS\nControl:\na. Develop and document access agreements for organizational systems; This\nb. Review and update the access agreements [Assignment: organization-defined frequency]; publication\nand\nc. Verify that individuals requiring access to organizational information and systems:\n1. Sign appropriate access agreements prior to being granted access; and is\navailable\n2. Re-sign access agreements to maintain access to organizational systems when access\nagreements have been updated or [Assignment: organization-defined frequency].\nfree\nDiscussion: Access agreements include nondisclosure agreements, acceptable use agreements,\nrules of behavior, and conflict-of-interest agreements. Signed access agreements include an of\nacknowledgement that individuals have read, understand, and agree to abide by the constraints charge\nassociated with organizational systems to which access is authorized. Organizations can use\nelectronic signatures to acknowledge access agreements unless specifically prohibited by\nfrom:\norganizational policy.\nRelated Controls: AC-17, PE-2, PL-4, PS-2, PS-3, PS-6, PS-7, PS-8, SA-21, SI-12. https://doi.org/10.6028/NIST.SP.800-53r5\nControl Enhancements:\n(1) ACCESS AGREEMENTS | INFORMATION REQUIRING SPECIAL PROTECTION\n[Withdrawn: Incorporated into PS-3.]\n(2) ACCESS AGREEMENTS | CLASSIFIED INFORMATION REQUIRING SPECIAL PROTECTION\nVerify that access to classified information requiring special protection is granted only to\nindividuals who:\n(a) Have a valid access authorization that is demonstrated by assigned official\ngovernment duties;\n(b) Satisfy associated personnel security criteria; and\n(c) Have read, understood, and signed a nondisclosure agreement.\nDiscussion: Classified information that requires special protection includes collateral\ninformation, Special Access Program (SAP) information, and Sensitive Compartmented\nInformation (SCI). Personnel security criteria reflect applicable laws, executive orders,\ndirectives, regulations, policies, standards, and guidelines.\nRelated Controls: None.\n(3) ACCESS AGREEMENTS | POST-EMPLOYMENT REQUIREMENTS\n(a) Notify individuals of applicable, legally binding post-employment requirements for\nprotection of organizational information; and\nCHAPTER THREE PAGE 226"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\028-3_14_PERSONNEL_SECURITY\\3_14_PERSONNEL_SECURITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

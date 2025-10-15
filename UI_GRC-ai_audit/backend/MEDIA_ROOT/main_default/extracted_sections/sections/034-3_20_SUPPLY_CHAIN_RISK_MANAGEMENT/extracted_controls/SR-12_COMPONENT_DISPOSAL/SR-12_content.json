@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SR-12",
+        "control_title": "COMPONENT DISPOSAL",
+        "start_page": 11,
+        "end_page": 11,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SR-12"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SR-12",
+                "control_title": "COMPONENT DISPOSAL",
+                "font_size": 11.0,
+                "start_page": 11
+            }
+        ]
+    },
+    "pdf_file": "SR-12_COMPONENT_DISPOSAL.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nReferences: [ISO 20243].\nSR-12 COMPONENT DISPOSAL\nControl: Dispose of [Assignment: organization-defined data, documentation, tools, or system\ncomponents] using the following techniques and methods: [Assignment: organization-defined\ntechniques and methods].\nDiscussion: Data, documentation, tools, or system components can be disposed of at any time\nduring the system development life cycle (not only in the disposal or retirement phase of the life\ncycle). For example, disposal can occur during research and development, design, prototyping, or\noperations/maintenance and include methods such as disk cleaning, removal of cryptographic\nkeys, partial reuse of components. Opportunities for compromise during disposal affect physical\nand logical data, including system documentation in paper-based or digital files; shipping and\nThis\ndelivery documentation; memory sticks with software code; or complete routers or servers that\ninclude permanent media, which contain sensitive or proprietary information. Additionally, publication\nproper disposal of system components helps to prevent such components from entering the gray\nmarket.\nRelated Controls: MP-6.\nis\navailable\nReferences: None.\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 373"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\034-3_20_SUPPLY_CHAIN_RISK_MANAGEMENT\\3_20_SUPPLY_CHAIN_RISK_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}

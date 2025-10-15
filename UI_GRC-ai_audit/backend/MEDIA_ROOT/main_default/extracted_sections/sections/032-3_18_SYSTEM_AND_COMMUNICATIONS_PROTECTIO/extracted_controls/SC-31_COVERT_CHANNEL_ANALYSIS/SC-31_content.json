@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SC-31",
+        "control_title": "COVERT CHANNEL ANALYSIS",
+        "start_page": 28,
+        "end_page": 28,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-31"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-31",
+                "control_title": "COVERT CHANNEL ANALYSIS",
+                "font_size": 11.0,
+                "start_page": 28
+            }
+        ]
+    },
+    "pdf_file": "SC-31_COVERT_CHANNEL_ANALYSIS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nrandomness include performing certain routine actions at different times of day, employing\ndifferent information technologies, using different suppliers, and rotating roles and\nresponsibilities of organizational personnel.\nRelated Controls: None.\n(3) CONCEALMENT AND MISDIRECTION | CHANGE PROCESSING AND STORAGE LOCATIONS\nChange the location of [Assignment: organization-defined processing and/or storage]\n[Selection: [Assignment: organization-defined time frequency]; at random time intervals]].\nDiscussion: Adversaries target critical mission and business functions and the systems that\nsupport those mission and business functions while also trying to minimize the exposure of\ntheir existence and tradecraft. The static, homogeneous, and deterministic nature of\norganizational systems targeted by adversaries make such systems more susceptible to\nattacks with less adversary cost and effort to be successful. Changing processing and storage This\nlocations (also referred to as moving target defense) addresses the advanced persistent\nthreat using techniques such as virtualization, distributed processing, and replication. This publication\nenables organizations to relocate the system components (i.e., processing, storage) that\nsupport critical mission and business functions. Changing the locations of processing\nactivities and/or storage sites introduces a degree of uncertainty into the targeting activities\nis\nof adversaries. The targeting uncertainty increases the work factor of adversaries and makes\navailable\ncompromises or breaches of the organizational systems more difficult and time-consuming.\nIt also increases the chances that adversaries may inadvertently disclose certain aspects of\ntheir tradecraft while attempting to locate critical organizational resources.\nfree\nRelated Controls: None.\nof\n(4) CONCEALMENT AND MISDIRECTION | MISLEADING INFORMATION charge\nEmploy realistic, but misleading information in [Assignment: organization-defined system\ncomponents] about its security state or posture. from:\nDiscussion: Employing misleading information is intended to confuse potential adversaries\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nregarding the nature and extent of controls deployed by organizations. Thus, adversaries\nmay employ incorrect and ineffective attack techniques. One technique for misleading\nadversaries is for organizations to place misleading information regarding the specific\ncontrols deployed in external systems that are known to be targeted by adversaries. Another\ntechnique is the use of deception nets that mimic actual aspects of organizational systems\nbut use, for example, out-of-date software configurations.\nRelated Controls: None.\n(5) CONCEALMENT AND MISDIRECTION | CONCEALMENT OF SYSTEM COMPONENTS\nEmploy the following techniques to hide or conceal [Assignment: organization-defined\nsystem components]: [Assignment: organization-defined techniques].\nDiscussion: By hiding, disguising, or concealing critical system components, organizations\nmay be able to decrease the probability that adversaries target and successfully compromise\nthose assets. Potential means to hide, disguise, or conceal system components include the\nconfiguration of routers or the use of encryption or virtualization techniques.\nRelated Controls: None.\nReferences: None.\nSC-31 COVERT CHANNEL ANALYSIS\nControl:\nCHAPTER THREE PAGE 319"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

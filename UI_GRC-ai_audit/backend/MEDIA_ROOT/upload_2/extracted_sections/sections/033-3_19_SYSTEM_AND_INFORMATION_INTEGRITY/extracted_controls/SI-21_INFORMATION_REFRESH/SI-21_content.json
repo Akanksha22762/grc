@@ -1,0 +1,50 @@
+{
+    "control_info": {
+        "control_code": "SI-21",
+        "control_title": "INFORMATION REFRESH",
+        "start_page": 30,
+        "end_page": 31,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "SI-21",
+            "SI-22",
+            "SI-23"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-21",
+                "control_title": "INFORMATION REFRESH",
+                "font_size": 11.0,
+                "start_page": 30
+            },
+            {
+                "control_code": "SI-22",
+                "control_title": "INFORMATION DIVERSITY",
+                "font_size": "text_extraction",
+                "start_page": 30
+            },
+            {
+                "control_code": "SI-23",
+                "control_title": "INFORMATION FRAGMENTATION",
+                "font_size": "text_extraction",
+                "start_page": 30
+            }
+        ]
+    },
+    "pdf_file": "SI-21_INFORMATION_REFRESH.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\npackets it includes potentially contain malicious code, and that the unauthorized entity may have\npotentially obtained a copy of the database. Another tainting approach can include embedding\nfalse data or steganographic data in files to enable the data to be found via open-source analysis.\nFinally, an active tainting approach can include embedding software in the data that is able to\n“call home,” thereby alerting the organization to its “capture,” and possibly its location, and the\npath by which it was exfiltrated or removed.\nRelated Controls: AU-13.\nControl Enhancements: None.\nReferences: [OMB A-130], [SP 800-160-2].\nSI-21 INFORMATION REFRESH\nThis\nControl: Refresh [Assignment: organization-defined information] at [Assignment: organization-\ndefined frequencies] or generate the information on demand and delete the information when publication\nno longer needed.\nDiscussion: Retaining information for longer than it is needed makes it an increasingly valuable\nand enticing target for adversaries. Keeping information available for the minimum period of\nis\ntime needed to support organizational missions or business functions reduces the opportunity available\nfor adversaries to compromise, capture, and exfiltrate that information.\nRelated Controls: SI-14.\nfree\nControl Enhancements: None.\nof\nReferences: [OMB A-130], [SP 800-160-2]. charge\nSI-22 INFORMATION DIVERSITY\nfrom:\nControl:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\na. Identify the following alternative sources of information for [Assignment: organization-\ndefined essential functions and services]: [Assignment: organization-defined alternative\ninformation sources]; and\nb. Use an alternative information source for the execution of essential functions or services on\n[Assignment: organization-defined systems or system components] when the primary source\nof information is corrupted or unavailable.\nDiscussion: Actions taken by a system service or a function are often driven by the information it\nreceives. Corruption, fabrication, modification, or deletion of that information could impact the\nability of the service function to properly carry out its intended actions. By having multiple\nsources of input, the service or function can continue operation if one source is corrupted or no\nlonger available. It is possible that the alternative sources of information may be less precise or\nless accurate than the primary source of information. But having such sub-optimal information\nsources may still provide a sufficient level of quality that the essential service or function can be\ncarried out, even in a degraded or debilitated manner.\nRelated Controls: None.\nControl Enhancements: None.\nReferences: [SP 800-160-2].\nSI-23 INFORMATION FRAGMENTATION\nControl: Based on [Assignment: organization-defined circumstances]:\nCHAPTER THREE PAGE 361"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\na. Fragment the following information: [Assignment: organization-defined information]; and\nb. Distribute the fragmented information across the following systems or system components:\n[Assignment organization-defined systems or system components].\nDiscussion: One objective of the advanced persistent threat is to exfiltrate valuable information.\nOnce exfiltrated, there is generally no way for the organization to recover the lost information.\nTherefore, organizations may consider dividing the information into disparate elements and\ndistributing those elements across multiple systems or system components and locations. Such\nactions will increase the adversary’s work factor to capture and exfiltrate the desired information\nand, in so doing, increase the probability of detection. The fragmentation of information impacts\nthe organization’s ability to access the information in a timely manner. The extent of the\nfragmentation is dictated by the impact or classification level (and value) of the information,\nthreat intelligence information received, and whether data tainting is used (i.e., data tainting-\nThis\nderived information about the exfiltration of some information could result in the fragmentation\nof the remaining information). publication\nRelated Controls: None.\nControl Enhancements: None.\nis\nReferences: [SP 800-160-2]. available\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 362"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 2
+    }
+}

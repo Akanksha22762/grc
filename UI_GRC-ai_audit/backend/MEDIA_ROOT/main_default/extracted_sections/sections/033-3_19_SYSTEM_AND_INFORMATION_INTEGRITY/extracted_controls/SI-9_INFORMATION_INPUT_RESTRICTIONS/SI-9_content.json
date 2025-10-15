@@ -1,0 +1,43 @@
+{
+    "control_info": {
+        "control_code": "SI-9",
+        "control_title": "INFORMATION INPUT RESTRICTIONS",
+        "start_page": 18,
+        "end_page": 19,
+        "total_pages_in_section": 2,
+        "controls_in_section": [
+            "SI-9",
+            "SI-10"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-9",
+                "control_title": "INFORMATION INPUT RESTRICTIONS",
+                "font_size": 11.0,
+                "start_page": 18
+            },
+            {
+                "control_code": "SI-10",
+                "control_title": "INFORMATION INPUT VALIDATION",
+                "font_size": "text_extraction",
+                "start_page": 18
+            }
+        ]
+    },
+    "pdf_file": "SI-9_INFORMATION_INPUT_RESTRICTIONS.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\na. Employ spam protection mechanisms at system entry and exit points to detect and act on\nunsolicited messages; and\nb. Update spam protection mechanisms when new releases are available in accordance with\norganizational configuration management policy and procedures.\nDiscussion: System entry and exit points include firewalls, remote-access servers, electronic mail\nservers, web servers, proxy servers, workstations, notebook computers, and mobile devices.\nSpam can be transported by different means, including email, email attachments, and web\naccesses. Spam protection mechanisms include signature definitions.\nRelated Controls: PL-9, SC-5, SC-7, SC-38, SI-3, SI-4.\nControl Enhancements:\n(1) SPAM PROTECTION | CENTRAL MANAGEMENT This\n[Withdrawn: Incorporated into PL-9.]\npublication\n(2) SPAM PROTECTION | AUTOMATIC UPDATES\nAutomatically update spam protection mechanisms [Assignment: organization-defined\nfrequency].\nis\navailable\nDiscussion: Using automated mechanisms to update spam protection mechanisms helps to\nensure that updates occur on a regular basis and provide the latest content and protection\ncapabilities.\nfree\nRelated Controls: None.\nof\n(3) SPAM PROTECTION |CONTINUOUS LEARNING CAPABILITY\ncharge\nImplement spam protection mechanisms with a learning capability to more effectively\nidentify legitimate communications traffic.\nfrom:\nDiscussion: Learning mechanisms include Bayesian filters that respond to user inputs that\nidentify specific traffic as spam or legitimate by updating algorithm parameters and thereby https://doi.org/10.6028/NIST.SP.800-53r5\nmore accurately separating types of traffic.\nRelated Controls: None.\nReferences: [SP 800-45], [SP 800-177].\nSI-9 INFORMATION INPUT RESTRICTIONS\n[Withdrawn: Incorporated into AC-2, AC-3, AC-5, and AC-6.]\nSI-10 INFORMATION INPUT VALIDATION\nControl: Check the validity of the following information inputs: [Assignment: organization-\ndefined information inputs to the system].\nDiscussion: Checking the valid syntax and semantics of system inputs—including character set,\nlength, numerical range, and acceptable values—verifies that inputs match specified definitions\nfor format and content. For example, if the organization specifies that numerical values between\n1-100 are the only acceptable inputs for a field in a given application, inputs of “387,” “abc,” or\n“%K%” are invalid inputs and are not accepted as input to the system. Valid inputs are likely to\nvary from field to field within a software application. Applications typically follow well-defined\nprotocols that use structured messages (i.e., commands or queries) to communicate between\nsoftware modules or system components. Structured messages can contain raw or unstructured\ndata interspersed with metadata or control information. If software applications use attacker-\nsupplied inputs to construct structured messages without properly encoding such messages,\nthen the attacker could insert malicious commands or special characters that can cause the data\nCHAPTER THREE PAGE 349"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nto be interpreted as control information or metadata. Consequently, the module or component\nthat receives the corrupted output will perform the wrong operations or otherwise interpret the\ndata incorrectly. Prescreening inputs prior to passing them to interpreters prevents the content\nfrom being unintentionally interpreted as commands. Input validation ensures accurate and\ncorrect inputs and prevents attacks such as cross-site scripting and a variety of injection attacks.\nRelated Controls: None.\nControl Enhancements:\n(1) INFORMATION INPUT VALIDATION | MANUAL OVERRIDE CAPABILITY\n(a) Provide a manual override capability for input validation of the following information\ninputs: [Assignment: organization-defined inputs defined in the base control (SI-10)];\n(b) Restrict the use of the manual override capability to only [Assignment: organization-\nThis\ndefined authorized individuals]; and\n(c) Audit the use of the manual override capability. publication\nDiscussion: In certain situations, such as during events that are defined in contingency plans,\na manual override capability for input validation may be needed. Manual overrides are used\nonly in limited circumstances and with the inputs defined by the organization.\nis\nRelated Controls: AC-3, AU-2, AU-12. available\n(2) INFORMATION INPUT VALIDATION | REVIEW AND RESOLVE ERRORS\nReview and resolve input validation errors within [Assignment: organization-defined time free\nperiod].\nof\nDiscussion: Resolution of input validation errors includes correcting systemic causes of charge\nerrors and resubmitting transactions with corrected input. Input validation errors are those\nrelated to the information inputs defined by the organization in the base control (SI-10).\nfrom:\nRelated Controls: None.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\n(3) INFORMATION INPUT VALIDATION | PREDICTABLE BEHAVIOR\nVerify that the system behaves in a predictable and documented manner when invalid\ninputs are received.\nDiscussion: A common vulnerability in organizational systems is unpredictable behavior\nwhen invalid inputs are received. Verification of system predictability helps ensure that the\nsystem behaves as expected when invalid inputs are received. This occurs by specifying\nsystem responses that allow the system to transition to known states without adverse,\nunintended side effects. The invalid inputs are those related to the information inputs\ndefined by the organization in the base control (SI-10).\nRelated Controls: None.\n(4) INFORMATION INPUT VALIDATION | TIMING INTERACTIONS\nAccount for timing interactions among system components in determining appropriate\nresponses for invalid inputs.\nDiscussion: In addressing invalid system inputs received across protocol interfaces, timing\ninteractions become relevant, where one protocol needs to consider the impact of the error\nresponse on other protocols in the protocol stack. For example, 802.11 standard wireless\nnetwork protocols do not interact well with Transmission Control Protocols (TCP) when\npackets are dropped (which could be due to invalid packet input). TCP assumes packet losses\nare due to congestion, while packets lost over 802.11 links are typically dropped due to noise\nor collisions on the link. If TCP makes a congestion response, it takes the wrong action in\nresponse to a collision event. Adversaries may be able to use what appear to be acceptable\nindividual behaviors of the protocols in concert to achieve adverse effects through suitable\nCHAPTER THREE PAGE 350"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 2
+    }
+}

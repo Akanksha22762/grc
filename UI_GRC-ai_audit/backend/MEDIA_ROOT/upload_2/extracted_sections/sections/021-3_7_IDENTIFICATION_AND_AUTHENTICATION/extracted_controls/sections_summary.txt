@@ -1,0 +1,45 @@
+PDF Sections Extracted:
+==================================================
+
+Control: IA-1 - POLICY AND PROCEDURES
+Folder: IA-1_POLICY_AND_PROCEDURES/
+PDF File: IA-1_POLICY_AND_PROCEDURES.pdf
+JSON File: IA-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: IA-2 - IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS)
+Folder: IA-2_IDENTIFICATION_AND_AUTHENTICATION_ORGANIZATIONAL_USERS/
+PDF File: IA-2_IDENTIFICATION_AND_AUTHENTICATION_ORGANIZATIONAL_USERS.pdf
+JSON File: IA-2_content.json
+Pages: 2-5 (4 pages)
+------------------------------
+Control: IA-4 - IDENTIFIER MANAGEMENT
+Folder: IA-4_IDENTIFIER_MANAGEMENT/
+PDF File: IA-4_IDENTIFIER_MANAGEMENT.pdf
+JSON File: IA-4_content.json
+Pages: 6-7 (2 pages)
+------------------------------
+Control: IA-5 - AUTHENTICATOR MANAGEMENT
+Folder: IA-5_AUTHENTICATOR_MANAGEMENT/
+PDF File: IA-5_AUTHENTICATOR_MANAGEMENT.pdf
+JSON File: IA-5_content.json
+Pages: 8-12 (5 pages)
+------------------------------
+Control: IA-6 - AUTHENTICATION FEEDBACK
+Folder: IA-6_AUTHENTICATION_FEEDBACK/
+PDF File: IA-6_AUTHENTICATION_FEEDBACK.pdf
+JSON File: IA-6_content.json
+Pages: 13-14 (2 pages)
+------------------------------
+Control: IA-9 - SERVICE IDENTIFICATION AND AUTHENTICATION
+Folder: IA-9_SERVICE_IDENTIFICATION_AND_AUTHENTICATION/
+PDF File: IA-9_SERVICE_IDENTIFICATION_AND_AUTHENTICATION.pdf
+JSON File: IA-9_content.json
+Pages: 15-15 (1 pages)
+------------------------------
+Control: IA-10 - ADAPTIVE AUTHENTICATION
+Folder: IA-10_ADAPTIVE_AUTHENTICATION/
+PDF File: IA-10_ADAPTIVE_AUTHENTICATION.pdf
+JSON File: IA-10_content.json
+Pages: 16-18 (3 pages)
+------------------------------

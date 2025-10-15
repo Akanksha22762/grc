@@ -1,0 +1,54 @@
+{
+    "control_info": {
+        "control_code": "IA-10",
+        "control_title": "ADAPTIVE AUTHENTICATION",
+        "start_page": 16,
+        "end_page": 18,
+        "total_pages_in_section": 3,
+        "controls_in_section": [
+            "IA-10",
+            "IA-11",
+            "IA-12"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "IA-10",
+                "control_title": "ADAPTIVE AUTHENTICATION",
+                "font_size": 11.0,
+                "start_page": 16
+            },
+            {
+                "control_code": "IA-11",
+                "control_title": "RE-AUTHENTICATION",
+                "font_size": "text_extraction",
+                "start_page": 16
+            },
+            {
+                "control_code": "IA-12",
+                "control_title": "IDENTITY PROOFING",
+                "font_size": "text_extraction",
+                "start_page": 16
+            }
+        ]
+    },
+    "pdf_file": "IA-10_ADAPTIVE_AUTHENTICATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(2) SERVICE IDENTIFICATION AND AUTHENTICATION | TRANSMISSION OF DECISIONS\n[Withdrawn: Incorporated into IA-9.]\nReferences: None.\nIA-10 ADAPTIVE AUTHENTICATION\nControl: Require individuals accessing the system to employ [Assignment: organization-defined\nsupplemental authentication techniques or mechanisms] under specific [Assignment:\norganization-defined circumstances or situations].\nDiscussion: Adversaries may compromise individual authentication mechanisms employed by\norganizations and subsequently attempt to impersonate legitimate users. To address this threat,\norganizations may employ specific techniques or mechanisms and establish protocols to assess\nThis\nsuspicious behavior. Suspicious behavior may include accessing information that individuals do\nnot typically access as part of their duties, roles, or responsibilities; accessing greater quantities\npublication\nof information than individuals would routinely access; or attempting to access information from\nsuspicious network addresses. When pre-established conditions or triggers occur, organizations\ncan require individuals to provide additional authentication information. Another potential use\nfor adaptive authentication is to increase the strength of mechanism based on the number or is\navailable\ntypes of records being accessed. Adaptive authentication does not replace and is not used to\navoid the use of multi-factor authentication mechanisms but can augment implementations of\nmulti-factor authentication.\nfree\nRelated Controls: IA-2, IA-8.\nof\nControl Enhancements: None. charge\nReferences: [SP 800-63-3].\nfrom:\nIA-11 RE-AUTHENTICATION\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nControl: Require users to re-authenticate when [Assignment: organization-defined\ncircumstances or situations requiring re-authentication].\nDiscussion: In addition to the re-authentication requirements associated with device locks,\norganizations may require re-authentication of individuals in certain situations, including when\nroles, authenticators or credentials change, when security categories of systems change, when\nthe execution of privileged functions occurs, after a fixed time period, or periodically.\nRelated Controls: AC-3, AC-11, IA-2, IA-3, IA-4, IA-8.\nControl Enhancements: None.\nReferences: None.\nIA-12 IDENTITY PROOFING\nControl:\na. Identity proof users that require accounts for logical access to systems based on appropriate\nidentity assurance level requirements as specified in applicable standards and guidelines;\nb. Resolve user identities to a unique individual; and\nc. Collect, validate, and verify identity evidence.\nDiscussion: Identity proofing is the process of collecting, validating, and verifying a user’s\nidentity information for the purposes of establishing credentials for accessing a system. Identity\nproofing is intended to mitigate threats to the registration of users and the establishment of\nCHAPTER THREE PAGE 146"
+        },
+        {
+            "page_number": 2,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\ntheir accounts. Standards and guidelines specifying identity assurance levels for identity proofing\ninclude [SP 800-63-3] and [SP 800-63A]. Organizations may be subject to laws, executive orders,\ndirectives, regulations, or policies that address the collection of identity evidence. Organizational\npersonnel consult with the senior agency official for privacy and legal counsel regarding such\nrequirements.\nRelated Controls: AC-5, IA-1, IA-2, IA-3, IA-4, IA-5, IA-6, IA-8.\nControl Enhancements:\n(1) IDENTITY PROOFING | SUPERVISOR AUTHORIZATION\nRequire that the registration process to receive an account for logical access includes\nsupervisor or sponsor authorization.\nDiscussion: Including supervisor or sponsor authorization as part of the registration process\nThis\nprovides an additional level of scrutiny to ensure that the user’s management chain is aware\nof the account, the account is essential to carry out organizational missions and functions, publication\nand the user’s privileges are appropriate for the anticipated responsibilities and authorities\nwithin the organization.\nRelated Controls: None.\nis\n(2) IDENTITY PROOFING | IDENTITY EVIDENCE available\nRequire evidence of individual identification be presented to the registration authority.\nDiscussion: Identity evidence, such as documentary evidence or a combination of\nfree\ndocuments and biometrics, reduces the likelihood of individuals using fraudulent\nidentification to establish an identity or at least increases the work factor of potential of\ncharge\nadversaries. The forms of acceptable evidence are consistent with the risks to the systems,\nroles, and privileges associated with the user’s account.\nRelated Controls: None. from:\n(3) IDENTITY PROOFING | IDENTITY EVIDENCE VALIDATION AND VERIFICATION https://doi.org/10.6028/NIST.SP.800-53r5\nRequire that the presented identity evidence be validated and verified through\n[Assignment: organizational defined methods of validation and verification].\nDiscussion: Validation and verification of identity evidence increases the assurance that\naccounts and identifiers are being established for the correct user and authenticators are\nbeing bound to that user. Validation refers to the process of confirming that the evidence is\ngenuine and authentic, and the data contained in the evidence is correct, current, and\nrelated to an individual. Verification confirms and establishes a linkage between the claimed\nidentity and the actual existence of the user presenting the evidence. Acceptable methods\nfor validating and verifying identity evidence are consistent with the risks to the systems,\nroles, and privileges associated with the users account.\nRelated Controls: None.\n(4) IDENTITY PROOFING | IN-PERSON VALIDATION AND VERIFICATION\nRequire that the validation and verification of identity evidence be conducted in person\nbefore a designated registration authority.\nDiscussion: In-person proofing reduces the likelihood of fraudulent credentials being issued\nbecause it requires the physical presence of individuals, the presentation of physical identity\ndocuments, and actual face-to-face interactions with designated registration authorities.\nRelated Controls: None.\n(5) IDENTITY PROOFING | ADDRESS CONFIRMATION\nCHAPTER THREE PAGE 147"
+        },
+        {
+            "page_number": 3,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRequire that a [Selection: registration code; notice of proofing] be delivered through an\nout-of-band channel to verify the users address (physical or digital) of record.\nDiscussion: To make it more difficult for adversaries to pose as legitimate users during the\nidentity proofing process, organizations can use out-of-band methods to ensure that the\nindividual associated with an address of record is the same individual that participated in the\nregistration. Confirmation can take the form of a temporary enrollment code or a notice of\nproofing. The delivery address for these artifacts is obtained from records and not self-\nasserted by the user. The address can include a physical or digital address. A home address is\nan example of a physical address. Email addresses and telephone numbers are examples of\ndigital addresses.\nRelated Controls: IA-12.\n(6) IDENTITY PROOFING | ACCEPT EXTERNALLY-PROOFED IDENTITIES\nThis\nAccept externally-proofed identities at [Assignment: organization-defined identity\nassurance level]. publication\nDiscussion: To limit unnecessary re-proofing of identities, particularly of non-PIV users,\norganizations accept proofing conducted at a commensurate level of assurance by other\nagencies or organizations. Proofing is consistent with organizational security policy and the\nis\nidentity assurance level appropriate for the system, application, or information accessed. available\nAccepting externally-proofed identities is a fundamental component of managing federated\nidentities across agencies and organizations.\nRelated Controls: IA-3, IA-4, IA-5, IA-8. free\nReferences: [FIPS 201-2], [SP 800-63-3], [SP 800-63A], [SP 800-79-2]. of\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nCHAPTER THREE PAGE 148"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\021-3_7_IDENTIFICATION_AND_AUTHENTICATION\\3_7_IDENTIFICATION_AND_AUTHENTICATION.pdf",
+        "total_pages_extracted": 3
+    }
+}

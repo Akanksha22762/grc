@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "CP-3",
+        "control_title": "CONTINGENCY TRAINING",
+        "start_page": 4,
+        "end_page": 4,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "CP-3"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "CP-3",
+                "control_title": "CONTINGENCY TRAINING",
+                "font_size": 11.0,
+                "start_page": 4
+            }
+        ]
+    },
+    "pdf_file": "CP-3_CONTINGENCY_TRAINING.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nPlan for the transfer of [Selection: all; essential] mission and business functions to\nalternate processing and/or storage sites with minimal or no loss of operational continuity\nand sustain that continuity through system restoration to primary processing and/or\nstorage sites.\nDiscussion: Organizations may choose to conduct contingency planning activities for\nalternate processing and storage sites as part of business continuity planning or business\nimpact analyses. Primary processing and/or storage sites defined by organizations as part of\ncontingency planning may change depending on the circumstances associated with the\ncontingency.\nRelated Controls: None.\n(7) CONTINGENCY PLAN | COORDINATE WITH EXTERNAL SERVICE PROVIDERS\nCoordinate the contingency plan with the contingency plans of external service providers This\nto ensure that contingency requirements can be satisfied.\npublication\nDiscussion: When the capability of an organization to carry out its mission and business\nfunctions is dependent on external service providers, developing a comprehensive and\ntimely contingency plan may become more challenging. When mission and business\nfunctions are dependent on external service providers, organizations coordinate contingency\nis\nplanning activities with the external entities to ensure that the individual plans reflect the available\noverall contingency needs of the organization.\nRelated Controls: SA-9.\nfree\n(8) CONTINGENCY PLAN | IDENTIFY CRITICAL ASSETS\nof\nIdentify critical system assets supporting [Selection: all; essential] mission and business\ncharge\nfunctions.\nDiscussion: Organizations may choose to identify critical assets as part of criticality analysis,\nfrom:\nbusiness continuity planning, or business impact analyses. Organizations identify critical\nsystem assets so that additional controls can be employed (beyond the controls routinely\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nimplemented) to help ensure that organizational mission and business functions can\ncontinue to be conducted during contingency operations. The identification of critical\ninformation assets also facilitates the prioritization of organizational resources. Critical\nsystem assets include technical and operational aspects. Technical aspects include system\ncomponents, information technology services, information technology products, and\nmechanisms. Operational aspects include procedures (i.e., manually executed operations)\nand personnel (i.e., individuals operating technical controls and/or executing manual\nprocedures). Organizational program protection plans can assist in identifying critical assets.\nIf critical assets are resident within or supported by external service providers, organizations\nconsider implementing CP-2(7) as a control enhancement.\nRelated Controls: CM-8, RA-9.\nReferences: [SP 800-34], [IR 8179].\nCP-3 CONTINGENCY TRAINING\nControl:\na. Provide contingency training to system users consistent with assigned roles and\nresponsibilities:\n1. Within [Assignment: organization-defined time period] of assuming a contingency role\nor responsibility;\n2. When required by system changes; and\nCHAPTER THREE PAGE 118"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\020-3_6_CONTINGENCY_PLANNING\\3_6_CONTINGENCY_PLANNING.pdf",
+        "total_pages_extracted": 1
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "AC-9",
+        "control_title": "PREVIOUS LOGON NOTIFICATION",
+        "start_page": 24,
+        "end_page": 24,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "AC-9"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "AC-9",
+                "control_title": "PREVIOUS LOGON NOTIFICATION",
+                "font_size": "text_extraction",
+                "start_page": 24
+            }
+        ]
+    },
+    "pdf_file": "AC-9_PREVIOUS_LOGON_NOTIFICATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n3. Include a description of the authorized uses of the system.\nDiscussion: System use notifications can be implemented using messages or warning banners\ndisplayed before individuals log in to systems. System use notifications are used only for access\nvia logon interfaces with human users. Notifications are not required when human interfaces do\nnot exist. Based on an assessment of risk, organizations consider whether or not a secondary\nsystem use notification is needed to access applications or other system resources after the\ninitial network logon. Organizations consider system use notification messages or banners\ndisplayed in multiple languages based on organizational needs and the demographics of system\nusers. Organizations consult with the privacy office for input regarding privacy messaging and the\nOffice of the General Counsel or organizational equivalent for legal review and approval of\nwarning banner content.\nRelated Controls: AC-14, PL-4, SI-4.\nThis\nControl Enhancements: None.\npublication\nReferences: None.\nAC-9 PREVIOUS LOGON NOTIFICATION\nis\nControl: Notify the user, upon successful logon to the system, of the date and time of the last available\nlogon.\nDiscussion: Previous logon notification is applicable to system access via human user interfaces\nfree\nand access to systems that occurs in other types of architectures. Information about the last\nsuccessful logon allows the user to recognize if the date and time provided is not consistent with of\nthe user’s last access. charge\nRelated Controls: AC-7, PL-4.\nfrom:\nControl Enhancements:\n(1) PREVIOUS LOGON NOTIFICATION | UNSUCCESSFUL LOGONS https://doi.org/10.6028/NIST.SP.800-53r5\nNotify the user, upon successful logon, of the number of unsuccessful logon attempts since\nthe last successful logon.\nDiscussion: Information about the number of unsuccessful logon attempts since the last\nsuccessful logon allows the user to recognize if the number of unsuccessful logon attempts is\nconsistent with the user’s actual logon attempts.\nRelated Controls: None.\n(2) PREVIOUS LOGON NOTIFICATION | SUCCESSFUL AND UNSUCCESSFUL LOGONS\nNotify the user, upon successful logon, of the number of [Selection: successful logons;\nunsuccessful logon attempts; both] during [Assignment: organization-defined time period].\nDiscussion: Information about the number of successful and unsuccessful logon attempts\nwithin a specified time period allows the user to recognize if the number and type of logon\nattempts are consistent with the user’s actual logon attempts.\nRelated Controls: None.\n(3) PREVIOUS LOGON NOTIFICATION | NOTIFICATION OF ACCOUNT CHANGES\nNotify the user, upon successful logon, of changes to [Assignment: organization-defined\nsecurity-related characteristics or parameters of the user’s account] during [Assignment:\norganization-defined time period].\nDiscussion: Information about changes to security-related account characteristics within a\nspecified time period allows users to recognize if changes were made without their\nknowledge.\nCHAPTER THREE PAGE 41"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\015-3_1_ACCESS_CONTROL\\3_1_ACCESS_CONTROL.pdf",
+        "total_pages_extracted": 1
+    }
+}

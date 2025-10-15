@@ -1,0 +1,177 @@
+PDF Sections Extracted:
+==================================================
+
+Control: SC-1 - POLICY AND PROCEDURES
+Folder: SC-1_POLICY_AND_PROCEDURES/
+PDF File: SC-1_POLICY_AND_PROCEDURES.pdf
+JSON File: SC-1_content.json
+Pages: 1-1 (1 pages)
+------------------------------
+Control: SC-2 - SEPARATION OF SYSTEM AND USER FUNCTIONALITY
+Folder: SC-2_SEPARATION_OF_SYSTEM_AND_USER_FUNCTIONALITY/
+PDF File: SC-2_SEPARATION_OF_SYSTEM_AND_USER_FUNCTIONALITY.pdf
+JSON File: SC-2_content.json
+Pages: 2-3 (2 pages)
+------------------------------
+Control: SC-4 - INFORMATION IN SHARED SYSTEM RESOURCES
+Folder: SC-4_INFORMATION_IN_SHARED_SYSTEM_RESOURCES/
+PDF File: SC-4_INFORMATION_IN_SHARED_SYSTEM_RESOURCES.pdf
+JSON File: SC-4_content.json
+Pages: 4-4 (1 pages)
+------------------------------
+Control: SC-5 - DENIAL-OF-SERVICE PROTECTION
+Folder: SC-5_DENIAL_OF_SERVICE_PROTECTION/
+PDF File: SC-5_DENIAL_OF_SERVICE_PROTECTION.pdf
+JSON File: SC-5_content.json
+Pages: 5-5 (1 pages)
+------------------------------
+Control: SC-6 - RESOURCE AVAILABILITY
+Folder: SC-6_RESOURCE_AVAILABILITY/
+PDF File: SC-6_RESOURCE_AVAILABILITY.pdf
+JSON File: SC-6_content.json
+Pages: 6-12 (7 pages)
+------------------------------
+Control: SC-8 - TRANSMISSION CONFIDENTIALITY AND INTEGRITY
+Folder: SC-8_TRANSMISSION_CONFIDENTIALITY_AND_INTEGRITY/
+PDF File: SC-8_TRANSMISSION_CONFIDENTIALITY_AND_INTEGRITY.pdf
+JSON File: SC-8_content.json
+Pages: 13-14 (2 pages)
+------------------------------
+Control: SC-9 - TRANSMISSION CONFIDENTIALITY
+Folder: SC-9_TRANSMISSION_CONFIDENTIALITY/
+PDF File: SC-9_TRANSMISSION_CONFIDENTIALITY.pdf
+JSON File: SC-9_content.json
+Pages: 15-15 (1 pages)
+------------------------------
+Control: SC-12 - CRYPTOGRAPHIC KEY ESTABLISHMENT AND MANAGEMENT
+Folder: SC-12_CRYPTOGRAPHIC_KEY_ESTABLISHMENT_AND_MANAGEMENT/
+PDF File: SC-12_CRYPTOGRAPHIC_KEY_ESTABLISHMENT_AND_MANAGEMENT.pdf
+JSON File: SC-12_content.json
+Pages: 16-16 (1 pages)
+------------------------------
+Control: SC-13 - CRYPTOGRAPHIC PROTECTION
+Folder: SC-13_CRYPTOGRAPHIC_PROTECTION/
+PDF File: SC-13_CRYPTOGRAPHIC_PROTECTION.pdf
+JSON File: SC-13_content.json
+Pages: 17-17 (1 pages)
+------------------------------
+Control: SC-14 - PUBLIC ACCESS PROTECTIONS
+Folder: SC-14_PUBLIC_ACCESS_PROTECTIONS/
+PDF File: SC-14_PUBLIC_ACCESS_PROTECTIONS.pdf
+JSON File: SC-14_content.json
+Pages: 18-18 (1 pages)
+------------------------------
+Control: SC-16 - TRANSMISSION OF SECURITY AND PRIVACY ATTRIBUTES
+Folder: SC-16_TRANSMISSION_OF_SECURITY_AND_PRIVACY_ATTRIBUTES/
+PDF File: SC-16_TRANSMISSION_OF_SECURITY_AND_PRIVACY_ATTRIBUTES.pdf
+JSON File: SC-16_content.json
+Pages: 19-19 (1 pages)
+------------------------------
+Control: SC-17 - PUBLIC KEY INFRASTRUCTURE CERTIFICATES
+Folder: SC-17_PUBLIC_KEY_INFRASTRUCTURE_CERTIFICATES/
+PDF File: SC-17_PUBLIC_KEY_INFRASTRUCTURE_CERTIFICATES.pdf
+JSON File: SC-17_content.json
+Pages: 20-21 (2 pages)
+------------------------------
+Control: SC-19 - VOICE OVER INTERNET PROTOCOL
+Folder: SC-19_VOICE_OVER_INTERNET_PROTOCOL/
+PDF File: SC-19_VOICE_OVER_INTERNET_PROTOCOL.pdf
+JSON File: SC-19_content.json
+Pages: 22-22 (1 pages)
+------------------------------
+Control: SC-23 - SESSION AUTHENTICITY
+Folder: SC-23_SESSION_AUTHENTICITY/
+PDF File: SC-23_SESSION_AUTHENTICITY.pdf
+JSON File: SC-23_content.json
+Pages: 23-23 (1 pages)
+------------------------------
+Control: SC-24 - FAIL IN KNOWN STATE
+Folder: SC-24_FAIL_IN_KNOWN_STATE/
+PDF File: SC-24_FAIL_IN_KNOWN_STATE.pdf
+JSON File: SC-24_content.json
+Pages: 24-24 (1 pages)
+------------------------------
+Control: SC-26 - DECOYS
+Folder: SC-26_DECOYS/
+PDF File: SC-26_DECOYS.pdf
+JSON File: SC-26_content.json
+Pages: 25-25 (1 pages)
+------------------------------
+Control: SC-29 - HETEROGENEITY
+Folder: SC-29_HETEROGENEITY/
+PDF File: SC-29_HETEROGENEITY.pdf
+JSON File: SC-29_content.json
+Pages: 26-27 (2 pages)
+------------------------------
+Control: SC-31 - COVERT CHANNEL ANALYSIS
+Folder: SC-31_COVERT_CHANNEL_ANALYSIS/
+PDF File: SC-31_COVERT_CHANNEL_ANALYSIS.pdf
+JSON File: SC-31_content.json
+Pages: 28-28 (1 pages)
+------------------------------
+Control: SC-32 - SYSTEM PARTITIONING
+Folder: SC-32_SYSTEM_PARTITIONING/
+PDF File: SC-32_SYSTEM_PARTITIONING.pdf
+JSON File: SC-32_content.json
+Pages: 29-29 (1 pages)
+------------------------------
+Control: SC-33 - TRANSMISSION PREPARATION INTEGRITY
+Folder: SC-33_TRANSMISSION_PREPARATION_INTEGRITY/
+PDF File: SC-33_TRANSMISSION_PREPARATION_INTEGRITY.pdf
+JSON File: SC-33_content.json
+Pages: 30-30 (1 pages)
+------------------------------
+Control: SC-35 - EXTERNAL MALICIOUS CODE IDENTIFICATION
+Folder: SC-35_EXTERNAL_MALICIOUS_CODE_IDENTIFICATION/
+PDF File: SC-35_EXTERNAL_MALICIOUS_CODE_IDENTIFICATION.pdf
+JSON File: SC-35_content.json
+Pages: 31-31 (1 pages)
+------------------------------
+Control: SC-37 - OUT-OF-BAND CHANNELS
+Folder: SC-37_OUT_OF_BAND_CHANNELS/
+PDF File: SC-37_OUT_OF_BAND_CHANNELS.pdf
+JSON File: SC-37_content.json
+Pages: 32-32 (1 pages)
+------------------------------
+Control: SC-40 - WIRELESS LINK PROTECTION
+Folder: SC-40_WIRELESS_LINK_PROTECTION/
+PDF File: SC-40_WIRELESS_LINK_PROTECTION.pdf
+JSON File: SC-40_content.json
+Pages: 33-34 (2 pages)
+------------------------------
+Control: SC-42 - SENSOR CAPABILITY AND DATA
+Folder: SC-42_SENSOR_CAPABILITY_AND_DATA/
+PDF File: SC-42_SENSOR_CAPABILITY_AND_DATA.pdf
+JSON File: SC-42_content.json
+Pages: 35-35 (1 pages)
+------------------------------
+Control: SC-43 - USAGE RESTRICTIONS
+Folder: SC-43_USAGE_RESTRICTIONS/
+PDF File: SC-43_USAGE_RESTRICTIONS.pdf
+JSON File: SC-43_content.json
+Pages: 36-36 (1 pages)
+------------------------------
+Control: SC-44 - DETONATION CHAMBERS
+Folder: SC-44_DETONATION_CHAMBERS/
+PDF File: SC-44_DETONATION_CHAMBERS.pdf
+JSON File: SC-44_content.json
+Pages: 37-37 (1 pages)
+------------------------------
+Control: SC-46 - CROSS DOMAIN POLICY ENFORCEMENT
+Folder: SC-46_CROSS_DOMAIN_POLICY_ENFORCEMENT/
+PDF File: SC-46_CROSS_DOMAIN_POLICY_ENFORCEMENT.pdf
+JSON File: SC-46_content.json
+Pages: 38-38 (1 pages)
+------------------------------
+Control: SC-48 - SENSOR RELOCATION
+Folder: SC-48_SENSOR_RELOCATION/
+PDF File: SC-48_SENSOR_RELOCATION.pdf
+JSON File: SC-48_content.json
+Pages: 39-39 (1 pages)
+------------------------------
+Control: SC-51 - HARDWARE-BASED PROTECTION
+Folder: SC-51_HARDWARE_BASED_PROTECTION/
+PDF File: SC-51_HARDWARE_BASED_PROTECTION.pdf
+JSON File: SC-51_content.json
+Pages: 40-40 (1 pages)
+------------------------------

@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-35",
+        "control_title": "EXTERNAL MALICIOUS CODE IDENTIFICATION",
+        "start_page": 31,
+        "end_page": 31,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-35",
+            "SC-36"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-35",
+                "control_title": "EXTERNAL MALICIOUS CODE IDENTIFICATION",
+                "font_size": 11.0,
+                "start_page": 31
+            },
+            {
+                "control_code": "SC-36",
+                "control_title": "DISTRIBUTED PROCESSING AND STORAGE",
+                "font_size": "text_extraction",
+                "start_page": 31
+            }
+        ]
+    },
+    "pdf_file": "SC-35_EXTERNAL_MALICIOUS_CODE_IDENTIFICATION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n(3) NON-MODIFIABLE EXECUTABLE PROGRAMS | HARDWARE-BASED PROTECTION\n[Withdrawn: Moved to SC-51.]\nSC-35 EXTERNAL MALICIOUS CODE IDENTIFICATION\nControl: Include system components that proactively seek to identify network-based malicious\ncode or malicious websites.\nDiscussion: External malicious code identification differs from decoys in SC-26 in that the\ncomponents actively probe networks, including the Internet, in search of malicious code\ncontained on external websites. Like decoys, the use of external malicious code identification\ntechniques requires some supporting isolation measures to ensure that any malicious code\ndiscovered during the search and subsequently executed does not infect organizational systems.\nVirtualization is a common technique for achieving such isolation. This\nRelated Controls: SC-7, SC-26, SC-44, SI-3, SI-4.\npublication\nControl Enhancements: None.\nReferences: None.\nis\navailable\nSC-36 DISTRIBUTED PROCESSING AND STORAGE\nControl: Distribute the following processing and storage components across multiple [Selection:\nphysical locations; logical domains]: [Assignment: organization-defined processing and storage\nfree\ncomponents].\nof\nDiscussion: Distributing processing and storage across multiple physical locations or logical charge\ndomains provides a degree of redundancy or overlap for organizations. The redundancy and\noverlap increase the work factor of adversaries to adversely impact organizational operations,\nfrom:\nassets, and individuals. The use of distributed processing and storage does not assume a single\nprimary processing or storage location. Therefore, it allows for parallel processing and storage.\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nRelated Controls: CP-6, CP-7, PL-8, SC-32.\nControl Enhancements:\n(1) DISTRIBUTED PROCESSING AND STORAGE | POLLING TECHNIQUES\n(a) Employ polling techniques to identify potential faults, errors, or compromises to the\nfollowing processing and storage components: [Assignment: organization-defined\ndistributed processing and storage components]; and\n(b) Take the following actions in response to identified faults, errors, or compromises:\n[Assignment: organization-defined actions].\nDiscussion: Distributed processing and/or storage may be used to reduce opportunities for\nadversaries to compromise the confidentiality, integrity, or availability of organizational\ninformation and systems. However, the distribution of processing and storage components\ndoes not prevent adversaries from compromising one or more of the components. Polling\ncompares the processing results and/or storage content from the distributed components\nand subsequently votes on the outcomes. Polling identifies potential faults, compromises, or\nerrors in the distributed processing and storage components.\nRelated Controls: SI-4.\n(2) DISTRIBUTED PROCESSING AND STORAGE | SYNCHRONIZATION\nSynchronize the following duplicate systems or system components: [Assignment:\norganization-defined duplicate systems or system components].\nCHAPTER THREE PAGE 322"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

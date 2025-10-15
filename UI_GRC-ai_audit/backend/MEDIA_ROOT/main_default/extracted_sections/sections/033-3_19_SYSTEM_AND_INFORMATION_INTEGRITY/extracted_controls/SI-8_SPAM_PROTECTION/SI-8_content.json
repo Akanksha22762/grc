@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "SI-8",
+        "control_title": "SPAM PROTECTION",
+        "start_page": 17,
+        "end_page": 17,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SI-8"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SI-8",
+                "control_title": "SPAM PROTECTION",
+                "font_size": 11.0,
+                "start_page": 17
+            }
+        ]
+    },
+    "pdf_file": "SI-8_SPAM_PROTECTION.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\n[Withdrawn: Moved to CM-7(7).]\n(14) SOFTWARE, FIRMWARE, AND INFORMATION INTEGRITY | BINARY OR MACHINE EXECUTABLE CODE\n[Withdrawn: Moved to CM-7(8).]\n(15) SOFTWARE, FIRMWARE, AND INFORMATION INTEGRITY | CODE AUTHENTICATION\nImplement cryptographic mechanisms to authenticate the following software or firmware\ncomponents prior to installation: [Assignment: organization-defined software or firmware\ncomponents].\nDiscussion: Cryptographic authentication includes verifying that software or firmware\ncomponents have been digitally signed using certificates recognized and approved by\norganizations. Code signing is an effective method to protect against malicious code.\nOrganizations that employ cryptographic mechanisms also consider cryptographic key\nThis\nmanagement solutions.\nRelated Controls: CM-5, SC-12, SC-13. publication\n(16) SOFTWARE, FIRMWARE, AND INFORMATION INTEGRITY | TIME LIMIT ON PROCESS EXECUTION\nWITHOUT SUPERVISION\nProhibit processes from executing without supervision for more than [Assignment: is\navailable\norganization-defined time period].\nDiscussion: Placing a time limit on process execution without supervision is intended to\napply to processes for which typical or normal execution periods can be determined and\nfree\nsituations in which organizations exceed such periods. Supervision includes timers on\noperating systems, automated responses, and manual oversight and response when system of\ncharge\nprocess anomalies occur.\nRelated Controls: None.\nfrom:\n(17) SOFTWARE, FIRMWARE, AND INFORMATION INTEGRITY | RUNTIME APPLICATION SELF-PROTECTION\nImplement [Assignment: organization-defined controls] for application self-protection at https://doi.org/10.6028/NIST.SP.800-53r5\nruntime.\nDiscussion: Runtime application self-protection employs runtime instrumentation to detect\nand block the exploitation of software vulnerabilities by taking advantage of information\nfrom the software in execution. Runtime exploit prevention differs from traditional\nperimeter-based protections such as guards and firewalls which can only detect and block\nattacks by using network information without contextual awareness. Runtime application\nself-protection technology can reduce the susceptibility of software to attacks by monitoring\nits inputs and blocking those inputs that could allow attacks. It can also help protect the\nruntime environment from unwanted changes and tampering. When a threat is detected,\nruntime application self-protection technology can prevent exploitation and take other\nactions (e.g., sending a warning message to the user, terminating the user's session,\nterminating the application, or sending an alert to organizational personnel). Runtime\napplication self-protection solutions can be deployed in either a monitor or protection\nmode.\nRelated Controls: SI-16.\nReferences: [OMB A-130], [FIPS 140-3], [FIPS 180-4], [FIPS 186-4], [FIPS 202], [SP 800-70], [SP\n800-147].\nSI-8 SPAM PROTECTION\nControl:\nCHAPTER THREE PAGE 348"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\033-3_19_SYSTEM_AND_INFORMATION_INTEGRITY\\3_19_SYSTEM_AND_INFORMATION_INTEGRITY.pdf",
+        "total_pages_extracted": 1
+    }
+}

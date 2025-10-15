@@ -1,0 +1,39 @@
+{
+    "control_info": {
+        "control_code": "SC-24",
+        "control_title": "FAIL IN KNOWN STATE",
+        "start_page": 24,
+        "end_page": 24,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "SC-24",
+            "SC-25"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "SC-24",
+                "control_title": "FAIL IN KNOWN STATE",
+                "font_size": 11.0,
+                "start_page": 24
+            },
+            {
+                "control_code": "SC-25",
+                "control_title": "THIN NODES",
+                "font_size": "text_extraction",
+                "start_page": 24
+            }
+        ]
+    },
+    "pdf_file": "SC-24_FAIL_IN_KNOWN_STATE.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nRelated Controls: None.\n(2) SESSION AUTHENTICITY | USER-INITIATED LOGOUTS AND MESSAGE DISPLAYS\n[Withdrawn: Incorporated into AC-12(1).]\n(3) SESSION AUTHENTICITY | UNIQUE SYSTEM-GENERATED SESSION IDENTIFIERS\nGenerate a unique session identifier for each session with [Assignment: organization-\ndefined randomness requirements] and recognize only session identifiers that are system-\ngenerated.\nDiscussion: Generating unique session identifiers curtails the ability of adversaries to reuse\npreviously valid session IDs. Employing the concept of randomness in the generation of\nunique session identifiers protects against brute-force attacks to determine future session\nidentifiers.\nThis\nRelated Controls: AC-10, SC-12, SC-13.\npublication\n(4) SESSION AUTHENTICITY | UNIQUE SESSION IDENTIFIERS WITH RANDOMIZATION\n[Withdrawn: Incorporated into SC-23(3).]\n(5) SESSION AUTHENTICITY | ALLOWED CERTIFICATE AUTHORITIES\nis\nOnly allow the use of [Assignment: organization-defined certificate authorities] for available\nverification of the establishment of protected sessions.\nDiscussion: Reliance on certificate authorities for the establishment of secure sessions\nfree\nincludes the use of Transport Layer Security (TLS) certificates. These certificates, after\nverification by their respective certificate authorities, facilitate the establishment of of\nprotected sessions between web clients and web servers. charge\nRelated Controls: SC-12, SC-13.\nfrom:\nReferences: [SP 800-52], [SP 800-77], [SP 800-95], [SP 800-113].\nhttps://doi.org/10.6028/NIST.SP.800-53r5\nSC-24 FAIL IN KNOWN STATE\nControl: Fail to a [Assignment: organization-defined known system state] for the following\nfailures on the indicated components while preserving [Assignment: organization-defined system\nstate information] in failure: [Assignment: list of organization-defined types of system failures on\norganization-defined system components].\nDiscussion: Failure in a known state addresses security concerns in accordance with the mission\nand business needs of organizations. Failure in a known state prevents the loss of confidentiality,\nintegrity, or availability of information in the event of failures of organizational systems or system\ncomponents. Failure in a known safe state helps to prevent systems from failing to a state that\nmay cause injury to individuals or destruction to property. Preserving system state information\nfacilitates system restart and return to the operational mode with less disruption of mission and\nbusiness processes.\nRelated Controls: CP-2, CP-4, CP-10, CP-12, SA-8, SC-7, SC-22, SI-13.\nControl Enhancements: None.\nReferences: None.\nSC-25 THIN NODES\nControl: Employ minimal functionality and information storage on the following system\ncomponents: [Assignment: organization-defined system components].\nCHAPTER THREE PAGE 315"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_1",
+        "source_pdf": "extracted_sections\\sections\\032-3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO\\3_18_SYSTEM_AND_COMMUNICATIONS_PROTECTIO.pdf",
+        "total_pages_extracted": 1
+    }
+}

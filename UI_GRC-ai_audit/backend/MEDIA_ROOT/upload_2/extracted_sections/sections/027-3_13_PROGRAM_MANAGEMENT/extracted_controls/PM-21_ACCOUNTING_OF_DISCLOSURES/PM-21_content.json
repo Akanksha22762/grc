@@ -1,0 +1,32 @@
+{
+    "control_info": {
+        "control_code": "PM-21",
+        "control_title": "ACCOUNTING OF DISCLOSURES",
+        "start_page": 12,
+        "end_page": 12,
+        "total_pages_in_section": 1,
+        "controls_in_section": [
+            "PM-21"
+        ],
+        "all_controls_details": [
+            {
+                "control_code": "PM-21",
+                "control_title": "ACCOUNTING OF DISCLOSURES",
+                "font_size": 11.0,
+                "start_page": 12
+            }
+        ]
+    },
+    "pdf_file": "PM-21_ACCOUNTING_OF_DISCLOSURES.pdf",
+    "extracted_content": [
+        {
+            "page_number": 1,
+            "content": "NIST SP 800-53, REV. 5 SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS\n_________________________________________________________________________________________________\nb. Ensures that organizational privacy practices and reports are publicly available; and\nc. Employs publicly facing email addresses and/or phone lines to enable the public to provide\nfeedback and/or direct questions to privacy offices regarding privacy practices.\nDiscussion: For federal agencies, the webpage is located at www.[agency].gov/privacy. Federal\nagencies include public privacy impact assessments, system of records notices, computer\nmatching notices and agreements, [PRIVACT] exemption and implementation rules, privacy\nreports, privacy policies, instructions for individuals making an access or amendment request,\nemail addresses for questions/complaints, blogs, and periodic publications.\nRelated Controls: AC-3, PM-19, PT-5, PT-6, PT-7, RA-8.\nControl Enhancements:\n(1) DISSEMINATION OF PRIVACY PROGRAM INFORMATION | PRIVACY POLICIES ON WEBSITES, This\nAPPLICATIONS, AND DIGITAL SERVICES\npublication\nDevelop and post privacy policies on all external-facing websites, mobile applications, and\nother digital services, that:\n(a) Are written in plain language and organized in a way that is easy to understand and\nis\nnavigate;\navailable\n(b) Provide information needed by the public to make an informed decision about\nwhether and how to interact with the organization; and\n(c) Are updated whenever the organization makes a substantive change to the practices it free\ndescribes and includes a time/date stamp to inform the public of the date of the most\nof\nrecent changes.\ncharge\nDiscussion: Organizations post privacy policies on all external-facing websites, mobile\napplications, and other digital services. Organizations post a link to the relevant privacy\nfrom:\npolicy on any known, major entry points to the website, application, or digital service. In\naddition, organizations provide a link to the privacy policy on any webpage that collects\nhttps://doi.org/10.6028/NIST.SP.800-53r5\npersonally identifiable information. Organizations may be subject to applicable laws,\nexecutive orders, directives, regulations, or policies that require the provision of specific\ninformation to the public. Organizational personnel consult with the senior agency official\nfor privacy and legal counsel regarding such requirements.\nRelated Controls: None.\nReferences: [PRIVACT], [OMB A-130], [OMB M-17-06].\nPM-21 ACCOUNTING OF DISCLOSURES\nControl:\na. Develop and maintain an accurate accounting of disclosures of personally identifiable\ninformation, including:\n1. Date, nature, and purpose of each disclosure; and\n2. Name and address, or other contact information of the individual or organization to\nwhich the disclosure was made;\nb. Retain the accounting of disclosures for the length of the time the personally identifiable\ninformation is maintained or five years after the disclosure is made, whichever is longer; and\nc. Make the accounting of disclosures available to the individual to whom the personally\nidentifiable information relates upon request.\nCHAPTER THREE PAGE 214"
+        }
+    ],
+    "extraction_metadata": {
+        "extraction_date": "C:\\Users\\puttu\\Music\\prashanth\\UI_GRC\\backend\\MEDIA_ROOT\\upload_2",
+        "source_pdf": "extracted_sections\\sections\\027-3_13_PROGRAM_MANAGEMENT\\3_13_PROGRAM_MANAGEMENT.pdf",
+        "total_pages_extracted": 1
+    }
+}
